@@ -1,0 +1,532 @@
+DEPARTMENT: PIO
+============================================================
+
+Total Employees: 58
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Barba
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $43849.84
+Overtime Pay: $47936.7
+Hired: 06/16/2014
+Employment Type: MC311
+
+Employee: 'Bruen
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $95263.92
+Overtime Pay: $93557.18
+Hired: 09/06/1988
+Employment Type: 'Cable Programming'
+
+Employee: 'Castillo
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $40728.37
+Overtime Pay: $44023.09
+Hired: 11/04/2013
+Employment Type: MC311
+
+Employee: 'Chiu
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $51062.83
+Overtime Pay: $53924.75
+Hired: 01/09/2006
+Employment Type: MC311
+
+Employee: 'Clark
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $68184.0
+Overtime Pay: $10490.0
+Hired: 10/17/2016
+Employment Type: 'Web Content and Graphic Management'
+
+Employee: 'Crespin-Bermudez
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $64367.46
+Overtime Pay: $72360.99
+Hired: 01/03/2000
+Employment Type: MC311
+
+Employee: 'Dejter
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $104717.28
+Overtime Pay: $105445.67
+Hired: 06/13/1994
+Employment Type: MC311
+
+Employee: 'Dillard
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $57554.12
+Overtime Pay: $56891.75
+Hired: 10/08/2012
+Employment Type: MC311
+
+Employee: 'Dougherty
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $52852.96
+Overtime Pay: $55128.08
+Hired: 05/21/2005
+Employment Type: MC311
+
+Employee: 'Driscoll
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $85154.67
+Overtime Pay: $85910.93
+Hired: 07/30/2014
+Employment Type: Information
+
+Employee: 'Dunston
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $75120.6
+Overtime Pay: $79371.49
+Hired: 02/16/2010
+Employment Type: 'Cable Programming'
+
+Employee: 'Falcon
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $70294.63
+Overtime Pay: $67906.81
+Hired: 07/15/2002
+Employment Type: 'Director\'s Office'
+
+Employee: 'Green
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $57569.24
+Overtime Pay: $58585.95
+Hired: 10/10/2011
+Employment Type: MC311
+
+Employee: 'Guadamuz
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $39351.07
+Overtime Pay: $42413.83
+Hired: 02/24/2014
+Employment Type: MC311
+
+Employee: 'Gyapong
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $121371.84
+Overtime Pay: $123452.65
+Hired: 09/22/2014
+Employment Type: Information
+
+Employee: 'Hamm
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $116499.46
+Overtime Pay: $119661.4
+Hired: 01/08/2001
+Employment Type: MC311
+
+Employee: 'Hannah
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $45384.51
+Overtime Pay: $45597.78
+Hired: 02/02/2009
+Employment Type: MC311
+
+Employee: 'Heissner
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119924.65
+Hired: 01/07/2008
+Employment Type: MC311
+
+Employee: 'Henriquez
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $57660.28
+Overtime Pay: $60850.43
+Hired: 12/05/2010
+Employment Type: MC311
+
+Employee: 'Hughes
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $72063.78
+Hired: 05/21/1984
+Employment Type: MC311
+
+Employee: 'Iroff
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $40728.37
+Overtime Pay: $42445.01
+Hired: 11/18/2013
+Employment Type: MC311
+
+Employee: 'Jenkins
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $90290.12
+Overtime Pay: $96537.55
+Hired: 08/18/2008
+Employment Type: MC311
+
+Employee: 'Jenkins
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $94210.94
+Overtime Pay: $93140.54
+Hired: 08/23/2004
+Employment Type: MC311
+
+Employee: 'Jeo
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $86673.48
+Overtime Pay: $87836.88
+Hired: 04/30/1990
+Employment Type: 'Web Content and Graphic Management'
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $94532.52
+Overtime Pay: $98680.98
+Hired: 10/11/2010
+Employment Type: MC311
+
+Employee: 'Lacefield
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $187757.0
+Overtime Pay: $194330.09
+Hired: 01/03/1999
+Employment Type: Director
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $88712.56
+Overtime Pay: $88623.78
+Hired: 04/21/2003
+Employment Type: 'Web Content and Graphic Management'
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $50579.18
+Overtime Pay: $53770.34
+Hired: 01/18/2011
+Employment Type: MC311
+
+Employee: 'Lungociu
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $52383.94
+Overtime Pay: $55257.54
+Hired: 11/05/2012
+Employment Type: MC311
+
+Employee: 'McNeil
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $64705.5
+Overtime Pay: $67635.87
+Hired: 12/03/2010
+Employment Type: MC311
+
+Employee: 'Mitchell
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $40728.37
+Overtime Pay: $41968.34
+Hired: 11/04/2013
+Employment Type: MC311
+
+Employee: 'Modderman
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $75241.76
+Overtime Pay: $72894.34
+Hired: 11/22/2010
+Employment Type: 'Cable Programming'
+
+Employee: 'Munoz
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $58483.81
+Overtime Pay: $64990.74
+Hired: 11/04/2002
+Employment Type: MC311
+
+Employee: 'O\'Connor
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $82390.34
+Overtime Pay: $81834.65
+Hired: 01/30/2012
+Employment Type: 'Cable Programming'
+
+Employee: 'Pacheco
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $39351.07
+Overtime Pay: $44172.02
+Hired: 06/16/2014
+Employment Type: MC311
+
+Employee: 'Palacios
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $44663.47
+Overtime Pay: $50166.62
+Hired: 11/04/2013
+Employment Type: MC311
+
+Employee: 'Palmer
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $57660.28
+Overtime Pay: $59833.57
+Hired: 12/05/2010
+Employment Type: MC311
+
+Employee: 'Perez
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $52887.44
+Overtime Pay: $55621.22
+Hired: 10/02/2006
+Employment Type: MC311
+
+Employee: 'Price
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $52356.35
+Overtime Pay: $55422.48
+Hired: 10/10/2011
+Employment Type: MC311
+
+Employee: 'Ramdat
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $43153.12
+Overtime Pay: $42887.67
+Hired: 12/01/2014
+Employment Type: MC311
+
+Employee: 'Reyazuddin
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $59767.05
+Overtime Pay: $58185.57
+Hired: 10/07/2002
+Employment Type: MC311
+
+Employee: 'Reyes
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $55429.52
+Overtime Pay: $60577.55
+Hired: 04/08/2013
+Employment Type: MC311
+
+Employee: 'Richards
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $84974.0
+Overtime Pay: $85580.76
+Hired: 01/03/2000
+Employment Type: MC311
+
+Employee: 'Roberts
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $90854.45
+Overtime Pay: $87418.28
+Hired: 01/05/2009
+Employment Type: MC311
+
+Employee: 'Roberts
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $104628.83
+Hired: 08/16/1978
+Employment Type: MC311
+
+Employee: 'Ross
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $33395.15
+Overtime Pay: $24658.82
+Hired: 03/21/2016
+Employment Type: MC311
+
+Employee: 'Santora
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $117998.51
+Overtime Pay: $120022.09
+Hired: 11/22/1987
+Employment Type: MC311
+
+Employee: 'Sinkler
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $64705.5
+Overtime Pay: $66175.63
+Hired: 10/24/2011
+Employment Type: MC311
+
+Employee: 'Stephens
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $37903.5
+Overtime Pay: $37557.2
+Hired: 11/02/2015
+Employment Type: MC311
+
+Employee: 'Stevenson
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $57576.82
+Overtime Pay: $58565.19
+Hired: 10/10/2011
+Employment Type: MC311
+
+Employee: 'Stiles
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $100128.62
+Overtime Pay: $99980.99
+Hired: 03/19/2001
+Employment Type: Information
+
+Employee: 'Torres
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $50450.27
+Overtime Pay: $55421.75
+Hired: 04/08/2013
+Employment Type: MC311
+
+Employee: 'Truong
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $57660.28
+Overtime Pay: $53571.0
+Hired: 12/05/2010
+Employment Type: MC311
+
+Employee: 'Turner
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $91042.55
+Overtime Pay: $82247.47
+Hired: 05/07/2012
+Employment Type: MC311
+
+Employee: 'Tyler
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $50539.21
+Overtime Pay: $49687.18
+Hired: 06/17/2013
+Employment Type: MC311
+
+Employee: 'Van Marter
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $37903.5
+Overtime Pay: $37268.43
+Hired: 11/30/2015
+Employment Type: MC311
+
+Employee: 'Wallace
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $F
+Gross Pay (2016): $57660.28
+Overtime Pay: $60144.52
+Hired: 12/05/2010
+Employment Type: MC311
+
+Employee: 'Westbrook
+Position: Fulltime-Regular
+Division: 'Office of Public Information'
+Annual Salary: $M
+Gross Pay (2016): $83032.52
+Overtime Pay: $86988.22
+Hired: 04/11/2011
+Employment Type: MC311
+

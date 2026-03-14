@@ -1,0 +1,55 @@
+DEPARTMENT: IGR
+============================================================
+
+Total Employees: 5
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Boucher
+Position: Fulltime-Regular
+Division: 'Office of Intergovernmental Relations Department'
+Annual Salary: $F
+Gross Pay (2016): $175127.0
+Overtime Pay: $175939.24
+Hired: 01/06/2003
+Employment Type: 'Office of Intergovernmental Relations Department'
+
+Employee: 'Morningstar
+Position: Parttime-Regular
+Division: 'Office of Intergovernmental Relations Department'
+Annual Salary: $F
+Gross Pay (2016): $94720.0
+Overtime Pay: $107341.76
+Hired: 10/31/2005
+Employment Type: 'Office of Intergovernmental Relations'
+
+Employee: 'Samman
+Position: Fulltime-Regular
+Division: 'Office of Intergovernmental Relations Department'
+Annual Salary: $F
+Gross Pay (2016): $104309.72
+Overtime Pay: $103819.1
+Hired: 05/05/2014
+Employment Type: 'Office of Intergovernmental Relations'
+
+Employee: 'Wells
+Position: Fulltime-Regular
+Division: 'Office of Intergovernmental Relations Department'
+Annual Salary: $F
+Gross Pay (2016): $75277.02
+Overtime Pay: $76323.12
+Hired: 10/10/1989
+Employment Type: 'Office of Intergovernmental Relations'
+
+Employee: 'Wenger
+Position: Fulltime-Regular
+Division: 'Office of Intergovernmental Relations Department'
+Annual Salary: $F
+Gross Pay (2016): $212556.0
+Overtime Pay: $219996.81
+Hired: 12/08/2002
+Employment Type: Director
+

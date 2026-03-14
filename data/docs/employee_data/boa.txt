@@ -1,0 +1,37 @@
+DEPARTMENT: BOA
+============================================================
+
+Total Employees: 3
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Ainsworth
+Position: Fulltime-Regular
+Division: 'Board of Appeals Department'
+Annual Salary: $F
+Gross Pay (2016): $49336.78
+Overtime Pay: $47660.62
+Hired: 11/13/2007
+Employment Type: 'Board of Appeals Division'
+
+Employee: 'Jay
+Position: Fulltime-Regular
+Division: 'Board of Appeals Department'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $136653.89
+Hired: 04/04/2005
+Employment Type: 'Executive Director'
+
+Employee: 'Kelkar
+Position: Fulltime-Regular
+Division: 'Board of Appeals Department'
+Annual Salary: $F
+Gross Pay (2016): $72442.2
+Overtime Pay: $71017.3
+Hired: 10/04/1999
+Employment Type: 'Board of Appeals Division'
+

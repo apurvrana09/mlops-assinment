@@ -1,0 +1,118 @@
+DEPARTMENT: DHS
+============================================================
+
+Total Employees: 12
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Burke
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $M
+Gross Pay (2016): $85425.0
+Overtime Pay: $45843.29
+Hired: 05/31/2016
+Employment Type: 'Operations and Training'
+
+Employee: 'Chanin
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $F
+Gross Pay (2016): $77096.48
+Overtime Pay: $75821.19
+Hired: 01/30/1989
+Employment Type: 'Director\'s Office'
+
+Employee: 'Crisostomo
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $M
+Gross Pay (2016): $113931.12
+Overtime Pay: $117307.61
+Hired: 12/24/2001
+Employment Type: 'Operations and Training'
+
+Employee: 'Dinowitz
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $M
+Gross Pay (2016): $75726.42
+Overtime Pay: $84139.25
+Hired: 06/01/2010
+Employment Type: 'Operations and Training'
+
+Employee: 'Goldfarb
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $M
+Gross Pay (2016): $107028.37
+Overtime Pay: $104359.5
+Hired: 09/13/2010
+Employment Type: 'Director\'s Office'
+
+Employee: 'Laboy
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $F
+Gross Pay (2016): $68340.0
+Overtime Pay: $48859.68
+Hired: 05/02/2016
+Employment Type: 'Policy and Planning'
+
+Employee: 'McClelland
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $M
+Gross Pay (2016): $94491.13
+Overtime Pay: $104570.29
+Hired: 10/08/2012
+Employment Type: 'Policy and Planning'
+
+Employee: 'Miziorko
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $M
+Gross Pay (2016): $79722.99
+Overtime Pay: $89367.33
+Hired: 10/20/2014
+Employment Type: 'Operations and Training'
+
+Employee: 'Moore
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $F
+Gross Pay (2016): $76015.03
+Overtime Pay: $78967.26
+Hired: 02/14/1994
+Employment Type: 'Hazmat Permitting'
+
+Employee: 'Quiroz
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $101124.59
+Hired: 08/26/1996
+Employment Type: 'Director\'s Office'
+
+Employee: 'Souders
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $F
+Gross Pay (2016): $105007.29
+Overtime Pay: $102388.34
+Hired: 08/26/2013
+Employment Type: 'Policy and Planning'
+
+Employee: 'Stoddard
+Position: Fulltime-Regular
+Division: 'Office of Emergency Management and Homeland Security'
+Annual Salary: $M
+Gross Pay (2016): $126630.0
+Overtime Pay: $121028.51
+Hired: 06/30/2014
+Employment Type: 'Director\'s Office'
+

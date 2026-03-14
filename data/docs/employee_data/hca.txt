@@ -1,0 +1,676 @@
+DEPARTMENT: HCA
+============================================================
+
+Total Employees: 74
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Ababu
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $95815.17
+Hired: 03/05/2007
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Aldous
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $85581.1
+Hired: 09/08/1997
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Allotey
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $69864.06
+Hired: 06/27/1988
+Employment Type: Housing
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $147847.62
+Overtime Pay: $144160.7
+Hired: 11/04/1996
+Employment Type: 'Community Development'
+
+Employee: 'Bai
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.31
+Hired: 07/29/2013
+Employment Type: 'Asset Management'
+
+Employee: 'Beckwith
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $69897.1
+Hired: 10/17/1988
+Employment Type: 'Multi-Family Housing Program'
+
+Employee: 'Benitez
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $74701.81
+Overtime Pay: $76179.35
+Hired: 05/19/2006
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Blackwell
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106544.33
+Hired: 11/23/1987
+Employment Type: 'Housing Landlord and Tenant Mediation'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $105743.92
+Overtime Pay: $106469.91
+Hired: 01/06/1986
+Employment Type: 'Grants Management'
+
+Employee: 'Burke
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $83033.41
+Overtime Pay: $80428.15
+Hired: 10/21/2013
+Employment Type: 'Management Services'
+
+Employee: 'Bushell
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $42367.37
+Overtime Pay: $42131.92
+Hired: 05/18/2015
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Butler
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $99564.45
+Overtime Pay: $97862.93
+Hired: 11/13/1989
+Employment Type: 'Community Development Neighborhood Revitalization'
+
+Employee: 'Cager
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $135392.0
+Overtime Pay: $127091.84
+Hired: 09/02/2008
+Employment Type: 'Multi-Family Housing Program'
+
+Employee: 'Capobianco
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $93127.75
+Overtime Pay: $94630.53
+Hired: 03/20/1995
+Employment Type: 'Housing Landlord and Tenant Mediation'
+
+Employee: 'Cary
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $64541.64
+Overtime Pay: $63020.95
+Hired: 08/24/2009
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Cheatham
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.38
+Hired: 03/03/1997
+Employment Type: 'Community Development Neighborhood Revitalization'
+
+Employee: 'Clerkley
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $66443.06
+Overtime Pay: $65900.12
+Hired: 01/28/2013
+Employment Type: 'Housing Landlord and Tenant Mediation'
+
+Employee: 'Daza
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $81496.88
+Overtime Pay: $80231.5
+Hired: 12/13/2004
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Drymalski
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $105743.92
+Overtime Pay: $106468.66
+Hired: 05/11/1987
+Employment Type: 'Common Ownership Community Program'
+
+Employee: 'Edison
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106468.38
+Hired: 06/13/1988
+Employment Type: 'Housing Landlord and Tenant Mediation'
+
+Employee: 'Eloisa
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $80849.42
+Overtime Pay: $70096.74
+Hired: 09/02/2008
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Esterque
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $57594.06
+Overtime Pay: $58520.82
+Hired: 10/29/2001
+Employment Type: 'Management Services'
+
+Employee: 'Eversleigh
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $67206.0
+Overtime Pay: $17835.82
+Hired: 01/13/2003
+Employment Type: Licensing
+
+Employee: 'Fischer
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $94062.71
+Hired: 04/24/2000
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Goetzinger
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $132160.95
+Overtime Pay: $121771.15
+Hired: 08/21/2006
+Employment Type: 'Finance and Administration Division'
+
+Employee: 'Goff
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $102824.75
+Hired: 05/30/2006
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Greene
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $153412.57
+Overtime Pay: $149586.51
+Hired: 04/09/2012
+Employment Type: Housing
+
+Employee: 'Greene
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.57
+Hired: 02/21/2006
+Employment Type: 'Grants Management'
+
+Employee: 'Guillen
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $51670.26
+Overtime Pay: $52304.14
+Hired: 11/05/2012
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Hadrick
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $96197.88
+Overtime Pay: $98520.26
+Hired: 09/06/1994
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Hamilton
+Position: Parttime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $51332.0
+Overtime Pay: $51698.79
+Hired: 06/23/2008
+Employment Type: 'Asset Management'
+
+Employee: 'Hanson
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $53953.81
+Overtime Pay: $53591.05
+Hired: 02/06/2006
+Employment Type: 'Housing Administration'
+
+Employee: 'Harzinski
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $87731.63
+Hired: 07/03/2000
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Hill
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106469.51
+Hired: 05/22/1989
+Employment Type: Licensing
+
+Employee: 'Jack
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $43850.22
+Overtime Pay: $42533.1
+Hired: 10/07/2012
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Jolly
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $96212.68
+Hired: 12/20/1999
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Kargbo
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.5
+Hired: 03/26/2001
+Employment Type: 'Grants Management'
+
+Employee: 'Killian
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $130212.41
+Overtime Pay: $126964.56
+Hired: 07/29/1985
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Killingsworth
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106468.46
+Hired: 01/25/1987
+Employment Type: 'Housing Landlord and Tenant Mediation'
+
+Employee: 'Kinna
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $96197.88
+Overtime Pay: $96858.1
+Hired: 10/21/1985
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Koss
+Position: Parttime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $52871.96
+Overtime Pay: $69828.1
+Hired: 12/10/1984
+Employment Type: 'Housing Landlord and Tenant Mediation'
+
+Employee: 'LeGuellec
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $113073.47
+Overtime Pay: $112164.89
+Hired: 02/16/1999
+Employment Type: 'Management Services'
+
+Employee: 'Lundy
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $101901.18
+Overtime Pay: $98851.7
+Hired: 06/26/1995
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Mahmud
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.41
+Hired: 08/21/2006
+Employment Type: 'Community Development Neighborhood Revitalization'
+
+Employee: 'McCarthy
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $91571.74
+Overtime Pay: $91494.36
+Hired: 10/02/2006
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Mccray-Moody
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $126107.66
+Overtime Pay: $122962.79
+Hired: 01/29/1990
+Employment Type: 'Housing Landlord and Tenant Mediation'
+
+Employee: 'Mccreary
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $94062.59
+Hired: 04/24/2000
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Mchugh
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $128160.85
+Overtime Pay: $124963.87
+Hired: 08/15/1988
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Mejia
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $42367.73
+Overtime Pay: $41259.33
+Hired: 08/24/2015
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Mena-Amaya
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $46476.85
+Overtime Pay: $48942.16
+Hired: 09/05/2006
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Mordecai
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $69897.18
+Hired: 05/07/1973
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Morris
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $96197.88
+Overtime Pay: $99072.46
+Hired: 09/16/1985
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Moya
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $71493.37
+Hired: 07/25/1993
+Employment Type: 'Finance and Administration Division'
+
+Employee: 'Peters
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $77051.34
+Overtime Pay: $74994.25
+Hired: 12/27/2004
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Pillgreen
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $76661.33
+Overtime Pay: $74256.5
+Hired: 11/16/1998
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Price
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $73559.2
+Overtime Pay: $69505.5
+Hired: 01/06/1997
+Employment Type: Licensing
+
+Employee: 'Proano-Sanchez
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $57302.89
+Overtime Pay: $58256.36
+Hired: 07/12/2004
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Quarles
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $93467.48
+Hired: 06/12/2006
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Rhodes
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $51074.68
+Overtime Pay: $60128.64
+Hired: 11/16/2005
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Savage
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $86673.48
+Overtime Pay: $87276.52
+Hired: 02/12/1990
+Employment Type: 'Management Services'
+
+Employee: 'Schmiedel
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $75277.02
+Overtime Pay: $75800.74
+Hired: 03/01/1978
+Employment Type: 'Director Administration'
+
+Employee: 'Schwartz
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.76
+Hired: 12/26/2006
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Simpson
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $88096.37
+Overtime Pay: $86704.96
+Hired: 05/05/2014
+Employment Type: 'Affordable Housing Programs'
+
+Employee: 'Snetter-Carey
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $67206.0
+Overtime Pay: $68170.44
+Hired: 02/12/2001
+Employment Type: 'Community Development Neighborhood Revitalization'
+
+Employee: 'Snuggs
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $206000.0
+Overtime Pay: $213210.63
+Hired: 01/05/2015
+Employment Type: Director
+
+Employee: 'Stanley
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $105743.92
+Overtime Pay: $110753.38
+Hired: 03/06/1989
+Employment Type: 'Community Development Neighborhood Revitalization'
+
+Employee: 'Thom
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $94062.68
+Hired: 04/17/2000
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'Torrico
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $96419.09
+Hired: 02/28/2000
+Employment Type: 'Management Services'
+
+Employee: 'Travers
+Position: Parttime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $25903.5
+Overtime Pay: $27234.91
+Hired: 09/09/2013
+Employment Type: 'Housing Administration'
+
+Employee: 'Vinston
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $85117.0
+Overtime Pay: $84543.71
+Hired: 01/26/2015
+Employment Type: 'Multi-Family Housing Program'
+
+Employee: 'Wallace-Dennis
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $88834.2
+Overtime Pay: $85931.76
+Hired: 11/03/2003
+Employment Type: 'Asset Management'
+
+Employee: 'Watson
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $105743.92
+Overtime Pay: $106468.66
+Hired: 08/21/1989
+Employment Type: 'Multi-Family Housing Program'
+
+Employee: 'Whitby
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $F
+Gross Pay (2016): $63699.42
+Overtime Pay: $63121.07
+Hired: 10/29/2007
+Employment Type: 'Housing Code Enforcement'
+
+Employee: 'White
+Position: Fulltime-Regular
+Division: 'Department of Housing and Community Affairs'
+Annual Salary: $M
+Gross Pay (2016): $63176.75
+Overtime Pay: $61545.71
+Hired: 04/16/2007
+Employment Type: 'Housing Code Enforcement'
+

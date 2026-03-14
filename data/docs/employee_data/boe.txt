@@ -1,0 +1,244 @@
+DEPARTMENT: BOE
+============================================================
+
+Total Employees: 26
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Caro
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $52081.11
+Overtime Pay: $55865.36
+Hired: 12/15/2003
+Employment Type: 'Registration Services'
+
+Employee: 'Chapman
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $M
+Gross Pay (2016): $57476.06
+Overtime Pay: $60081.61
+Hired: 10/10/1995
+Employment Type: 'Polling Place Management'
+
+Employee: 'Chumble
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $56462.68
+Overtime Pay: $61414.92
+Hired: 01/02/2008
+Employment Type: 'Polling Place Management'
+
+Employee: 'Dorsey
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $77165.46
+Overtime Pay: $112120.41
+Hired: 01/23/1995
+Employment Type: 'Registration Services'
+
+Employee: 'Gonda
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $55956.05
+Overtime Pay: $64808.46
+Hired: 03/01/2000
+Employment Type: 'Absentee Voting'
+
+Employee: 'Gonda
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $56588.09
+Overtime Pay: $70003.4
+Hired: 08/30/1999
+Employment Type: 'Absentee Voting'
+
+Employee: 'Hamer
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $72866.64
+Overtime Pay: $98281.47
+Hired: 09/24/2007
+Employment Type: 'Election Judge Recruitment'
+
+Employee: 'Hulen
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $52081.11
+Overtime Pay: $59012.47
+Hired: 02/12/2004
+Employment Type: 'Registration Services'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $70402.55
+Overtime Pay: $92777.16
+Hired: 08/21/2006
+Employment Type: 'Election Judge Recruitment'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $62359.07
+Overtime Pay: $91883.68
+Hired: 05/19/2014
+Employment Type: 'Information Technology'
+
+Employee: 'Jurgensen
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $157996.4
+Overtime Pay: $154902.37
+Hired: 08/12/2001
+Employment Type: Director
+
+Employee: 'McLaughlin
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $130506.3
+Overtime Pay: $128230.12
+Hired: 07/16/2012
+Employment Type: 'Director\'s Office'
+
+Employee: 'Merino
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $49759.15
+Overtime Pay: $58516.08
+Hired: 07/18/2010
+Employment Type: 'Polling Place Management'
+
+Employee: 'Olivetti
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $M
+Gross Pay (2016): $50326.05
+Overtime Pay: $60613.29
+Hired: 11/26/2007
+Employment Type: 'Registration Services'
+
+Employee: 'Payne
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $68574.1
+Overtime Pay: $84485.38
+Hired: 09/23/1996
+Employment Type: 'Absentee Voting'
+
+Employee: 'Pena
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $M
+Gross Pay (2016): $63542.35
+Overtime Pay: $87417.54
+Hired: 09/28/1998
+Employment Type: 'Polling Place Management'
+
+Employee: 'Prince
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $52081.11
+Overtime Pay: $64042.75
+Hired: 02/09/2004
+Employment Type: 'Registration Services'
+
+Employee: 'Quarshie
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $M
+Gross Pay (2016): $72628.78
+Overtime Pay: $86844.33
+Hired: 02/21/2006
+Employment Type: 'Information Technology'
+
+Employee: 'Roher
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $112443.37
+Hired: 10/22/1984
+Employment Type: 'Director\'s Office'
+
+Employee: 'Ross
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $97546.52
+Overtime Pay: $116627.03
+Hired: 12/03/2007
+Employment Type: 'Information Technology'
+
+Employee: 'Rzeszut
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $79762.34
+Overtime Pay: $95584.76
+Hired: 08/07/2006
+Employment Type: 'Election Operations'
+
+Employee: 'Warner
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $68338.75
+Overtime Pay: $77527.76
+Hired: 11/04/2013
+Employment Type: 'Polling Place Management'
+
+Employee: 'White
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $76278.5
+Overtime Pay: $86048.62
+Hired: 02/08/2016
+Employment Type: 'Voter Services'
+
+Employee: 'White
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $M
+Gross Pay (2016): $63726.52
+Overtime Pay: $91406.18
+Hired: 08/24/1998
+Employment Type: 'Polling Place Management'
+
+Employee: 'Woods
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $F
+Gross Pay (2016): $84974.0
+Overtime Pay: $113678.62
+Hired: 06/25/2007
+Employment Type: 'Election Judge Recruitment'
+
+Employee: 'Zelaya
+Position: Fulltime-Regular
+Division: 'Board of Elections'
+Annual Salary: $M
+Gross Pay (2016): $81824.52
+Overtime Pay: $118053.61
+Hired: 11/20/2000
+Employment Type: 'Election Judge Recruitment'
+

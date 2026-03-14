@@ -1,0 +1,244 @@
+{
+  "description": "Example API requests for Enterprise Knowledge Assistant",
+  "base_url": "http://localhost:8000",
+  "requests": [
+    {
+      "name": "Health Check",
+      "method": "GET",
+      "endpoint": "/api/v1/health",
+      "description": "Check if the application is running and healthy",
+      "curl": "curl http://localhost:8000/api/v1/health",
+      "expected_status": 200,
+      "expected_response": {
+        "status": "healthy",
+        "app_name": "Enterprise Knowledge Assistant",
+        "environment": "development",
+        "vector_store_initialized": true
+      }
+    },
+    {
+      "name": "Knowledge Query - Sick Leave",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Ask about sick leave policy using RAG",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"How many sick days do employees get per year?\", \"include_sources\": true}'",
+      "body": {
+        "query": "How many sick days do employees get per year?",
+        "include_sources": true
+      },
+      "expected_intent": "KNOWLEDGE_RETRIEVAL",
+      "expected_tool": null
+    },
+    {
+      "name": "Knowledge Query - Annual Leave",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Ask about annual leave carryforward",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"Can I carry forward unused annual leave to next year?\", \"include_sources\": true}'",
+      "body": {
+        "query": "Can I carry forward unused annual leave to next year?",
+        "include_sources": true
+      },
+      "expected_intent": "KNOWLEDGE_RETRIEVAL",
+      "expected_tool": null
+    },
+    {
+      "name": "Knowledge Query - Password Requirements",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Ask about IT password requirements",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"What are the password requirements according to IT policy?\", \"include_sources\": true}'",
+      "body": {
+        "query": "What are the password requirements according to IT policy?",
+        "include_sources": true
+      },
+      "expected_intent": "KNOWLEDGE_RETRIEVAL",
+      "expected_tool": null
+    },
+    {
+      "name": "Knowledge Query - Onboarding",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Ask about employee onboarding process",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"What happens on the first day of employee onboarding?\", \"include_sources\": true}'",
+      "body": {
+        "query": "What happens on the first day of employee onboarding?",
+        "include_sources": true
+      },
+      "expected_intent": "KNOWLEDGE_RETRIEVAL",
+      "expected_tool": null
+    },
+    {
+      "name": "Knowledge Query - Parental Leave",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Ask about parental leave entitlements",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"How much parental leave do new parents get?\", \"include_sources\": true}'",
+      "body": {
+        "query": "How much parental leave do new parents get?",
+        "include_sources": true
+      },
+      "expected_intent": "KNOWLEDGE_RETRIEVAL",
+      "expected_tool": null
+    },
+    {
+      "name": "Calculator - Percentage",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Calculate percentage using agent routing",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"Calculate 18% of 4500\"}'",
+      "body": {
+        "query": "Calculate 18% of 4500"
+      },
+      "expected_intent": "CALCULATION",
+      "expected_tool": "calculator",
+      "expected_result": "810.0"
+    },
+    {
+      "name": "Calculator - GST Calculation",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Calculate GST amount",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"What is 18% GST on 5000 rupees?\"}'",
+      "body": {
+        "query": "What is 18% GST on 5000 rupees?"
+      },
+      "expected_intent": "CALCULATION",
+      "expected_tool": "calculator"
+    },
+    {
+      "name": "Calculator - Basic Math",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Basic arithmetic calculation",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"Calculate (100 + 250) * 3\"}'",
+      "body": {
+        "query": "Calculate (100 + 250) * 3"
+      },
+      "expected_intent": "CALCULATION",
+      "expected_tool": "calculator",
+      "expected_result": "1050"
+    },
+    {
+      "name": "System Status - Agent Query",
+      "method": "POST",
+      "endpoint": "/api/v1/ask",
+      "description": "Check system status through agent",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ask -H 'Content-Type: application/json' -d '{\"query\": \"What is the current system health status?\"}'",
+      "body": {
+        "query": "What is the current system health status?"
+      },
+      "expected_intent": "SYSTEM_STATUS",
+      "expected_tool": "system_status"
+    },
+    {
+      "name": "Calculator Tool Direct",
+      "method": "POST",
+      "endpoint": "/api/v1/tool/calculate",
+      "description": "Direct calculator tool access",
+      "curl": "curl -X POST http://localhost:8000/api/v1/tool/calculate -H 'Content-Type: application/json' -d '{\"expression\": \"25% of 1200\"}'",
+      "body": {
+        "expression": "25% of 1200"
+      },
+      "expected_result": "300.0"
+    },
+    {
+      "name": "Calculator Tool - Simple Division",
+      "method": "POST",
+      "endpoint": "/api/v1/tool/calculate",
+      "description": "Direct calculator for division",
+      "curl": "curl -X POST http://localhost:8000/api/v1/tool/calculate -H 'Content-Type: application/json' -d '{\"expression\": \"1000 / 4\"}'",
+      "body": {
+        "expression": "1000 / 4"
+      },
+      "expected_result": "250.0"
+    },
+    {
+      "name": "System Status Tool Direct",
+      "method": "GET",
+      "endpoint": "/api/v1/tool/system-status",
+      "description": "Direct system status tool access",
+      "curl": "curl http://localhost:8000/api/v1/tool/system-status",
+      "expected_status": 200,
+      "expected_response": {
+        "status": "healthy",
+        "components": {}
+      }
+    },
+    {
+      "name": "Document Ingestion - Check Existing",
+      "method": "POST",
+      "endpoint": "/api/v1/ingest",
+      "description": "Check if vector store exists and load it",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ingest -H 'Content-Type: application/json' -d '{\"force_reindex\": false}'",
+      "body": {
+        "force_reindex": false
+      },
+      "expected_status": 200
+    },
+    {
+      "name": "Document Ingestion - Force Reindex",
+      "method": "POST",
+      "endpoint": "/api/v1/ingest",
+      "description": "Force reindexing of all documents",
+      "curl": "curl -X POST http://localhost:8000/api/v1/ingest -H 'Content-Type: application/json' -d '{\"force_reindex\": true}'",
+      "body": {
+        "force_reindex": true
+      },
+      "expected_status": 200,
+      "note": "This will regenerate embeddings and recreate the vector store"
+    }
+  ],
+  "test_scenarios": [
+    {
+      "scenario": "Complete Workflow Test",
+      "description": "Test all major features in sequence",
+      "steps": [
+        "1. Check health endpoint",
+        "2. Ask a knowledge question",
+        "3. Perform a calculation",
+        "4. Check system status",
+        "5. Verify responses contain expected intents and tools"
+      ]
+    },
+    {
+      "scenario": "RAG Quality Test",
+      "description": "Test retrieval quality and relevance",
+      "steps": [
+        "1. Ask specific policy questions",
+        "2. Verify sources are included in response",
+        "3. Check that answers match document content",
+        "4. Test edge cases (questions not in documents)"
+      ]
+    },
+    {
+      "scenario": "Tool Integration Test",
+      "description": "Test tool calling and execution",
+      "steps": [
+        "1. Test calculator with various expressions",
+        "2. Verify system status returns valid metrics",
+        "3. Test direct tool endpoints",
+        "4. Verify agent correctly routes to tools"
+      ]
+    },
+    {
+      "scenario": "Error Handling Test",
+      "description": "Test system behavior with invalid inputs",
+      "steps": [
+        "1. Send empty query (should return validation error)",
+        "2. Send invalid calculation expression",
+        "3. Test non-existent endpoints (404)",
+        "4. Verify graceful error responses"
+      ]
+    }
+  ],
+  "postman_collection_note": "Import this JSON into Postman or use the curl commands directly in terminal",
+  "notes": [
+    "All requests assume the application is running on localhost:8000",
+    "Replace localhost with your server address if deployed remotely",
+    "OPENAI_API_KEY must be set in .env for LLM and embedding calls to work",
+    "Vector store must be initialized before querying (happens automatically on startup)",
+    "Use include_sources: true to see RAG retrieval sources",
+    "Check /docs endpoint for interactive API documentation"
+  ]
+}

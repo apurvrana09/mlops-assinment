@@ -1,0 +1,910 @@
+DEPARTMENT: POL
+============================================================
+
+Total Employees: 1844
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Aarhus
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $71225.98
+Hired: 09/22/1986
+Employment Type: 'MSB Information Mgmt and Tech Division Records Management Section'
+
+Employee: 'Aaron
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $97392.47
+Overtime Pay: $103088.48
+Hired: 09/12/1988
+Employment Type: 'ISB Major Crimes Division Fugitive Section'
+
+Employee: 'Abbamonte
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $70435.0
+Overtime Pay: $80926.43
+Hired: 07/16/2007
+Employment Type: 'PSB 6th District Special Assignment Team'
+
+Employee: 'Abdul-Ghani
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $47670.09
+Overtime Pay: $49336.12
+Hired: 02/05/2007
+Employment Type: 'FSB Traffic Division Automated Traffic Enforcement Section'
+
+Employee: 'Abell
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $41220.18
+Overtime Pay: $34473.61
+Hired: 02/22/2016
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Abkarian
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $21766.2
+Overtime Pay: $10926.71
+Hired: 03/08/2004
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Acevedo
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $53148.66
+Overtime Pay: $50369.05
+Hired: 10/20/2014
+Employment Type: 'MSB Information Management and Technology Division'
+
+Employee: 'Acosta Aguilar
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $16049.0
+Overtime Pay: $3266.4
+Hired: 02/15/2015
+Employment Type: 'MSB Personnel Division'
+
+Employee: 'Adami
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $86588.0
+Overtime Pay: $95579.0
+Hired: 07/21/2003
+Employment Type: 'ISB Criminal Investigations Division Financial Crimes Section'
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $70671.77
+Overtime Pay: $68271.21
+Hired: 11/24/2008
+Employment Type: 'MSB Management and Budget Division'
+
+Employee: 'Adamu
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $104650.35
+Hired: 08/05/1996
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Afifi
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $95263.92
+Overtime Pay: $95995.09
+Hired: 04/10/1989
+Employment Type: 'MSB Personnel Division'
+
+Employee: 'Afifi
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $60501.0
+Overtime Pay: $65089.73
+Hired: 07/16/2012
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Aguiniga
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $58455.0
+Overtime Pay: $73181.37
+Hired: 08/12/2013
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Ajani
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $48503.69
+Overtime Pay: $51774.02
+Hired: 12/01/2014
+Employment Type: 'FSB Animal Services Division'
+
+Employee: 'Akbarian
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $68131.46
+Overtime Pay: $66441.13
+Hired: 11/30/2015
+Employment Type: 'MSB Information Management and Technology Division Data Systems Section'
+
+Employee: 'Alahouzos
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $24134.31
+Overtime Pay: $26606.12
+Hired: 10/02/2000
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Alesich
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $72902.0
+Overtime Pay: $97773.48
+Hired: 07/17/2006
+Employment Type: 'PSB 1st District Patrol'
+
+Employee: 'Alexander
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $97392.47
+Overtime Pay: $110417.27
+Hired: 02/06/1995
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Alexander
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.46
+Hired: 12/01/1998
+Employment Type: 'ISB Major Crimes Division Victim Witness Assistance Section'
+
+Employee: 'Al-Hakim
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $65752.0
+Overtime Pay: $82504.14
+Hired: 07/18/2011
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $61725.0
+Overtime Pay: $67565.61
+Hired: 02/09/2015
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Almiggabber
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $78096.0
+Overtime Pay: $82815.49
+Hired: 07/19/2004
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Almy
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $64141.0
+Overtime Pay: $66840.44
+Hired: 04/16/2001
+Employment Type: 'FSB Traffic Division Automated Traffic Enforcement Section'
+
+Employee: 'Altobelli
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $72534.66
+Overtime Pay: $97643.35
+Hired: 06/20/1994
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Altshuler
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $53788.0
+Overtime Pay: $53071.21
+Hired: 08/12/2013
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Alvarez
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $78096.0
+Overtime Pay: $86802.96
+Hired: 07/19/2004
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Alvarez
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $65486.66
+Overtime Pay: $75194.67
+Hired: 09/15/1997
+Employment Type: 'MSB Information Mgmt and Tech Division Warrant Control Section'
+
+Employee: 'Amaya
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $70435.0
+Overtime Pay: $95777.74
+Hired: 06/11/2007
+Employment Type: 'PSB 6th District Special Assignment Team'
+
+Employee: 'Amaya
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $50211.0
+Overtime Pay: $22053.67
+Hired: 07/11/2016
+Employment Type: 'MSB Training and Education Division'
+
+Employee: 'Anastasi
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $97392.47
+Overtime Pay: $113359.48
+Hired: 09/23/1985
+Employment Type: 'PSB 2nd District Patrol'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $60402.79
+Overtime Pay: $60758.14
+Hired: 01/03/2012
+Employment Type: 'FSB Security Services Division'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $155693.29
+Overtime Pay: $158074.97
+Hired: 08/07/1989
+Employment Type: 'PSB 1st District Station'
+
+Employee: 'Andreallo
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $78096.0
+Overtime Pay: $83195.02
+Hired: 01/26/2004
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Andrews
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $50211.0
+Overtime Pay: $21760.98
+Hired: 07/11/2016
+Employment Type: 'MSB Training and Education Division'
+
+Employee: 'Angelis
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $83658.0
+Overtime Pay: $92121.44
+Hired: 01/17/2006
+Employment Type: 'PSB 2nd District Patrol'
+
+Employee: 'Anonsen
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $92756.7
+Overtime Pay: $104989.09
+Hired: 09/12/1988
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Ansari-Jaberi
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $67081.0
+Overtime Pay: $70928.45
+Hired: 02/24/2014
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Anselmo
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $44753.0
+Overtime Pay: $12129.76
+Hired: 09/06/2016
+Employment Type: 'FSB Animal Services Division'
+
+Employee: 'Anspach
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $75453.0
+Overtime Pay: $90508.13
+Hired: 07/18/2005
+Employment Type: 'PSB 4th District Community Action Team'
+
+Employee: 'Anzenberger
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $58455.0
+Overtime Pay: $63637.88
+Hired: 08/12/2013
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Apelquist
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $89620.0
+Overtime Pay: $103632.98
+Hired: 07/19/2004
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Araoz
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $17793.55
+Overtime Pay: $10662.45
+Hired: 08/26/2013
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Araujo
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $53788.0
+Overtime Pay: $72776.12
+Hired: 10/06/2014
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Archer
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $40113.28
+Overtime Pay: $39050.81
+Hired: 12/16/2013
+Employment Type: 'FSB Animal Services Division'
+
+Employee: 'Archer
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $78096.0
+Overtime Pay: $84829.78
+Hired: 01/16/2007
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Areson
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $51969.0
+Overtime Pay: $54040.22
+Hired: 06/01/2015
+Employment Type: 'PSB 2nd District Patrol'
+
+Employee: 'Argueta
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $65752.0
+Overtime Pay: $87225.03
+Hired: 07/12/2010
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Armagost
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $107128.71
+Overtime Pay: $113737.4
+Hired: 06/13/1994
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Arnold
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $89620.0
+Overtime Pay: $124012.07
+Hired: 01/14/2002
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Arsenault
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $75943.0
+Overtime Pay: $114510.34
+Hired: 01/12/2009
+Employment Type: 'FSB Traffic Division Alcohol Initiatives Section'
+
+Employee: 'Asher
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $122054.49
+Hired: 10/01/1990
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Ashford
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $68054.0
+Overtime Pay: $70109.94
+Hired: 07/16/2012
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Atack
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $72902.0
+Overtime Pay: $85888.99
+Hired: 01/16/2007
+Employment Type: 'PSB 6th District Special Assignment Team'
+
+Employee: 'Atherley
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $59638.0
+Overtime Pay: $71024.84
+Hired: 06/01/2015
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Aubrey
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $92756.7
+Overtime Pay: $92670.8
+Hired: 06/15/1994
+Employment Type: 'PSB 2nd District Patrol'
+
+Employee: 'Augustine
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $119032.41
+Overtime Pay: $120935.77
+Hired: 05/25/1997
+Employment Type: 'PSB 4th District Station'
+
+Employee: 'Augustin
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $72902.0
+Overtime Pay: $80443.74
+Hired: 11/13/2006
+Employment Type: 'ISB Criminal Investigations Division 4th District Investigative Section'
+
+Employee: 'Avelar
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $89620.0
+Overtime Pay: $99337.44
+Hired: 07/21/2003
+Employment Type: 'ISB Family Crimes Division Child Abuse Sexual Assault Section'
+
+Employee: 'Ax
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $21031.35
+Overtime Pay: $18648.97
+Hired: 03/04/2005
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Bachofsky
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $70435.0
+Overtime Pay: $88039.64
+Hired: 01/16/2007
+Employment Type: 'MSB Training and Education Division'
+
+Employee: 'Badgujar
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $59638.0
+Overtime Pay: $26181.86
+Hired: 07/11/2016
+Employment Type: 'MSB Training and Education Division'
+
+Employee: 'Badou
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $59242.3
+Overtime Pay: $74203.56
+Hired: 06/04/2008
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Bahm
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $103506.0
+Overtime Pay: $123168.3
+Hired: 01/26/2004
+Employment Type: 'HQ Office of the Chief'
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $92756.7
+Overtime Pay: $98974.5
+Hired: 09/18/1995
+Employment Type: 'PSB 2nd District Patrol'
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $59874.83
+Overtime Pay: $59558.31
+Hired: 10/15/2007
+Employment Type: 'MSB Information Mgmt and Tech Division Records Management Section'
+
+Employee: 'Bair
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $100006.0
+Overtime Pay: $105456.35
+Hired: 04/29/2002
+Employment Type: 'PSB 2nd District Patrol'
+
+Employee: 'Bakalis
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $94099.0
+Overtime Pay: $107999.74
+Hired: 07/17/2000
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $89620.0
+Overtime Pay: $94853.9
+Hired: 07/06/1998
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $103506.0
+Overtime Pay: $113628.43
+Hired: 09/07/1999
+Employment Type: 'HQ Office of the Chief Internal Affairs Division'
+
+Employee: 'Ballor
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $89620.0
+Overtime Pay: $93194.35
+Hired: 01/26/2004
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Baltz
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $72902.0
+Overtime Pay: $89904.19
+Hired: 07/17/2006
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Bandholz
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $107128.71
+Overtime Pay: $137478.36
+Hired: 02/06/1995
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Banker
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $56478.0
+Overtime Pay: $58938.99
+Hired: 02/24/2014
+Employment Type: 'PSB 6th District Patrol'
+
+Employee: 'Banks
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $39257.0
+Overtime Pay: $9434.42
+Hired: 09/19/2016
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Barahona
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $53788.0
+Overtime Pay: $61171.22
+Hired: 10/06/2014
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Barber
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $58455.0
+Overtime Pay: $66783.15
+Hired: 01/28/2013
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Barber
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $92756.7
+Overtime Pay: $95473.51
+Hired: 06/13/1994
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Bare
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $58455.0
+Overtime Pay: $64777.28
+Hired: 08/12/2013
+Employment Type: 'PSB 6th District Patrol'
+
+Employee: 'Barger
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $26208.35
+Overtime Pay: $24911.05
+Hired: 08/15/1994
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Barger
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $56478.0
+Overtime Pay: $65548.45
+Hired: 02/24/2014
+Employment Type: 'PSB 6th District Patrol'
+
+Employee: 'Bargeski
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $21031.35
+Overtime Pay: $9963.61
+Hired: 05/16/2005
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Barnes
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $92756.7
+Overtime Pay: $100248.35
+Hired: 09/18/1995
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Barrett
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $50211.0
+Overtime Pay: $22071.77
+Hired: 07/11/2016
+Employment Type: 'MSB Training and Education Division'
+
+Employee: 'Barros
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $68054.0
+Overtime Pay: $73136.4
+Hired: 01/04/1998
+Employment Type: 'ISB Family Crimes Division Child Abuse Sexual Assault Section'
+
+Employee: 'Barrows
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $56478.0
+Overtime Pay: $69441.08
+Hired: 02/24/2014
+Employment Type: 'PSB 3rd District Patrol'
+
+Employee: 'Barr
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $107128.71
+Overtime Pay: $126373.56
+Hired: 03/06/1995
+Employment Type: 'PSB 2nd District Patrol'
+
+Employee: 'Bartlett
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $18416.04
+Overtime Pay: $8896.23
+Hired: 08/16/2010
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Bartlett
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $95263.92
+Overtime Pay: $102199.05
+Hired: 07/23/1990
+Employment Type: 'FSB Animal Services Division'
+
+Employee: 'Baruch
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $92756.7
+Overtime Pay: $102074.87
+Hired: 05/22/1989
+Employment Type: 'PSB 4th District Patrol'
+
+Employee: 'Baskot
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $89620.0
+Overtime Pay: $107274.59
+Hired: 09/29/1997
+Employment Type: 'ISB Major Crimes Division Fugitive Section'
+
+Employee: 'Bass
+Position: Parttime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $21031.35
+Overtime Pay: $10685.53
+Hired: 02/07/2005
+Employment Type: 'FSB Traffic Division School Safety Section'
+
+Employee: 'Bateman-Taylor
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $39257.0
+Overtime Pay: $15411.81
+Hired: 07/25/2016
+Employment Type: 'FSB Security Services Division'
+
+Employee: 'Bates
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $90917.0
+Overtime Pay: $94922.03
+Hired: 07/17/2006
+Employment Type: 'PSB 5th District Patrol'
+
+Employee: 'Batres-Hernandez
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $75860.16
+Overtime Pay: $80425.01
+Hired: 07/25/2005
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Batterden
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $140419.59
+Hired: 09/08/1986
+Employment Type: 'Management Services Bureau'
+
+Employee: 'Baumbaugh
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $55139.73
+Overtime Pay: $54912.04
+Hired: 01/08/2001
+Employment Type: 'ISB Family Crimes Division'
+
+Employee: 'Baumgarten
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $72247.14
+Overtime Pay: $72145.66
+Hired: 10/03/2005
+Employment Type: 'MSB Communications Division'
+
+Employee: 'Baur
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $108263.09
+Hired: 07/30/2001
+Employment Type: 'FSB Media Services Division'
+
+Employee: 'Baxter
+Position: Fulltime-Regular
+Division: 'Department of Police'
+Annual Salary: $M
+Gross Pay (2016): $70435.0
+Overtime Pay: $95329.89
+Hired: 05/29/2007
+Employment Type: 'PSB 6th District Special Assignment Team'
+

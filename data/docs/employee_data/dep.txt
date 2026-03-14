@@ -1,0 +1,910 @@
+DEPARTMENT: DEP
+============================================================
+
+Total Employees: 160
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Agee
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $74426.11
+Overtime Pay: $71626.44
+Hired: 01/31/2011
+Employment Type: 'Management Services'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $76649.68
+Overtime Pay: $76000.29
+Hired: 03/19/2007
+Employment Type: 'Field Services'
+
+Employee: 'Ampadu
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103396.3
+Hired: 02/07/2000
+Employment Type: 'Solid Waste Northern Operations'
+
+Employee: 'Amtmann
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $82632.68
+Overtime Pay: $83474.97
+Hired: 01/14/2013
+Employment Type: Construction
+
+Employee: 'Arriaza
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $90738.67
+Overtime Pay: $92888.12
+Hired: 01/22/2007
+Employment Type: 'Water Quality Monitoring and Planning'
+
+Employee: 'Arurkar
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $86673.48
+Overtime Pay: $87276.09
+Hired: 07/24/1989
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Asadullah
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $112529.85
+Hired: 02/11/2001
+Employment Type: Construction
+
+Employee: 'Banks
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $43525.72
+Overtime Pay: $43703.28
+Hired: 01/24/2011
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Barton
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $55129.28
+Overtime Pay: $65156.54
+Hired: 07/27/2015
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $70422.0
+Overtime Pay: $70892.13
+Hired: 11/15/1999
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Birnesser
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $125000.0
+Overtime Pay: $14423.11
+Hired: 10/31/2016
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Bogle
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $111215.33
+Hired: 01/04/2010
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Boyle
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $83497.98
+Overtime Pay: $91906.74
+Hired: 01/25/1982
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Brunhart-Wiggins
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $106353.71
+Hired: 08/09/1999
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Bubar
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $162337.69
+Hired: 12/14/2015
+Employment Type: 'Management Services'
+
+Employee: 'Buhl
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $40885.13
+Overtime Pay: $42252.31
+Hired: 10/13/2008
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Buss
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $99035.7
+Hired: 07/28/1997
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Camera
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $100009.77
+Overtime Pay: $99077.29
+Hired: 03/05/2007
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Carbonell
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $63004.38
+Overtime Pay: $64844.25
+Hired: 03/11/2013
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Cardwell
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $77875.24
+Overtime Pay: $79628.42
+Hired: 10/13/2008
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Carson
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $116282.95
+Overtime Pay: $113384.02
+Hired: 01/18/2000
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Ciarametaro
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $84145.99
+Overtime Pay: $83361.67
+Hired: 03/02/2009
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Cole
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $94600.0
+Overtime Pay: $29108.01
+Hired: 08/22/2016
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Copiz
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $83155.12
+Overtime Pay: $82379.26
+Hired: 02/28/2011
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Corrick
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $104717.28
+Overtime Pay: $109473.42
+Hired: 04/11/1988
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Crutchfield
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $88136.59
+Hired: 01/29/1990
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Cruz
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $70249.5
+Overtime Pay: $53124.17
+Hired: 04/04/2016
+Employment Type: Construction
+
+Employee: 'Cubley
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $81066.0
+Overtime Pay: $86750.72
+Hired: 12/17/2001
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Davidson
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $161555.23
+Hired: 03/08/1999
+Employment Type: 'Solid Waste Northern Operations'
+
+Employee: 'Dawson
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $140700.0
+Overtime Pay: $102605.22
+Hired: 03/21/2016
+Employment Type: 'Watershed Management Capital Projects'
+
+Employee: 'Dennis
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $83497.98
+Overtime Pay: $86684.29
+Hired: 06/19/1988
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Dennis
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $63887.53
+Hired: 12/14/1992
+Employment Type: 'Stormwater Facility Inspection and Maintenance'
+
+Employee: 'Desai
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $93878.75
+Overtime Pay: $90811.62
+Hired: 11/04/2013
+Employment Type: Construction
+
+Employee: 'DeVillo
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $75362.93
+Overtime Pay: $77382.6
+Hired: 04/08/2013
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Dilima
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $83497.98
+Overtime Pay: $84072.7
+Hired: 09/30/1985
+Employment Type: 'Field Services'
+
+Employee: 'Dizelos
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $75000.0
+Overtime Pay: $23077.6
+Hired: 08/22/2016
+Employment Type: 'Water and Waste Water Management'
+
+Employee: 'Dorsey
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $93123.03
+Overtime Pay: $91290.76
+Hired: 06/12/2000
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Dorsey
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $67231.02
+Overtime Pay: $96325.58
+Hired: 10/13/2008
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Edmiston
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $108371.17
+Hired: 03/21/2005
+Employment Type: 'Stormwater Facility Inspection and Maintenance'
+
+Employee: 'Edwards
+Position:  Policy and Compliance'
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $154781.13
+Overtime Pay: $151332.81
+Hired: ?
+Employment Type: 'Environmental Planning
+
+Employee: 'Ekstrom
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $69895.63
+Overtime Pay: $68072.41
+Hired: 07/06/2006
+Employment Type: 'Field Services'
+
+Employee: 'Ellern
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $80499.91
+Overtime Pay: $78811.57
+Hired: 06/30/2014
+Employment Type: 'Water Quality Monitoring and Planning'
+
+Employee: 'Enciso
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $93861.6
+Overtime Pay: $90341.79
+Hired: 12/26/2006
+Employment Type: 'Solid Waste Northern Operations'
+
+Employee: 'English
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $97250.65
+Overtime Pay: $96722.1
+Hired: 01/20/2009
+Employment Type: 'Water Quality Monitoring and Planning'
+
+Employee: 'Ennis
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $115791.71
+Overtime Pay: $113213.53
+Hired: 11/13/2007
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Evans
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $81633.71
+Overtime Pay: $80661.04
+Hired: 03/24/2014
+Employment Type: 'Water Quality Monitoring and Planning'
+
+Employee: 'Fadden
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $76015.03
+Overtime Pay: $76538.1
+Hired: 10/20/1978
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Faunce
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $62517.39
+Overtime Pay: $62016.08
+Hired: 02/14/2011
+Employment Type: 'Management Services'
+
+Employee: 'Feldt
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $210120.0
+Overtime Pay: $217475.6
+Hired: 01/20/2015
+Employment Type: Director
+
+Employee: 'Fernandez
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $67206.0
+Overtime Pay: $70035.61
+Hired: 03/26/2001
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Fessehaie
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $50448.5
+Overtime Pay: $52748.21
+Hired: 04/29/2007
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Flabbi
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $85662.76
+Overtime Pay: $96806.81
+Hired: 10/13/2008
+Employment Type: 'Stormwater Facility Inspection and Maintenance'
+
+Employee: 'Fletcher
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $81066.0
+Overtime Pay: $97226.47
+Hired: 02/20/2001
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Fong
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $64872.74
+Overtime Pay: $62418.79
+Hired: 11/23/2009
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Fonseca
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $55129.28
+Overtime Pay: $53400.13
+Hired: 10/19/2015
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Forbes
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $60201.44
+Overtime Pay: $66781.27
+Hired: 02/16/1993
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Frank
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $81784.53
+Overtime Pay: $80386.8
+Hired: 05/20/2013
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Frechette
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $93220.75
+Hired: 08/01/1991
+Employment Type: 'Management Services'
+
+Employee: 'Fustero
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $93495.97
+Hired: 04/02/2001
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'George
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $97262.5
+Hired: 07/17/1989
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Gilbert
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $93412.94
+Hired: 08/18/1988
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Giorgis
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $46000.0
+Overtime Pay: $16583.04
+Hired: 08/08/2016
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Golder
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $67095.6
+Overtime Pay: $65601.69
+Hired: 07/15/2002
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Golfer
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $90000.0
+Overtime Pay: $31154.41
+Hired: 08/08/2016
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Gopenko
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $113949.1
+Hired: 01/06/2003
+Employment Type: 'Stormwater Facility Inspection and Maintenance'
+
+Employee: 'Green
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $63398.15
+Overtime Pay: $62150.56
+Hired: 06/14/2004
+Employment Type: 'Water Quality Monitoring and Planning'
+
+Employee: 'Gregg
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $109614.39
+Hired: 09/10/2001
+Employment Type: 'Stormwater Facility Inspection and Maintenance'
+
+Employee: 'Gupta
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $84974.0
+Overtime Pay: $85580.43
+Hired: 07/19/1999
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Hands
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $104717.28
+Overtime Pay: $105445.61
+Hired: 03/14/1994
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Herring
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $71830.44
+Overtime Pay: $96477.21
+Hired: 10/29/1979
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Hillard-Franklin
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $71267.51
+Overtime Pay: $80108.63
+Hired: 09/05/2006
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Hwang
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $105446.47
+Hired: 06/18/1990
+Employment Type: 'Management Services'
+
+Employee: 'James
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $69963.56
+Overtime Pay: $59056.09
+Hired: 09/19/2005
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Janashek
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $94063.25
+Hired: 01/02/1980
+Employment Type: 'Management Services'
+
+Employee: 'Jaua
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $100095.45
+Overtime Pay: $98255.41
+Hired: 05/30/2006
+Employment Type: 'Management Services'
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $70350.0
+Overtime Pay: $32606.06
+Hired: 06/27/2016
+Employment Type: 'Environmental Planning and Policy Implementation'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $84753.01
+Overtime Pay: $84292.42
+Hired: 01/10/2000
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $82390.34
+Overtime Pay: $81834.79
+Hired: 01/28/2013
+Employment Type: 'Environmental Planning and Policy Implementation'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $67007.32
+Overtime Pay: $77943.61
+Hired: 08/09/2004
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $89570.31
+Overtime Pay: $83993.35
+Hired: 06/02/2014
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Jordahl
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $91751.37
+Overtime Pay: $92381.32
+Hired: 03/06/1995
+Employment Type: 'Water Quality Monitoring and Planning'
+
+Employee: 'Kamazani
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $116285.97
+Overtime Pay: $117083.76
+Hired: 04/03/1995
+Employment Type: 'Water and Waste Water Management'
+
+Employee: 'Kao
+Position: Parttime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $18684.23
+Overtime Pay: $18172.05
+Hired: 09/09/2013
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Kao
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $140419.9
+Hired: 12/11/1989
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Keto
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $72677.03
+Overtime Pay: $71341.32
+Hired: 06/01/2015
+Employment Type: 'Environmental Planning and Policy Implementation'
+
+Employee: 'Kifle
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $63177.64
+Overtime Pay: $62888.32
+Hired: 02/06/2006
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Krumlauf
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $95516.06
+Hired: 12/19/1994
+Employment Type: 'Solid Waste Services Collection Operations'
+
+Employee: 'Ladana
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $113705.33
+Hired: 06/24/2002
+Employment Type: 'Solid Waste Northern Operations'
+
+Employee: 'Lake
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $161555.88
+Hired: 04/22/1985
+Employment Type: 'Water and Waste Water Management'
+
+Employee: 'Lam
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $49263.67
+Overtime Pay: $48549.63
+Hired: 04/21/2014
+Employment Type: 'Solid Waste Services Recycling'
+
+Employee: 'Lew
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $77098.49
+Overtime Pay: $75080.66
+Hired: 08/25/2014
+Employment Type: 'Stormwater Facility Inspection and Maintenance'
+
+Employee: 'Lichty
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $94413.38
+Overtime Pay: $90842.06
+Hired: 01/04/2010
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Liou
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $112962.2
+Hired: 12/01/2003
+Employment Type: 'Solid Waste Northern Operations'
+
+Employee: 'Liu
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $F
+Gross Pay (2016): $99939.88
+Overtime Pay: $96159.16
+Hired: 01/05/2009
+Employment Type: 'Stormwater Facility Inspection and Maintenance'
+
+Employee: 'Locke
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $175127.0
+Overtime Pay: $180755.19
+Hired: 03/03/1997
+Employment Type: 'Solid Waste Services Administration'
+
+Employee: 'Mack
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $64216.01
+Overtime Pay: $63367.82
+Hired: 04/09/2012
+Employment Type: 'Water Quality Monitoring and Planning'
+
+Employee: 'Malladi
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $102042.12
+Overtime Pay: $99469.41
+Hired: 01/27/2014
+Employment Type: 'Solid Waste Services Operations'
+
+Employee: 'Marshall
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $96197.88
+Overtime Pay: $96536.29
+Hired: 02/05/1996
+Employment Type: 'Watershed Restoration and Capital Projects'
+
+Employee: 'Martin
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $107657.0
+Overtime Pay: $108425.95
+Hired: 02/07/2000
+Employment Type: 'Field Services'
+
+Employee: 'McCann
+Position: Fulltime-Regular
+Division: 'Department of Environmental Protection'
+Annual Salary: $M
+Gross Pay (2016): $84968.68
+Overtime Pay: $84300.63
+Hired: 04/05/2004
+Employment Type: 'Field Services'
+

@@ -1,0 +1,910 @@
+DEPARTMENT: DTS
+============================================================
+
+Total Employees: 145
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Abera
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119584.75
+Hired: 03/07/2005
+Employment Type: 'ERP Technical Support'
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $80395.26
+Hired: 10/07/2013
+Employment Type: 'ETSD Telephone Services'
+
+Employee: 'Adcock
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $123803.77
+Overtime Pay: $120715.86
+Hired: 07/16/2012
+Employment Type: 'ETSD Radio Communications Services'
+
+Employee: 'Akinola
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $94062.96
+Hired: 05/15/2006
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Alcantara
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $95362.44
+Overtime Pay: $79812.62
+Hired: 02/08/2016
+Employment Type: 'Media Services'
+
+Employee: 'Alick
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $120768.0
+Overtime Pay: $122129.42
+Hired: 08/10/1992
+Employment Type: 'ESOD Core Services'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119754.61
+Hired: 02/23/2004
+Employment Type: 'ESOD Public Safety Data Support'
+
+Employee: 'Anglin
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $87298.39
+Overtime Pay: $100366.81
+Hired: 04/21/1991
+Employment Type: 'ETSD Telephone Services'
+
+Employee: 'Balasubramanian
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $140794.0
+Overtime Pay: $143377.67
+Hired: 02/24/2014
+Employment Type: 'ESOD Server Support'
+
+Employee: 'Barksdale
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.41
+Hired: 04/21/2003
+Employment Type: 'Cable Franchise Administration (CTV)'
+
+Employee: 'Battula
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $120768.0
+Overtime Pay: $121756.82
+Hired: 08/19/1985
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Behrooz
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.99
+Hired: 03/28/2003
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Bernard
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119131.06
+Hired: 05/05/1997
+Employment Type: 'EASD Geographic Information System'
+
+Employee: 'Better
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $133067.15
+Overtime Pay: $132687.0
+Hired: 12/27/1994
+Employment Type: 'Enterprise Services and Operations'
+
+Employee: 'Biggins
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.82
+Hired: 02/26/1990
+Employment Type: 'COO Office - Project Mangement Office'
+
+Employee: 'Bobb
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.83
+Hired: 08/24/1987
+Employment Type: 'EASD DCM Administration'
+
+Employee: 'Bowser
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $125884.02
+Overtime Pay: $125524.35
+Hired: 10/17/1994
+Employment Type: 'ESOD Data Center Operations'
+
+Employee: 'Brant
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $76675.72
+Overtime Pay: $72506.39
+Hired: 12/01/2014
+Employment Type: 'Enterprise Information Security Office'
+
+Employee: 'Burris
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $109029.33
+Hired: 01/21/1986
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Carew
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.9
+Hired: 03/07/2005
+Employment Type: 'Enterprise Information Security Office'
+
+Employee: 'Carney
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $68971.62
+Overtime Pay: $67902.58
+Hired: 08/16/2010
+Employment Type: 'Franchise Enforcement'
+
+Employee: 'Castner
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $135378.04
+Overtime Pay: $140270.68
+Hired: 05/05/2003
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Chan
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $149164.0
+Overtime Pay: $150228.9
+Hired: 11/17/2003
+Employment Type: 'ERP Technical Support'
+
+Employee: 'Chen
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.92
+Hired: 05/03/2004
+Employment Type: 'EASD - DCM Services'
+
+Employee: 'Chen
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $123369.32
+Hired: 10/17/2005
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Cheng
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $140794.0
+Overtime Pay: $141799.66
+Hired: 06/17/2002
+Employment Type: 'ESOD Core Services'
+
+Employee: 'Cheng
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $132977.16
+Hired: 02/25/2013
+Employment Type: 'ESOD Public Safety Data Support'
+
+Employee: 'Chen
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119584.74
+Hired: 11/29/1999
+Employment Type: 'EASD Geographic Information System'
+
+Employee: 'Chen
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $60403.27
+Overtime Pay: $59684.53
+Hired: 03/26/2012
+Employment Type: 'EASD Geographic Information System'
+
+Employee: 'Ciccantelli
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.91
+Hired: 07/18/1999
+Employment Type: 'ESOD Data Center Operations'
+
+Employee: 'Colbert
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $120768.0
+Overtime Pay: $144132.72
+Hired: 06/14/1982
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Dai
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119358.18
+Hired: 09/22/2003
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Daniel
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $135378.04
+Overtime Pay: $140270.89
+Hired: 10/18/1999
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Deputy
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $120768.0
+Overtime Pay: $128077.44
+Hired: 08/03/1987
+Employment Type: 'ETSD Radio Communications Services'
+
+Employee: 'Discini
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.9
+Hired: 09/23/2002
+Employment Type: 'Enterprise Information Security Office'
+
+Employee: 'Dodd
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $73365.0
+Overtime Pay: $64898.1
+Hired: 11/24/2014
+Employment Type: 'Enterprise Information Security Office'
+
+Employee: 'Dong
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $114116.68
+Overtime Pay: $111278.24
+Hired: 08/17/2009
+Employment Type: 'ESOD Server Support'
+
+Employee: 'Elliott
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $58581.96
+Overtime Pay: $57673.52
+Hired: 06/17/2013
+Employment Type: 'Cable Franchise Administration (CTV)'
+
+Employee: 'Farney
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $77834.64
+Overtime Pay: $77512.05
+Hired: 10/08/2012
+Employment Type: 'Media Services'
+
+Employee: 'Feng
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $116707.64
+Overtime Pay: $117694.24
+Hired: 04/20/2015
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Fogle
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $81066.0
+Overtime Pay: $88938.72
+Hired: 10/28/2002
+Employment Type: 'ETSD Radio Communications Services'
+
+Employee: 'Forney
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $78251.45
+Overtime Pay: $77375.87
+Hired: 08/30/2010
+Employment Type: 'Franchise Enforcement'
+
+Employee: 'Fouant
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.9
+Hired: 04/06/1998
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Galic
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $156509.22
+Overtime Pay: $162321.77
+Hired: 06/10/2002
+Employment Type: 'Enterprise Applications and Solutions'
+
+Employee: 'Gasca
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $110000.0
+Overtime Pay: $38077.21
+Hired: 08/08/2016
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Gault
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $83497.98
+Overtime Pay: $85512.97
+Hired: 07/02/1990
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Georgestone
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $69887.59
+Hired: 09/19/1988
+Employment Type: 'COO Office - Management Services'
+
+Employee: 'Gillick
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $135063.16
+Overtime Pay: $136027.1
+Hired: 05/19/2003
+Employment Type: 'COO Office - Project Mangement Office'
+
+Employee: 'Gittes
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.9
+Hired: 10/28/1996
+Employment Type: 'ESOD Data Center Operations'
+
+Employee: 'Graham
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $107657.0
+Overtime Pay: $110565.91
+Hired: 04/16/2007
+Employment Type: 'Media Services'
+
+Employee: 'Greenberg
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $69697.63
+Hired: 12/11/1989
+Employment Type: 'COO Office - Management Services'
+
+Employee: 'Grover
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $104388.57
+Overtime Pay: $104630.22
+Hired: 01/08/2007
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Harper
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $135378.04
+Overtime Pay: $140271.67
+Hired: 09/09/2002
+Employment Type: 'ESOD Server Support'
+
+Employee: 'Henderson
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $165231.42
+Overtime Pay: $163262.04
+Hired: 03/21/2005
+Employment Type: 'CIO Office - Integrated Justice Information Systems'
+
+Employee: 'Herrera
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $152941.69
+Hired: 01/05/2009
+Employment Type: 'CIOs Office'
+
+Employee: 'Hiltz
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $81066.0
+Overtime Pay: $91961.73
+Hired: 03/06/2006
+Employment Type: 'ETSD Radio Communications Services'
+
+Employee: 'Holliday
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $137481.65
+Hired: 05/31/2005
+Employment Type: 'ESOD Public Safety Data Support'
+
+Employee: 'Jenkins
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119471.49
+Hired: 04/10/1989
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $136461.32
+Hired: 08/04/2008
+Employment Type: 'ESOD Public Safety Data Support'
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119471.65
+Hired: 05/17/2004
+Employment Type: 'EASD DCM Administration'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $73161.42
+Overtime Pay: $73938.03
+Hired: 11/26/2007
+Employment Type: 'ETSD Telephone Services'
+
+Employee: 'Jose
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119669.71
+Hired: 03/09/2015
+Employment Type: 'ERP Technical Support'
+
+Employee: 'Jose
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $140794.0
+Overtime Pay: $142503.37
+Hired: 02/24/2014
+Employment Type: 'ERP Technical Support'
+
+Employee: 'Kaki
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $126000.0
+Overtime Pay: $43615.8
+Hired: 08/08/2016
+Employment Type: 'ERP Financials'
+
+Employee: 'Kaminski
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $83497.98
+Overtime Pay: $98759.64
+Hired: 07/30/1990
+Employment Type: 'ETSD Radio Communications Services'
+
+Employee: 'Keating
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $117226.13
+Overtime Pay: $114302.7
+Hired: 01/20/1987
+Employment Type: 'Media Services'
+
+Employee: 'Kebede
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $101000.0
+Overtime Pay: $31077.6
+Hired: 08/22/2016
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Kees
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $73108.08
+Overtime Pay: $92462.85
+Hired: 09/23/2013
+Employment Type: 'ETSD Telephone Services'
+
+Employee: 'Kenny
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $94062.75
+Hired: 07/16/2012
+Employment Type: 'Media Services'
+
+Employee: 'Kline
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.93
+Hired: 01/21/1986
+Employment Type: 'EASD Geographic Information System'
+
+Employee: 'Klinger
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $175110.42
+Overtime Pay: $181612.99
+Hired: 10/05/1998
+Employment Type: 'COO Office'
+
+Employee: 'Knuppel
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $175110.42
+Overtime Pay: $180720.57
+Hired: 12/31/2001
+Employment Type: 'CIO Office - Public Safety Systems Modernization'
+
+Employee: 'Konkus
+Position:  Compensation & Labor Distribution'
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $137885.64
+Hired: ?
+Employment Type: 'ERP Payroll
+
+Employee: 'Kumar
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.91
+Hired: 05/03/2004
+Employment Type: 'EASD - DCM Services'
+
+Employee: 'Kuo
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.92
+Hired: 12/13/1993
+Employment Type: 'Enterprise Telecommunications Services'
+
+Employee: 'Leaman
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.91
+Hired: 06/05/2000
+Employment Type: 'ESOD Public Safety Data Support'
+
+Employee: 'Le
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119544.91
+Hired: 10/18/1999
+Employment Type: 'ESOD Public Safety Data Support'
+
+Employee: 'Lewis
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.91
+Hired: 10/03/2005
+Employment Type: 'COO Office - Project Mangement Office'
+
+Employee: 'Lin
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.9
+Hired: 06/03/2002
+Employment Type: 'ESOD Public Safety Data Support'
+
+Employee: 'Li
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119927.99
+Hired: 12/13/2004
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Luh
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.91
+Hired: 03/30/2009
+Employment Type: 'COO Office - Project Mangement Office'
+
+Employee: 'Luton
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $62777.97
+Overtime Pay: $62732.37
+Hired: 08/07/2000
+Employment Type: 'COO Office - Management Services'
+
+Employee: 'Mack
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.82
+Hired: 09/06/1988
+Employment Type: 'ESOD Core Services'
+
+Employee: 'Maddela
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $140700.0
+Overtime Pay: $64912.3
+Hired: 06/27/2016
+Employment Type: 'ERP Financials'
+
+Employee: 'Malcom
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.87
+Hired: 12/12/1994
+Employment Type: 'ESOD Core Services'
+
+Employee: 'Marotta-Glavinic
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $129833.85
+Overtime Pay: $119567.55
+Hired: 12/30/1996
+Employment Type: 'ERP Budgeting'
+
+Employee: 'Martin
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106469.74
+Hired: 08/17/1987
+Employment Type: 'COO Office - Management Services'
+
+Employee: 'Matthews
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $68971.62
+Overtime Pay: $68199.35
+Hired: 08/30/2010
+Employment Type: 'Franchise Enforcement'
+
+Employee: 'Men
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $120768.0
+Overtime Pay: $122589.85
+Hired: 11/20/1995
+Employment Type: 'ESOD Server Support'
+
+Employee: 'Michalak
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $151344.13
+Overtime Pay: $147569.35
+Hired: 09/22/2014
+Employment Type: 'ERP Division Chief\'s Office'
+
+Employee: 'Miller
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.94
+Hired: 06/03/2002
+Employment Type: 'COO Office - Project Mangement Office'
+
+Employee: 'Milo
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74327.62
+Hired: 10/15/2007
+Employment Type: 'CIOs Office'
+
+Employee: 'Nelson
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $113453.3
+Overtime Pay: $109808.38
+Hired: 09/08/1986
+Employment Type: 'ESOD Data Center Operations'
+
+Employee: 'Nelson
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $120265.74
+Hired: 03/02/2009
+Employment Type: 'ETSD Network Services'
+
+Employee: 'Ni
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $135187.92
+Overtime Pay: $139532.56
+Hired: 08/24/1987
+Employment Type: 'COO Office - Management Services'
+
+Employee: 'Nwelih-Cole
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $106833.29
+Overtime Pay: $104175.72
+Hired: 08/07/2006
+Employment Type: 'Enterprise Information Security Office'
+
+Employee: 'Oneda-Brown
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106469.56
+Hired: 04/24/1989
+Employment Type: 'COO Office - Management Services'
+
+Employee: 'Osborne
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $107657.0
+Overtime Pay: $108426.04
+Hired: 03/22/1999
+Employment Type: 'COO Office - Management Services'
+
+Employee: 'Pappachan
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $118771.74
+Hired: 02/11/2013
+Employment Type: 'EASD Web and Mobile Applications'
+
+Employee: 'Plucinski
+Position: Fulltime-Regular
+Division: 'Department of Technology Services'
+Annual Salary: $F
+Gross Pay (2016): $175127.0
+Overtime Pay: $181630.75
+Hired: 09/01/1972
+Employment Type: 'ERP Division Chief\'s Office'
+

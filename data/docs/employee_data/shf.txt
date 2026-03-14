@@ -1,0 +1,910 @@
+DEPARTMENT: SHF
+============================================================
+
+Total Employees: 180
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $87844.88
+Hired: 09/29/1997
+Employment Type: 'Court and Transport'
+
+Employee: 'Alderton
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $98285.96
+Hired: 08/19/1996
+Employment Type: 'Court and Transport'
+
+Employee: 'Aloi
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $74424.0
+Overtime Pay: $73468.27
+Hired: 07/19/2004
+Employment Type: Evictions
+
+Employee: 'Amerson
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $105962.65
+Hired: 03/04/1991
+Employment Type: 'Court and Transport'
+
+Employee: 'Aramayo
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $50785.86
+Overtime Pay: $52340.25
+Hired: 06/01/2015
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Arentowicz
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $85405.0
+Overtime Pay: $91403.49
+Hired: 01/14/2002
+Employment Type: 'Warrant Section'
+
+Employee: 'Athey
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $56580.0
+Overtime Pay: $59002.98
+Hired: 01/28/2013
+Employment Type: 'Courthouse Security'
+
+Employee: 'Austin
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $77029.0
+Overtime Pay: $96949.95
+Hired: 02/03/2003
+Employment Type: 'Courthouse Security'
+
+Employee: 'Balaras
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $64854.0
+Overtime Pay: $67673.97
+Hired: 01/14/2008
+Employment Type: 'Child Support'
+
+Employee: 'Balser
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $99727.91
+Hired: 03/12/2001
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Baxter
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $93945.0
+Overtime Pay: $98542.22
+Hired: 04/27/1998
+Employment Type: 'Court and Transport'
+
+Employee: 'Bean
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $128560.48
+Overtime Pay: $130672.99
+Hired: 07/09/1984
+Employment Type: 'Court and Transport'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $101587.83
+Hired: 09/18/1995
+Employment Type: Evictions
+
+Employee: 'Bettis
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $48616.35
+Overtime Pay: $58014.19
+Hired: 04/28/2008
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Black
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $96381.61
+Hired: 03/03/1997
+Employment Type: 'Court and Transport'
+
+Employee: 'Bonanno
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $148310.73
+Overtime Pay: $150036.76
+Hired: 01/09/1989
+Employment Type: Administration
+
+Employee: 'Bonanno
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $106448.44
+Overtime Pay: $110561.23
+Hired: 09/12/1988
+Employment Type: 'Court and Transport'
+
+Employee: 'Bouknight
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $64854.0
+Overtime Pay: $71063.04
+Hired: 01/13/2008
+Employment Type: 'Court and Transport'
+
+Employee: 'Boyd
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $47693.0
+Overtime Pay: $20234.4
+Hired: 07/11/2016
+Employment Type: Administration
+
+Employee: 'Boyd
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $49364.0
+Overtime Pay: $53006.36
+Hired: 06/01/2015
+Employment Type: 'Court and Transport'
+
+Employee: 'Boylan
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $67126.0
+Overtime Pay: $66571.46
+Hired: 07/16/2007
+Employment Type: 'Civil Process'
+
+Employee: 'Breazeale
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $47693.0
+Overtime Pay: $20244.2
+Hired: 07/11/2016
+Employment Type: Administration
+
+Employee: 'Brickles
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $71908.0
+Overtime Pay: $74333.58
+Hired: 01/18/2005
+Employment Type: 'Civil Process'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $77029.0
+Overtime Pay: $84359.01
+Hired: 07/21/2003
+Employment Type: 'Court and Transport'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $98761.28
+Hired: 07/05/1998
+Employment Type: 'Court and Transport'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $87967.15
+Overtime Pay: $95107.96
+Hired: 06/13/1994
+Employment Type: 'Warrant Section'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $47693.0
+Overtime Pay: $20244.2
+Hired: 07/11/2016
+Employment Type: Administration
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $128560.48
+Overtime Pay: $130550.23
+Hired: 06/02/1980
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Brubacher
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $79728.0
+Overtime Pay: $84021.1
+Hired: 02/03/2003
+Employment Type: 'Warrant Section'
+
+Employee: 'Budzenski
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $113446.83
+Hired: 09/18/1995
+Employment Type: 'Court and Transport'
+
+Employee: 'Bundy
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $106000.36
+Hired: 07/17/2000
+Employment Type: 'Child Support'
+
+Employee: 'Buttrey
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $77029.0
+Overtime Pay: $92157.28
+Hired: 07/21/2003
+Employment Type: 'Courthouse Security'
+
+Employee: 'Cabrera
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $47693.0
+Overtime Pay: $55785.07
+Hired: 02/09/2015
+Employment Type: Administration
+
+Employee: 'Caceres
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $67126.0
+Overtime Pay: $74308.93
+Hired: 01/16/2006
+Employment Type: 'Court and Transport'
+
+Employee: 'Calantonio
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $148310.87
+Overtime Pay: $150851.52
+Hired: 06/21/1978
+Employment Type: Administration
+
+Employee: 'Carew
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $67126.0
+Overtime Pay: $69800.53
+Hired: 02/06/2006
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Clifford
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $49364.0
+Overtime Pay: $55349.97
+Hired: 06/01/2015
+Employment Type: 'Court and Transport'
+
+Employee: 'Clingenpeel
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $79728.0
+Overtime Pay: $88601.26
+Hired: 07/22/2002
+Employment Type: 'Courthouse Security'
+
+Employee: 'Collins
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $96667.36
+Hired: 08/19/1996
+Employment Type: 'Courthouse Security'
+
+Employee: 'Crutchfield
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $48616.35
+Overtime Pay: $53574.33
+Hired: 04/28/2008
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Culver
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $69475.0
+Overtime Pay: $74927.63
+Hired: 07/17/2006
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Cupeta
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $67126.0
+Overtime Pay: $69991.64
+Hired: 01/16/2007
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Davies
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $103771.64
+Hired: 01/24/1988
+Employment Type: 'Civil Process'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $54402.73
+Overtime Pay: $53403.2
+Hired: 06/03/2013
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Debley
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $58562.0
+Overtime Pay: $57890.09
+Hired: 07/16/2012
+Employment Type: 'Civil Process'
+
+Employee: 'Defriece
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $77029.0
+Overtime Pay: $78859.97
+Hired: 07/21/2003
+Employment Type: 'Court and Transport'
+
+Employee: 'Deleon
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $67206.0
+Overtime Pay: $74587.79
+Hired: 02/22/2005
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Doherty
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $106448.44
+Overtime Pay: $110072.7
+Hired: 09/06/1988
+Employment Type: Administration
+
+Employee: 'Doherty
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $51091.0
+Overtime Pay: $53776.9
+Hired: 10/06/2014
+Employment Type: 'Court and Transport'
+
+Employee: 'Donnelly
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $86598.02
+Hired: 03/12/2001
+Employment Type: 'Court and Transport'
+
+Employee: 'Duckett
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $64854.0
+Overtime Pay: $56630.19
+Hired: 01/14/2008
+Employment Type: 'Court and Transport'
+
+Employee: 'D\'Uva
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $69475.0
+Overtime Pay: $84642.52
+Hired: 12/26/2006
+Employment Type: 'Court and Transport'
+
+Employee: 'Dykhoff
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $47693.0
+Overtime Pay: $20234.4
+Hired: 07/11/2016
+Employment Type: Administration
+
+Employee: 'Eng
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $87967.15
+Overtime Pay: $92917.25
+Hired: 09/18/1995
+Employment Type: 'Court and Transport'
+
+Employee: 'Espinas
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $69475.0
+Overtime Pay: $78021.64
+Hired: 01/17/2006
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Fairfax
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $90006.97
+Overtime Pay: $88701.58
+Hired: 04/18/2005
+Employment Type: Administration
+
+Employee: 'Fee
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $79728.0
+Overtime Pay: $80899.98
+Hired: 07/22/2002
+Employment Type: 'Courthouse Security'
+
+Employee: 'Fisher
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $49364.0
+Overtime Pay: $54412.9
+Hired: 06/01/2015
+Employment Type: 'Court and Transport'
+
+Employee: 'Fitzpatrick
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $87967.15
+Overtime Pay: $89920.41
+Hired: 02/23/1987
+Employment Type: 'Civil Process'
+
+Employee: 'Foster
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $60201.44
+Overtime Pay: $60614.78
+Hired: 04/30/1990
+Employment Type: 'Warrant Section'
+
+Employee: 'Funt
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $106448.44
+Overtime Pay: $112374.44
+Hired: 07/07/1989
+Employment Type: 'Court and Transport'
+
+Employee: 'Garms
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $87967.15
+Overtime Pay: $91581.49
+Hired: 06/13/1994
+Employment Type: Attachments
+
+Employee: 'Garten
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $118184.16
+Hired: 10/16/1989
+Employment Type: 'Court and Transport'
+
+Employee: 'Gault
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $85405.0
+Overtime Pay: $86949.47
+Hired: 11/08/1999
+Employment Type: 'Court and Transport'
+
+Employee: 'Giles
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $74424.0
+Overtime Pay: $84637.96
+Hired: 07/19/2004
+Employment Type: 'Court and Transport'
+
+Employee: 'Gomes
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $67206.0
+Overtime Pay: $77841.88
+Hired: 07/19/1999
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Grant
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $64854.0
+Overtime Pay: $78035.47
+Hired: 10/31/2005
+Employment Type: 'Warrant Section'
+
+Employee: 'Grant
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $106448.44
+Overtime Pay: $110971.09
+Hired: 08/07/1989
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Green
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $87967.15
+Overtime Pay: $97250.65
+Hired: 10/04/1993
+Employment Type: 'Court and Transport'
+
+Employee: 'Hancock
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $52563.37
+Overtime Pay: $41711.45
+Hired: 11/04/2013
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Hans
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $64854.0
+Overtime Pay: $78489.27
+Hired: 07/14/2008
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Harrington
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $49364.0
+Overtime Pay: $49756.61
+Hired: 06/01/2015
+Employment Type: 'Court and Transport'
+
+Employee: 'Henderson
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $106448.44
+Overtime Pay: $108493.28
+Hired: 09/02/1986
+Employment Type: 'Child Support'
+
+Employee: 'Hendrick
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $93945.0
+Overtime Pay: $116863.01
+Hired: 03/03/1997
+Employment Type: 'Court and Transport'
+
+Employee: 'Hidalgo
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $104725.68
+Hired: 09/18/1995
+Employment Type: 'Warrant Section'
+
+Employee: 'Hottinger
+Position: Parttime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $41533.31
+Overtime Pay: $52095.71
+Hired: 01/02/1990
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Hurtt
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $47693.0
+Overtime Pay: $20270.9
+Hired: 07/11/2016
+Employment Type: Administration
+
+Employee: 'Ibanez
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $64854.0
+Overtime Pay: $73469.36
+Hired: 01/14/2008
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Ibarra
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $71908.0
+Overtime Pay: $74949.81
+Hired: 07/18/2005
+Employment Type: 'Warrant Section'
+
+Employee: 'Iem
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $67126.0
+Overtime Pay: $72647.05
+Hired: 01/16/2007
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Iheme
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $41873.93
+Overtime Pay: $41641.09
+Hired: 01/31/2013
+Employment Type: 'Civil Process'
+
+Employee: 'Ingram
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $91445.27
+Hired: 09/29/1997
+Employment Type: 'Child Support'
+
+Employee: 'James
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $45028.5
+Overtime Pay: $14344.47
+Hired: 10/17/2013
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'James
+Position: Parttime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $25420.64
+Overtime Pay: $25730.35
+Hired: 07/27/2015
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $74424.0
+Overtime Pay: $76776.76
+Hired: 07/19/2004
+Employment Type: Administration
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $87967.15
+Overtime Pay: $96538.81
+Hired: 10/10/1984
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $93945.0
+Overtime Pay: $100998.48
+Hired: 03/12/2001
+Employment Type: 'Court and Transport'
+
+Employee: 'Kane
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $128560.48
+Overtime Pay: $131202.79
+Hired: 01/24/1988
+Employment Type: Administration
+
+Employee: 'Keen
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $74424.0
+Overtime Pay: $75985.31
+Hired: 03/12/2000
+Employment Type: 'Court and Transport'
+
+Employee: 'Kendall
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $56580.0
+Overtime Pay: $58704.41
+Hired: 08/12/2013
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Kifer
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $91255.17
+Hired: 01/14/2002
+Employment Type: 'Warrant Section'
+
+Employee: 'Kirby
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $74424.0
+Overtime Pay: $74519.86
+Hired: 07/19/2004
+Employment Type: Evictions
+
+Employee: 'Leadore
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $47693.0
+Overtime Pay: $20244.2
+Hired: 07/11/2016
+Employment Type: Administration
+
+Employee: 'Lea
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $51091.0
+Overtime Pay: $53510.67
+Hired: 10/06/2014
+Employment Type: 'Civil Process'
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $75277.02
+Overtime Pay: $75800.92
+Hired: 07/09/1990
+Employment Type: Administration
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $85405.0
+Overtime Pay: $105230.39
+Hired: 11/08/1999
+Employment Type: 'Court and Transport'
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $102646.24
+Hired: 09/06/1994
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Lehman
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $96763.35
+Overtime Pay: $110162.31
+Hired: 02/06/1995
+Employment Type: 'Civil Process'
+
+Employee: 'Lewis
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $106448.44
+Overtime Pay: $109522.76
+Hired: 01/14/1991
+Employment Type: 'Sheriff Domestic Violence'
+
+Employee: 'Linehan
+Position: Fulltime-Regular
+Division: 'Sheriff\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $49364.0
+Overtime Pay: $49988.8
+Hired: 06/01/2015
+Employment Type: 'Court and Transport'
+

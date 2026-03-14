@@ -1,0 +1,185 @@
+EMPLOYEE ONBOARDING STANDARD OPERATING PROCEDURE
+
+Document Version: 3.1
+Last Updated: March 1, 2026
+Owner: Human Resources Department
+
+PURPOSE
+This SOP defines the standardized process for onboarding new employees to ensure consistent, efficient, and comprehensive integration into the organization.
+
+SCOPE
+This procedure applies to all new hires across all departments and levels.
+
+RESPONSIBILITIES
+- HR Department: Overall coordination and compliance
+- IT Department: Technology setup and access provisioning
+- Direct Manager: Role-specific training and integration
+- Buddy/Mentor: Day-to-day guidance and support
+
+PRE-ARRIVAL (Week Before Start Date)
+
+1. Documentation Preparation
+   - Generate employee ID and email address
+   - Prepare employment contract and offer letter
+   - Create onboarding checklist
+   - Assign workspace and equipment
+
+2. IT Setup
+   - Create user accounts (email, intranet, systems)
+   - Prepare laptop/workstation with required software
+   - Generate temporary password and access credentials
+   - Set up phone extension if applicable
+
+3. Workspace Preparation
+   - Clean and organize workspace
+   - Stock office supplies
+   - Prepare welcome kit (company handbook, branded items)
+   - Set up desk phone and nameplate
+
+4. Team Communication
+   - Notify team of new hire arrival
+   - Assign onboarding buddy
+   - Schedule team introduction meeting
+   - Add to relevant distribution lists
+
+DAY ONE
+
+Morning (9:00 AM - 12:00 PM)
+1. Welcome and Reception (30 min)
+   - Greet at reception
+   - Building access card issuance
+   - Tour of facilities
+   - Emergency procedures briefing
+
+2. HR Orientation (2 hours)
+   - Complete I-9 and tax forms
+   - Benefits enrollment
+   - Company policies review
+   - Sign confidentiality agreements
+   - Provide employee handbook
+
+3. IT Setup (1 hour)
+   - Laptop and equipment distribution
+   - Login credential setup
+   - Email and communication tools training
+   - VPN and security protocols
+
+Afternoon (1:00 PM - 5:00 PM)
+4. Department Introduction (1 hour)
+   - Meet with direct manager
+   - Team introductions
+   - Review organizational structure
+   - Discuss role expectations
+
+5. Initial Training (2 hours)
+   - Company mission and values
+   - Products/services overview
+   - Key processes and workflows
+   - Introduction to current projects
+
+6. Buddy System Introduction (1 hour)
+   - Meet assigned buddy
+   - Discuss buddy program expectations
+   - Schedule regular check-ins
+   - Lunch/coffee introduction
+
+FIRST WEEK
+
+Daily Activities
+- Morning check-in with manager (15 min)
+- Structured learning sessions
+- Shadow team members
+- End-of-day reflection with buddy
+
+Key Milestones
+- Complete compliance training modules
+- Set up development environment
+- Attend department meetings
+- Review first-month objectives
+
+Training Modules (to be completed)
+- Information Security Awareness (2 hours)
+- Workplace Safety (1 hour)
+- Diversity and Inclusion (1 hour)
+- Company Systems Training (3 hours)
+- Role-specific software training (varies)
+
+FIRST MONTH
+
+Week 2-4 Activities
+- Regular 1-on-1s with manager (weekly)
+- Buddy check-ins (twice weekly)
+- Attend cross-functional meetings
+- Begin taking on project responsibilities
+- Complete all assigned training modules
+
+30-Day Check-in
+- HR meeting to address concerns
+- Manager performance discussion
+- Benefits questions and adjustments
+- Feedback on onboarding experience
+
+FIRST 90 DAYS
+
+Key Objectives
+- Full integration into team workflows
+- Independent project ownership
+- Building internal network
+- Understanding company culture
+
+60-Day Review
+- Formal review with manager
+- Goal setting for remainder of probation
+- Identify development areas
+- Adjust onboarding plan if needed
+
+90-Day Probation Review
+- Comprehensive performance evaluation
+- Decision on permanent employment
+- Career development planning
+- Salary review (if applicable)
+
+ONBOARDING CHECKLIST
+
+HR Tasks
+☐ Employment contract signed
+☐ I-9 and tax forms completed
+☐ Benefits enrolled
+☐ Employee handbook acknowledged
+☐ Emergency contact information collected
+☐ Background check completed
+
+IT Tasks
+☐ Email account created
+☐ System access provisioned
+☐ Equipment issued
+☐ Software licenses assigned
+☐ Security training completed
+☐ VPN access configured
+
+Manager Tasks
+☐ Welcome email sent
+☐ First week schedule created
+☐ 30-60-90 day plan developed
+☐ Buddy assigned
+☐ Workspace prepared
+☐ Team introduction completed
+
+Employee Tasks
+☐ All forms submitted
+☐ Training modules completed
+☐ Company handbook read
+☐ Laptop setup finalized
+☐ Team members met
+☐ First project assigned
+
+ESCALATION
+Issues or concerns during onboarding should be escalated to:
+- HR Manager: hr.manager@company.com
+- IT Support: itsupport@company.com (ext. 6000)
+- Facilities: facilities@company.com (ext. 7000)
+
+CONTINUOUS IMPROVEMENT
+Feedback on the onboarding process is collected at 30, 60, and 90 days to continuously improve the experience.
+
+For questions about this SOP, contact the HR Department.

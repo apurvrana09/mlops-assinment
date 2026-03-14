@@ -1,0 +1,28 @@
+DEPARTMENT: MPB
+============================================================
+
+Total Employees: 2
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Curtis
+Position: Parttime-Regular
+Division: 'Merit System Protection Board Department'
+Annual Salary: $F
+Gross Pay (2016): $35630.4
+Overtime Pay: $15142.92
+Hired: 07/11/2016
+Employment Type: 'Merit System Protection Board'
+
+Employee: 'Martin
+Position: Parttime-Regular
+Division: 'Merit System Protection Board Department'
+Annual Salary: $M
+Gross Pay (2016): $111964.91
+Overtime Pay: $101099.88
+Hired: 06/29/2015
+Employment Type: 'Executive Secretary'
+

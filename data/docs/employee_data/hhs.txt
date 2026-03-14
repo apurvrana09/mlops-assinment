@@ -1,0 +1,910 @@
+DEPARTMENT: HHS
+============================================================
+
+Total Employees: 1556
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Aaron
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $107000.24
+Hired: 11/19/1989
+Employment Type: 'Adult Protective and Case Management Services'
+
+Employee: 'Abdelmoniem
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $64788.65
+Overtime Pay: $62588.67
+Hired: 11/17/2014
+Employment Type: 'Head Start'
+
+Employee: 'Abebe
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $152343.2
+Overtime Pay: $170004.54
+Hired: 12/01/2003
+Employment Type: 'STD and HIV Services'
+
+Employee: 'Abelove
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $97190.31
+Overtime Pay: $95354.22
+Hired: 06/26/2006
+Employment Type: 'Adult Protective and Case Management Services'
+
+Employee: 'Abouraya
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $17269.0
+Overtime Pay: $16705.32
+Hired: 05/04/2010
+Employment Type: 'Community Support Network for People with Disabilities'
+
+Employee: 'Achiaw
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $97912.0
+Overtime Pay: $98612.02
+Hired: 01/16/1990
+Employment Type: 'Medical Assistance Eligibility Services'
+
+Employee: 'Adarkwa
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $72445.29
+Overtime Pay: $70738.23
+Hired: 08/03/1992
+Employment Type: 'Emergency Housing Assistance'
+
+Employee: 'Addy
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $54272.21
+Overtime Pay: $58599.26
+Hired: 05/14/2007
+Employment Type: 'Income Supports'
+
+Employee: 'Ade
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $94373.24
+Overtime Pay: $92012.84
+Hired: 09/17/2007
+Employment Type: 'Adult Protective Services - Nurse Assessment'
+
+Employee: 'Adetunji
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $83497.98
+Overtime Pay: $84072.82
+Hired: 10/19/1988
+Employment Type: 'Medical Assistance Eligibility Services'
+
+Employee: 'Adetunji-Sherman
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $96197.88
+Overtime Pay: $96963.15
+Hired: 05/18/1988
+Employment Type: 'Permanent Supportive Housing'
+
+Employee: 'Adjei
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $76015.03
+Overtime Pay: $76536.76
+Hired: 03/14/1994
+Employment Type: 'Home Care Services'
+
+Employee: 'Afful
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $42792.0
+Overtime Pay: $6583.6
+Hired: 10/17/2016
+Employment Type: 'Income Supports'
+
+Employee: 'Agugua
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $80947.6
+Overtime Pay: $79459.58
+Hired: 03/26/2012
+Employment Type: 'Area Health Centers'
+
+Employee: 'Aguilar De Rivas
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $57300.0
+Overtime Pay: $9272.73
+Hired: 10/17/2016
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Aguilar
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $28461.33
+Overtime Pay: $12980.54
+Hired: 07/26/2016
+Employment Type: 'School Health Services Center'
+
+Employee: 'Aguilera
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $64827.88
+Overtime Pay: $68038.33
+Hired: 03/21/2005
+Employment Type: 'Medical Assistance Eligibility Services'
+
+Employee: 'Aguirre
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $58322.67
+Overtime Pay: $59804.2
+Hired: 06/12/2006
+Employment Type: 'Area Health Centers'
+
+Employee: 'Aguirre
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $73810.48
+Overtime Pay: $72835.92
+Hired: 04/07/2014
+Employment Type: 'Latino Health Initiative'
+
+Employee: 'Aguirre
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $51355.01
+Overtime Pay: $52203.86
+Hired: 10/30/2006
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Agyeman
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $70319.8
+Overtime Pay: $68936.73
+Hired: 06/23/2008
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Ahluwalia
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $228383.0
+Overtime Pay: $236377.0
+Hired: 02/13/2007
+Employment Type: 'Director\'s Office'
+
+Employee: 'Ahmad
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $50785.5
+Overtime Pay: $48715.52
+Hired: 07/28/2014
+Employment Type: 'Income Supports'
+
+Employee: 'Ahmed
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $37838.73
+Overtime Pay: $30993.38
+Hired: 08/01/2011
+Employment Type: 'School Health Services'
+
+Employee: 'Akalegbere
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $40452.28
+Overtime Pay: $42401.23
+Hired: 05/21/2012
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Akenten
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $42792.0
+Overtime Pay: $34635.77
+Hired: 02/22/2016
+Employment Type: 'Income Supports'
+
+Employee: 'Akuchie
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $89952.79
+Overtime Pay: $89306.48
+Hired: 01/23/2008
+Employment Type: 'Tuberculosis Program'
+
+Employee: 'Al-Araj
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $74146.46
+Overtime Pay: $76093.09
+Hired: 03/19/2001
+Employment Type: 'Income Supports'
+
+Employee: 'Albanes
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $72967.96
+Overtime Pay: $70868.96
+Hired: 08/20/2007
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Albuquerque
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $89079.0
+Overtime Pay: $94076.81
+Hired: 03/28/1999
+Employment Type: 'Income Supports'
+
+Employee: 'Albuquerque
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $69218.79
+Overtime Pay: $68573.72
+Hired: 03/03/2003
+Employment Type: 'Medical Assistance Eligibility Services'
+
+Employee: 'Alder
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $61917.2
+Overtime Pay: $54722.02
+Hired: 11/14/2005
+Employment Type: 'Income Supports'
+
+Employee: 'Alejo
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $56387.0
+Overtime Pay: $49179.3
+Hired: 02/08/2016
+Employment Type: 'Child and Adolescent Mental Health Clinic Services'
+
+Employee: 'Alexander
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $37838.46
+Overtime Pay: $30875.88
+Hired: 08/06/2012
+Employment Type: 'School Health Services'
+
+Employee: 'Alfaro
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $51355.84
+Overtime Pay: $54862.46
+Hired: 03/30/2009
+Employment Type: 'Positive Youth Development'
+
+Employee: 'Alfonso
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $97074.01
+Overtime Pay: $97213.47
+Hired: 05/03/2004
+Employment Type: 'Environmental Health and Regulatory Services'
+
+Employee: 'Al-Hakim
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $91139.47
+Overtime Pay: $100373.18
+Hired: 05/10/2010
+Employment Type: '24 Hours Crisis Center'
+
+Employee: 'Ali
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $66639.25
+Overtime Pay: $63367.1
+Hired: 07/01/2013
+Employment Type: 'Early Childhood Services'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $78387.85
+Overtime Pay: $58816.41
+Hired: 07/30/2013
+Employment Type: 'School Health Services'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $86721.89
+Overtime Pay: $72000.73
+Hired: 02/22/2005
+Employment Type: 'Behavioral Health Planning and Management'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $70866.46
+Overtime Pay: $68013.82
+Hired: 07/07/1996
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Alvarado
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $46698.0
+Overtime Pay: $82670.13
+Hired: 07/30/2012
+Employment Type: 'Chief Office of Community Affairs'
+
+Employee: 'Alvarado
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $58360.55
+Overtime Pay: $58696.51
+Hired: 08/24/2015
+Employment Type: 'Child and Adolescent Mental Health Clinic Services'
+
+Employee: 'Alvarez
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $48593.64
+Overtime Pay: $49349.64
+Hired: 08/13/2012
+Employment Type: 'Positive Youth Development'
+
+Employee: 'Amadei
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $88700.01
+Overtime Pay: $70255.21
+Hired: 08/06/2012
+Employment Type: 'School Health Services'
+
+Employee: 'Amaefuna
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $35552.39
+Overtime Pay: $19388.46
+Hired: 04/07/2015
+Employment Type: 'School Health Services'
+
+Employee: 'Amanuel
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $97912.0
+Overtime Pay: $96363.72
+Hired: 04/19/2004
+Employment Type: 'Area Health Centers'
+
+Employee: 'Ambush
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $44853.06
+Overtime Pay: $59149.32
+Hired: 01/08/2007
+Employment Type: 'Adult Protective and Case Management Services'
+
+Employee: 'Amenu
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $76139.65
+Overtime Pay: $77317.4
+Hired: 11/13/2000
+Employment Type: 'Income Supports'
+
+Employee: 'Ames
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $44727.53
+Overtime Pay: $43615.76
+Hired: 08/10/2015
+Employment Type: 'Income Supports'
+
+Employee: 'Amparo
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $54605.45
+Overtime Pay: $54491.02
+Hired: 04/16/2007
+Employment Type: 'Emergency Housing Assistance'
+
+Employee: 'Andaya
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $66971.24
+Overtime Pay: $68897.99
+Hired: 02/19/2008
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $102363.04
+Hired: 02/01/1999
+Employment Type: 'Emergency Housing Assistance'
+
+Employee: 'Anderson
+Position:  Accountability and Customer Service'
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $105897.33
+Hired: ?
+Employment Type: 'Planning
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $80378.16
+Overtime Pay: $77765.41
+Hired: 12/01/2003
+Employment Type: 'Income Supports'
+
+Employee: 'Andrade
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $60051.29
+Overtime Pay: $62591.78
+Hired: 08/09/2004
+Employment Type: 'Area Health Centers'
+
+Employee: 'Andrews
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $132782.98
+Overtime Pay: $130908.16
+Hired: 07/02/2012
+Employment Type: 'Early Childhood Services'
+
+Employee: 'Angel
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $78895.54
+Overtime Pay: $79925.02
+Hired: 06/05/2000
+Employment Type: 'Income Supports'
+
+Employee: 'Aplan
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $130842.19
+Overtime Pay: $128280.47
+Hired: 05/14/2001
+Employment Type: 'Disease Control'
+
+Employee: 'App
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $39163.74
+Overtime Pay: $32399.23
+Hired: 02/19/2008
+Employment Type: 'School Health Services'
+
+Employee: 'Aradom
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $52563.37
+Overtime Pay: $54327.84
+Hired: 03/11/2013
+Employment Type: 'Income Supports'
+
+Employee: 'Aradom
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $50785.5
+Overtime Pay: $50069.99
+Hired: 08/11/2014
+Employment Type: 'Income Supports'
+
+Employee: 'Arefian
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $78446.81
+Overtime Pay: $63556.59
+Hired: 07/30/2012
+Employment Type: 'School Health Services'
+
+Employee: 'Arevalo
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $57244.34
+Overtime Pay: $58551.78
+Hired: 06/25/2007
+Employment Type: 'Positive Youth Development'
+
+Employee: 'Argueta
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $69054.01
+Overtime Pay: $69329.37
+Hired: 06/19/2000
+Employment Type: 'Aging and Disability Resource Unit'
+
+Employee: 'Arnaiz
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $98027.49
+Overtime Pay: $97017.59
+Hired: 09/05/2006
+Employment Type: 'Early Childhood Services'
+
+Employee: 'Arrascue
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $51941.91
+Overtime Pay: $52181.32
+Hired: 10/01/2007
+Employment Type: 'Maternity Dental'
+
+Employee: 'Arrington
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $51576.21
+Overtime Pay: $43237.86
+Hired: 10/04/1999
+Employment Type: 'School Health Services'
+
+Employee: 'Arthur
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $68595.41
+Overtime Pay: $67941.31
+Hired: 04/10/2012
+Employment Type: 'Clinical Assessment and Triage Services'
+
+Employee: 'Arzate
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $43425.63
+Overtime Pay: $38270.09
+Hired: 11/29/2004
+Employment Type: 'School Health Services'
+
+Employee: 'Atkinson
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $71256.97
+Hired: 10/17/1994
+Employment Type: 'Contract Team'
+
+Employee: 'Atobe
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $36797.13
+Overtime Pay: $30135.08
+Hired: 07/28/2014
+Employment Type: 'School Health Services'
+
+Employee: 'Austin
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $95315.03
+Overtime Pay: $75653.03
+Hired: 03/20/2006
+Employment Type: 'School Health Services'
+
+Employee: 'Avellanet
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $59000.0
+Overtime Pay: $20537.33
+Hired: 08/08/2016
+Employment Type: 'Victim Assistance and Sexual Assault Program'
+
+Employee: 'Avila
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $47940.52
+Overtime Pay: $49895.53
+Hired: 04/21/2014
+Employment Type: 'Adult Behavioral Health Services'
+
+Employee: 'Aviv
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $60403.27
+Overtime Pay: $60512.58
+Hired: 01/27/2014
+Employment Type: 'Area Agency on Aging Administration'
+
+Employee: 'Awasom-Ntumazah
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $46517.91
+Overtime Pay: $39022.6
+Hired: 11/04/2002
+Employment Type: 'School Health Services'
+
+Employee: 'Aybar
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $82490.06
+Overtime Pay: $83230.2
+Hired: 07/09/2007
+Employment Type: 'Jail Addiction Services'
+
+Employee: 'Aybar-Torres
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $94098.25
+Overtime Pay: $95025.83
+Hired: 06/28/1993
+Employment Type: 'Victim Assistance and Sexual Assault Program'
+
+Employee: 'Azagba
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $69349.64
+Overtime Pay: $68613.04
+Hired: 03/19/2007
+Employment Type: 'Service Coordination and Individual Support Services'
+
+Employee: 'Azarm
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $96092.51
+Overtime Pay: $96190.0
+Hired: 07/03/2000
+Employment Type: 'Child Welfare Services'
+
+Employee: 'Azar
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $97000.0
+Overtime Pay: $26099.95
+Hired: 01/31/1994
+Employment Type: 'Child and Adolescent Mental Health Clinic Services'
+
+Employee: 'Azzi
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $51574.16
+Overtime Pay: $48179.0
+Hired: 02/14/2000
+Employment Type: 'School Health Services'
+
+Employee: 'Baah
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $61394.74
+Overtime Pay: $60663.65
+Hired: 06/12/2006
+Employment Type: 'Medical Assistance Eligibility Services'
+
+Employee: 'Baber
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $94413.38
+Overtime Pay: $91205.65
+Hired: 11/21/2011
+Employment Type: 'Infants and Toddlers'
+
+Employee: 'Bacchus-Messerli
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $48844.15
+Overtime Pay: $40959.12
+Hired: 03/10/2003
+Employment Type: 'School Health Services'
+
+Employee: 'Baez
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $64614.65
+Overtime Pay: $60751.87
+Hired: 01/24/2005
+Employment Type: 'Victim Assistance and Sexual Assault Program'
+
+Employee: 'Bailer
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $87676.86
+Overtime Pay: $114922.33
+Hired: 08/25/2014
+Employment Type: '24 Hours Crisis Center'
+
+Employee: 'Bailey-Johnson
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $83497.98
+Overtime Pay: $84072.07
+Hired: 01/16/1978
+Employment Type: 'STD and HIV Services'
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $M
+Gross Pay (2016): $67461.19
+Overtime Pay: $65257.78
+Hired: 08/11/2014
+Employment Type: 'Behavioral Health Community Support Services'
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $95265.37
+Overtime Pay: $94454.31
+Hired: 02/20/2007
+Employment Type: 'Behavioral Health Planning and Management'
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $83497.98
+Overtime Pay: $85710.79
+Hired: 02/04/1991
+Employment Type: 'Medical Assistance Eligibility Services'
+
+Employee: 'Balentine
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $97190.31
+Overtime Pay: $101050.32
+Hired: 06/25/2007
+Employment Type: 'Adult Protective and Case Management Services'
+
+Employee: 'Ballard
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $68935.88
+Hired: 01/02/1990
+Employment Type: 'Area Health Centers'
+
+Employee: 'Ball
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $132163.58
+Overtime Pay: $130298.53
+Hired: 06/01/1987
+Employment Type: 'Adult Shelters'
+
+Employee: 'Balmer
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $73434.0
+Overtime Pay: $61830.87
+Hired: 03/05/2001
+Employment Type: 'Head Start/Pre-K (Health)'
+
+Employee: 'Baltimore
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $94088.81
+Hired: 07/10/2006
+Employment Type: 'Human Resources'
+
+Employee: 'Banks
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $83497.98
+Overtime Pay: $84072.55
+Hired: 03/22/1989
+Employment Type: 'Rental Assistance'
+
+Employee: 'Barahow
+Position: Fulltime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $62429.35
+Overtime Pay: $61607.46
+Hired: 11/13/2006
+Employment Type: 'Rental Assistance'
+
+Employee: 'Barati
+Position: Parttime-Regular
+Division: 'Department of Health and Human Services'
+Annual Salary: $F
+Gross Pay (2016): $43422.51
+Overtime Pay: $36401.28
+Hired: 10/31/2005
+Employment Type: 'School Health Services'
+

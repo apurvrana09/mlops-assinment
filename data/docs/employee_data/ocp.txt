@@ -1,0 +1,154 @@
+DEPARTMENT: OCP
+============================================================
+
+Total Employees: 16
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $99036.83
+Overtime Pay: $100881.54
+Hired: 02/06/2006
+Employment Type: Investigations
+
+Employee: 'Broberg
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $66745.25
+Overtime Pay: $65518.4
+Hired: 04/24/1989
+Employment Type: Operations
+
+Employee: 'Carew
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $M
+Gross Pay (2016): $49104.51
+Overtime Pay: $47564.46
+Hired: 09/22/2008
+Employment Type: Director
+
+Employee: 'Carter
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $105484.43
+Hired: 09/10/1984
+Employment Type: Operations
+
+Employee: 'Escobar
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $66704.77
+Overtime Pay: $67902.07
+Hired: 02/09/2015
+Employment Type: Investigations
+
+Employee: 'Friedman
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $M
+Gross Pay (2016): $165288.0
+Overtime Pay: $171074.92
+Hired: 06/30/1980
+Employment Type: Director
+
+Employee: 'Margolis
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106469.43
+Hired: 02/22/1994
+Employment Type: Investigations
+
+Employee: 'Matthews-Alexander
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106468.43
+Hired: 02/13/1989
+Employment Type: Investigations
+
+Employee: 'Numbers
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $M
+Gross Pay (2016): $105743.92
+Overtime Pay: $106026.42
+Hired: 06/20/1994
+Employment Type: Investigations
+
+Employee: 'Parks
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $M
+Gross Pay (2016): $93450.27
+Overtime Pay: $90275.14
+Hired: 11/24/2008
+Employment Type: Investigations
+
+Employee: 'Prather
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74328.89
+Hired: 02/08/1982
+Employment Type: Operations
+
+Employee: 'Rezvani
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $129142.5
+Overtime Pay: $89395.03
+Hired: 04/04/2016
+Employment Type: Investigations
+
+Employee: 'Rosado
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $M
+Gross Pay (2016): $105743.92
+Overtime Pay: $108834.99
+Hired: 10/03/1994
+Employment Type: Investigations
+
+Employee: 'Ruiz
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $F
+Gross Pay (2016): $40368.82
+Overtime Pay: $40870.92
+Hired: 10/20/2014
+Employment Type: Operations
+
+Employee: 'Simpson
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $M
+Gross Pay (2016): $67235.26
+Overtime Pay: $66782.77
+Hired: 01/26/2015
+Employment Type: Investigations
+
+Employee: 'Vega
+Position: Fulltime-Regular
+Division: 'Office of Consumer Protection'
+Annual Salary: $M
+Gross Pay (2016): $71175.95
+Overtime Pay: $70719.81
+Hired: 10/29/2007
+Employment Type: Investigations
+

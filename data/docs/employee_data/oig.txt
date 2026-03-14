@@ -1,0 +1,64 @@
+DEPARTMENT: OIG
+============================================================
+
+Total Employees: 6
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Blansitt
+Position: Fulltime-Regular
+Division: 'Office of the Inspector General'
+Annual Salary: $M
+Gross Pay (2016): $169627.18
+Overtime Pay: $167166.42
+Hired: 04/26/2011
+Employment Type: Director
+
+Employee: 'Habermeier
+Position: Fulltime-Regular
+Division: 'Office of the Inspector General'
+Annual Salary: $F
+Gross Pay (2016): $95696.1
+Overtime Pay: $92844.34
+Hired: 09/12/2011
+Employment Type: 'Inspector General Staff'
+
+Employee: 'Hummel
+Position: Fulltime-Regular
+Division: 'Office of the Inspector General'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $160481.02
+Hired: 06/28/2011
+Employment Type: 'Inspector General Staff'
+
+Employee: 'Morgan
+Position: Fulltime-Regular
+Division: 'Office of the Inspector General'
+Annual Salary: $M
+Gross Pay (2016): $109727.59
+Overtime Pay: $106468.17
+Hired: 12/05/2011
+Employment Type: 'Inspector General Staff'
+
+Employee: 'Wilkins
+Position: Fulltime-Regular
+Division: 'Office of the Inspector General'
+Annual Salary: $F
+Gross Pay (2016): $80000.0
+Overtime Pay: $31577.71
+Hired: 07/11/2016
+Employment Type: 'Inspector General Staff'
+
+Employee: 'Willoughby
+Position: Fulltime-Regular
+Division: 'Office of the Inspector General'
+Annual Salary: $M
+Gross Pay (2016): $104017.5
+Overtime Pay: $100618.54
+Hired: 11/02/2015
+Employment Type: 'Inspector General Staff'
+

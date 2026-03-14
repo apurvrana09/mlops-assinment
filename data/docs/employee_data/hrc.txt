@@ -1,0 +1,82 @@
+DEPARTMENT: HRC
+============================================================
+
+Total Employees: 8
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Ahmed
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $M
+Gross Pay (2016): $58605.82
+Overtime Pay: $65793.25
+Hired: 10/14/2002
+Employment Type: 'Director\'s Office'
+
+Employee: 'Alvarez
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $M
+Gross Pay (2016): $92229.93
+Overtime Pay: $93730.41
+Hired: 11/20/2000
+Employment Type: Compliance
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $M
+Gross Pay (2016): $97103.07
+Overtime Pay: $95694.52
+Hired: 04/22/1996
+Employment Type: Compliance
+
+Employee: 'Garcia
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $F
+Gross Pay (2016): $106461.04
+Overtime Pay: $105253.23
+Hired: 12/21/2009
+Employment Type: Compliance
+
+Employee: 'Greene
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $F
+Gross Pay (2016): $95372.89
+Overtime Pay: $94360.08
+Hired: 03/13/2000
+Employment Type: Compliance
+
+Employee: 'Kopyto
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $M
+Gross Pay (2016): $91532.03
+Overtime Pay: $90070.12
+Hired: 09/30/1996
+Employment Type: Compliance
+
+Employee: 'Marshall
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $70468.78
+Hired: 10/24/1988
+Employment Type: Compliance
+
+Employee: 'Stowe
+Position: Fulltime-Regular
+Division: 'Office of Human Rights'
+Annual Salary: $M
+Gross Pay (2016): $166078.77
+Overtime Pay: $165050.89
+Hired: 09/22/2008
+Employment Type: Director
+

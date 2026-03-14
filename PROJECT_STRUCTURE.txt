@@ -1,0 +1,46 @@
+.
+├── API_TESTING_GUIDE.md
+├── app
+│   ├── agents
+│   │   ├── graph.py
+│   │   ├── nodes.py
+│   │   └── state.py
+│   ├── api
+│   │   └── routes.py
+│   ├── core
+│   │   ├── config.py
+│   │   ├── logger.py
+│   │   └── prompts.py
+│   ├── main.py
+│   ├── rag
+│   │   ├── embeddings.py
+│   │   ├── ingest.py
+│   │   ├── loader.py
+│   │   ├── retriever.py
+│   │   └── splitter.py
+│   ├── schemas
+│   │   ├── request.py
+│   │   └── response.py
+│   └── tools
+│       ├── calculator.py
+│       └── system_status.py
+├── ARCHITECTURE.md
+├── data
+│   └── docs
+│       ├── it_guidelines.txt
+│       ├── leave_policy.txt
+│       └── onboarding_sop.txt
+├── docker-compose.yml
+├── Dockerfile
+├── example_requests.json
+├── PROJECT_STRUCTURE.txt
+├── quick-start.sh
+├── README.md
+├── requirements.txt
+├── storage
+│   └── vectorstore
+├── SUBMISSION_SUMMARY.md
+└── tests
+    └── test_api.py
+
+13 directories, 31 files

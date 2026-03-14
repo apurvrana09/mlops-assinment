@@ -1,0 +1,37 @@
+DEPARTMENT: ECM
+============================================================
+
+Total Employees: 3
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Chu
+Position: Fulltime-Regular
+Division: 'Ethics Commission'
+Annual Salary: $F
+Gross Pay (2016): $86934.9
+Overtime Pay: $86980.99
+Hired: 02/25/2013
+Employment Type: 'Administrative Support'
+
+Employee: 'Cobb
+Position: Fulltime-Regular
+Division: 'Ethics Commission'
+Annual Salary: $M
+Gross Pay (2016): $138120.49
+Overtime Pay: $134675.5
+Hired: 07/05/2011
+Employment Type: 'Executive Director'
+
+Employee: 'Uhas
+Position: Fulltime-Regular
+Division: 'Ethics Commission'
+Annual Salary: $F
+Gross Pay (2016): $73040.62
+Overtime Pay: $72459.55
+Hired: 06/16/2014
+Employment Type: 'Administrative Support'
+

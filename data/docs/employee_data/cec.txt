@@ -1,0 +1,676 @@
+DEPARTMENT: CEC
+============================================================
+
+Total Employees: 74
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $176837.0
+Overtime Pay: $183028.06
+Hired: 03/19/2007
+Employment Type: 'Community Partnerships'
+
+Employee: 'Alvarenga
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $100908.32
+Overtime Pay: $102416.49
+Hired: 04/06/2014
+Employment Type: 'Community Partnerships'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35411.29
+Overtime Pay: $38586.41
+Hired: 02/14/2010
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Bandeh
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $160372.0
+Overtime Pay: $165986.2
+Hired: 11/27/2006
+Employment Type: 'Regional Services Centers'
+
+Employee: 'Baylor
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $36832.64
+Overtime Pay: $38888.44
+Hired: 10/10/2012
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Bingham
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $100128.44
+Overtime Pay: $105080.85
+Hired: 05/15/2006
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Bohlman
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $46964.65
+Overtime Pay: $52085.4
+Hired: 08/03/1997
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Booker
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $32098.0
+Overtime Pay: $6346.45
+Hired: 10/03/2016
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Bost
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $37934.4
+Overtime Pay: $41356.84
+Hired: 01/28/2007
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Burgos
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $35411.29
+Overtime Pay: $42398.94
+Hired: 05/07/2012
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Callaway
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $104717.28
+Overtime Pay: $110856.71
+Hired: 01/27/1992
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Callaway
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $95263.92
+Overtime Pay: $96473.49
+Hired: 07/01/1986
+Employment Type: 'Community Partnerships'
+
+Employee: 'Coleman
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $54379.75
+Overtime Pay: $65436.6
+Hired: 06/01/1998
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Cole
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $42634.57
+Overtime Pay: $48212.51
+Hired: 04/05/2004
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Cooper
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $97912.0
+Overtime Pay: $96577.1
+Hired: 01/07/2008
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Cordon
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $40636.83
+Overtime Pay: $49802.65
+Hired: 06/26/2005
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Cross
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $37934.39
+Overtime Pay: $41801.37
+Hired: 11/05/2007
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $32098.0
+Overtime Pay: $6842.46
+Hired: 10/03/2016
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $30860.0
+Overtime Pay: $19390.94
+Hired: 05/16/2016
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $98977.76
+Overtime Pay: $97158.76
+Hired: 03/16/2009
+Employment Type: 'Community Engagement Cluster'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $38121.25
+Overtime Pay: $45660.72
+Hired: 11/09/2008
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'DeNicolo
+Position: Parttime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $36517.33
+Overtime Pay: $40686.52
+Hired: 11/19/2012
+Employment Type: 'Gilchrist Center'
+
+Employee: 'Edelin
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $34170.0
+Overtime Pay: $30259.79
+Hired: 01/27/2016
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Elliston
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $39262.42
+Overtime Pay: $38729.47
+Hired: 07/12/2006
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Finkelstein
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $138593.52
+Overtime Pay: $136469.23
+Hired: 04/20/2015
+Employment Type: 'Commission for Women'
+
+Employee: 'Fisher
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $53192.79
+Overtime Pay: $54515.04
+Hired: 09/21/2015
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Foster
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $72534.66
+Overtime Pay: $83254.02
+Hired: 11/22/1993
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Freolo
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $36832.1
+Overtime Pay: $40373.95
+Hired: 05/07/2012
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Garcon
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $46626.87
+Overtime Pay: $52303.33
+Hired: 03/02/2008
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Gilmore
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $47344.63
+Overtime Pay: $51430.74
+Hired: 11/15/2004
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Hartman
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $165046.0
+Overtime Pay: $170825.0
+Hired: 09/07/1999
+Employment Type: 'Regional Services Centers'
+
+Employee: 'Hawkins
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $42020.03
+Overtime Pay: $47080.85
+Hired: 03/26/2006
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Hibbert
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $36832.08
+Overtime Pay: $44726.43
+Hired: 05/07/2012
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Hill
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $32098.0
+Overtime Pay: $23539.13
+Hired: 04/04/2016
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Hirakawa
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $77664.05
+Overtime Pay: $79332.68
+Hired: 02/21/2006
+Employment Type: 'Gilchrist Center'
+
+Employee: 'Hughes
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $55014.29
+Overtime Pay: $60255.48
+Hired: 09/01/2006
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'John
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $32098.0
+Overtime Pay: $22211.32
+Hired: 04/18/2016
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Joof
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $40843.75
+Overtime Pay: $50761.94
+Hired: 11/16/2005
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Kaseman
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $107846.65
+Overtime Pay: $88987.86
+Hired: 12/03/2012
+Employment Type: 'Community Engagement Cluster'
+
+Employee: 'Kery
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $37934.39
+Overtime Pay: $44407.3
+Hired: 08/05/2007
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Kim
+Position: Parttime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $33285.6
+Overtime Pay: $35111.2
+Hired: 12/14/2015
+Employment Type: 'Gilchrist Center'
+
+Employee: 'Koroma
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $104199.68
+Overtime Pay: $102552.7
+Hired: 10/26/2009
+Employment Type: 'Community Partnerships'
+
+Employee: 'Lentscher
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $53109.41
+Overtime Pay: $57307.03
+Hired: 06/03/1996
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Malone
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35175.0
+Overtime Pay: $31209.68
+Hired: 01/27/2016
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Matthews
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $174661.34
+Overtime Pay: $179401.64
+Hired: 06/21/1968
+Employment Type: 'Regional Services Centers'
+
+Employee: 'McDuffie
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35411.3
+Overtime Pay: $31732.78
+Hired: 05/07/2012
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Miller
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $49336.78
+Overtime Pay: $48109.75
+Hired: 06/29/2003
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Montero-Diaz
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $155000.0
+Overtime Pay: $156965.21
+Hired: 11/02/2015
+Employment Type: 'Regional Services Centers'
+
+Employee: 'Moore
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $63937.96
+Overtime Pay: $68778.43
+Hired: 02/13/1996
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Mukuka
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $40858.79
+Overtime Pay: $50617.08
+Hired: 11/22/2006
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Nguyen-Vu
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $104199.56
+Overtime Pay: $104155.58
+Hired: 01/17/2012
+Employment Type: 'Community Partnerships'
+
+Employee: 'Norment
+Position: Parttime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $52099.83
+Overtime Pay: $51816.6
+Hired: 01/14/2013
+Employment Type: 'Community Engagement Cluster'
+
+Employee: 'Ortiz
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $45384.51
+Overtime Pay: $52607.75
+Hired: 06/01/2010
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Padgett
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35585.5
+Overtime Pay: $40089.4
+Hired: 09/22/2014
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Persaud
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $38004.12
+Overtime Pay: $52085.94
+Hired: 09/24/2012
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Robbins
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $50890.0
+Overtime Pay: $56706.77
+Hired: 05/12/1996
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Robinson
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $65578.23
+Overtime Pay: $80033.28
+Hired: 09/24/1996
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Rodgers
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $81824.51
+Overtime Pay: $80002.83
+Hired: 08/04/1998
+Employment Type: 'Business Management'
+
+Employee: 'Rodriguez
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $36651.52
+Overtime Pay: $42148.51
+Hired: 09/17/2008
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Rodriguez
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $161810.0
+Overtime Pay: $167474.0
+Hired: 07/20/2009
+Employment Type: 'Regional Services Centers'
+
+Employee: 'Romero Rico
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $33995.0
+Overtime Pay: $6537.5
+Hired: 10/03/2016
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Rushing
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $46953.39
+Overtime Pay: $55248.46
+Hired: 10/16/2006
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Sandoval
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35411.29
+Overtime Pay: $44567.21
+Hired: 05/08/2012
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Scott
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $40640.26
+Overtime Pay: $49579.05
+Hired: 09/07/2003
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Stobie
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $81501.89
+Overtime Pay: $79764.78
+Hired: 08/21/2006
+Employment Type: 'Community Partnerships'
+
+Employee: 'Thon
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $86673.48
+Overtime Pay: $87026.78
+Hired: 10/29/1984
+Employment Type: 'Bethesda Urban District'
+
+Employee: 'Thoopsamoot
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $F
+Gross Pay (2016): $36190.94
+Overtime Pay: $47167.97
+Hired: 11/03/2008
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Toney
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $43525.71
+Overtime Pay: $36388.86
+Hired: 07/01/2013
+Employment Type: 'Wheaton Urban District'
+
+Employee: 'Tshimuna
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35587.09
+Overtime Pay: $40640.88
+Hired: 07/08/2013
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Walker
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $56554.77
+Overtime Pay: $54555.86
+Hired: 03/19/2000
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Watkins
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $52416.7
+Overtime Pay: $57664.18
+Hired: 10/05/1992
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Wilburg
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35411.29
+Overtime Pay: $38693.45
+Hired: 10/25/2009
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Willoughby
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $75822.67
+Overtime Pay: $80812.67
+Hired: 09/08/1984
+Employment Type: 'Silver Spring Urban District'
+
+Employee: 'Zelaya
+Position: Fulltime-Regular
+Division: 'Community Engagement Cluster'
+Annual Salary: $M
+Gross Pay (2016): $35411.29
+Overtime Pay: $40794.51
+Hired: 10/26/2009
+Employment Type: 'Silver Spring Urban District'
+

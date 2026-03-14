@@ -1,0 +1,657 @@
+DEPARTMENT: CAT
+============================================================
+
+Total Employees: 72
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Anker
+Position:  Land Use and Economic Development'
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $95475.0
+Overtime Pay: $65971.51
+Hired: ?
+Employment Type: 'Zoning
+
+Employee: 'Ashbarry
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $121653.95
+Overtime Pay: $120991.3
+Hired: 08/30/1999
+Employment Type: 'Government Operations'
+
+Employee: 'Ashbarry
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $151424.07
+Overtime Pay: $132367.63
+Hired: 07/30/2012
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Balleto
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $47169.07
+Overtime Pay: $48140.23
+Hired: 11/13/2007
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Birenbaum
+Position:  Land Use and Economic Development'
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $97107.24
+Overtime Pay: $95195.77
+Hired: ?
+Employment Type: 'Zoning
+
+Employee: 'Brennan
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $140794.0
+Overtime Pay: $141529.86
+Hired: 02/01/1999
+Employment Type: 'Government Operations'
+
+Employee: 'Brooks
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $137238.09
+Overtime Pay: $136490.24
+Hired: 01/22/2007
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Burdette
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $86708.62
+Overtime Pay: $84440.23
+Hired: 03/08/1999
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Butler
+Position: Parttime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $17269.0
+Overtime Pay: $16722.04
+Hired: 09/09/2013
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Cheraghi
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $71130.74
+Overtime Pay: $69730.88
+Hired: 07/01/1997
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Collins
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $136039.63
+Overtime Pay: $133185.88
+Hired: 01/06/1997
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Daken
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $115288.33
+Overtime Pay: $113616.01
+Hired: 01/31/1999
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'DiBiasio
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $89000.0
+Hired: 12/12/2016
+Employment Type: 'Health and Human Services'
+
+Employee: 'Evans
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $161555.25
+Hired: 05/04/1998
+Employment Type: 'Health and Human Services'
+
+Employee: 'Falcon
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $65780.67
+Overtime Pay: $69685.88
+Hired: 06/01/2015
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Farchadi
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $61685.72
+Overtime Pay: $61471.35
+Hired: 03/29/1998
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Ferguson
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $64662.78
+Overtime Pay: $62298.41
+Hired: 02/08/1999
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Foncannon
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $140794.0
+Overtime Pay: $153132.52
+Hired: 08/20/2001
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Frederick
+Position:  Land Use and Economic Development'
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $143609.88
+Overtime Pay: $148889.51
+Hired: ?
+Employment Type: 'Zoning
+
+Employee: 'Frumkin
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $89000.0
+Overtime Pay: $34744.48
+Hired: 07/25/2016
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'Gaul
+Position:  Land Use and Economic Development'
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $140794.0
+Overtime Pay: $141799.84
+Hired: ?
+Employment Type: 'Zoning
+
+Employee: 'Haenftling
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $110550.0
+Overtime Pay: $55233.6
+Hired: 06/13/2016
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'Haggerty
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $98816.63
+Overtime Pay: $97960.17
+Hired: 11/16/2015
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Hansen
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $210143.0
+Overtime Pay: $217500.21
+Hired: 07/16/1984
+Employment Type: 'County Attorney'
+
+Employee: 'Hsu
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.84
+Hired: 08/18/1986
+Employment Type: Administration
+
+Employee: 'Hutchinson
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $92518.2
+Overtime Pay: $87232.7
+Hired: 01/27/2014
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $91728.89
+Hired: 11/01/1999
+Employment Type: 'Health and Human Services'
+
+Employee: 'Kalaria
+Position: Parttime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $56280.85
+Overtime Pay: $103921.03
+Hired: 09/12/2011
+Employment Type: 'Health and Human Services'
+
+Employee: 'Kane
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $140794.0
+Overtime Pay: $145785.49
+Hired: 01/22/2007
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Karpel
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $140794.0
+Overtime Pay: $141799.51
+Hired: 11/18/2002
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Kilgariff
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $65920.57
+Overtime Pay: $63427.02
+Hired: 10/11/1994
+Employment Type: Administration
+
+Employee: 'Kim
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $114217.02
+Overtime Pay: $112538.26
+Hired: 10/10/2011
+Employment Type: 'Health and Human Services'
+
+Employee: 'Kinch
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $163215.84
+Hired: 08/26/2002
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'Lamson
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $140794.0
+Overtime Pay: $141799.95
+Hired: 06/17/1996
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'Lane
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $68550.12
+Overtime Pay: $69027.05
+Hired: 11/04/1985
+Employment Type: 'Health and Human Services'
+
+Employee: 'Lattner
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $168330.87
+Hired: 09/26/1988
+Employment Type: 'Government Operations'
+
+Employee: 'Leonard
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $143609.88
+Overtime Pay: $145846.97
+Hired: 07/13/1992
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Li
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $39455.54
+Overtime Pay: $39773.06
+Hired: 01/29/2007
+Employment Type: Administration
+
+Employee: 'Lloyd
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $100394.16
+Overtime Pay: $97505.49
+Hired: 09/18/2006
+Employment Type: 'Government Operations'
+
+Employee: 'Malmstrom
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $114940.25
+Overtime Pay: $113718.68
+Hired: 03/10/2014
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Manahan
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $84974.0
+Overtime Pay: $85581.23
+Hired: 07/29/1996
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Markovs
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $175127.0
+Overtime Pay: $181630.73
+Hired: 01/08/2007
+Employment Type: Administration
+
+Employee: 'Meekin
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $68550.12
+Overtime Pay: $67640.93
+Hired: 09/11/1995
+Employment Type: 'Support Services'
+
+Employee: 'Melnick
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $143609.88
+Overtime Pay: $144608.79
+Hired: 08/05/1985
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Moskowitz
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $140794.0
+Overtime Pay: $141397.71
+Hired: 01/24/2005
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'Mulloy
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $121416.37
+Overtime Pay: $118953.01
+Hired: 10/23/2000
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Nicholas
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $140794.0
+Overtime Pay: $141799.64
+Hired: 06/17/2001
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Nunley
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $93366.11
+Overtime Pay: $92858.61
+Hired: 12/10/2007
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Odick
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $140794.0
+Overtime Pay: $141799.66
+Hired: 11/01/1999
+Employment Type: 'Health and Human Services'
+
+Employee: 'Potisk
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $86708.62
+Overtime Pay: $84439.91
+Hired: 11/29/1999
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Price
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $68550.12
+Overtime Pay: $71634.2
+Hired: 01/02/1996
+Employment Type: 'Support Services'
+
+Employee: 'Quintana
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $56012.49
+Overtime Pay: $54256.26
+Hired: 10/29/2007
+Employment Type: 'Support Services'
+
+Employee: 'Richards
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $66687.72
+Overtime Pay: $66140.48
+Hired: 06/18/2000
+Employment Type: 'Support Services'
+
+Employee: 'Rieck
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $58062.82
+Overtime Pay: $56015.33
+Hired: 11/27/2006
+Employment Type: 'Support Services'
+
+Employee: 'Roberts
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $96359.63
+Overtime Pay: $99099.87
+Hired: 08/02/2010
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'Royalty
+Position:  Land Use and Economic Development'
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $162337.92
+Hired: ?
+Employment Type: 'Zoning
+
+Employee: 'Seymour
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $82851.51
+Overtime Pay: $81435.73
+Hired: 08/15/1988
+Employment Type: 'Support Services'
+
+Employee: 'Shannon
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $68550.12
+Overtime Pay: $69026.82
+Hired: 03/12/1984
+Employment Type: 'Support Services'
+
+Employee: 'Shapero
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $143609.88
+Overtime Pay: $144609.55
+Hired: 02/14/1994
+Employment Type: 'Health and Human Services'
+
+Employee: 'Smith
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $49887.27
+Overtime Pay: $49486.87
+Hired: 02/10/2014
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Stickle
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $110545.64
+Overtime Pay: $108656.42
+Hired: 05/19/2014
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Stoner
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $115288.33
+Overtime Pay: $113467.15
+Hired: 05/12/2008
+Employment Type: 'Finance and Procurement'
+
+Employee: 'Sudano
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $51021.06
+Overtime Pay: $49170.85
+Hired: 06/30/2014
+Employment Type: 'Support Services'
+
+Employee: 'Talcott
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $112561.69
+Overtime Pay: $109615.18
+Hired: 08/30/2010
+Employment Type: 'Health and Human Services'
+
+Employee: 'Taylor
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $91042.54
+Overtime Pay: $80904.4
+Hired: 09/26/2011
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Thompson
+Position:  Land Use and Economic Development'
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $89743.37
+Overtime Pay: $86461.02
+Hired: 'Assistant County Attorney II'
+Employment Type: 'Zoning
+
+Employee: 'Via
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $95263.92
+Overtime Pay: $95926.53
+Hired: 01/25/1987
+Employment Type: Administration
+
+Employee: 'Via
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $162338.0
+Hired: 03/14/1988
+Employment Type: 'Insurance Defense Litigation'
+
+Employee: 'Werback
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $58448.0
+Overtime Pay: $58866.15
+Hired: 10/20/2003
+Employment Type: 'Support Services'
+
+Employee: 'Wilson
+Position:  Land Use and Economic Development'
+Division: 'County Attorney\'s Office'
+Annual Salary: $M
+Gross Pay (2016): $140794.0
+Overtime Pay: $141799.64
+Hired: ?
+Employment Type: 'Zoning
+
+Employee: 'Windle
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $143609.88
+Overtime Pay: $144608.77
+Hired: 06/01/1987
+Employment Type: 'Human Resources and Appeals'
+
+Employee: 'Winfield
+Position: Fulltime-Regular
+Division: 'County Attorney\'s Office'
+Annual Salary: $F
+Gross Pay (2016): $77210.6
+Overtime Pay: $74290.71
+Hired: 01/07/2008
+Employment Type: 'Health and Human Services'
+

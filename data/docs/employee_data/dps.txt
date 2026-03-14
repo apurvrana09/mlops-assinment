@@ -1,0 +1,910 @@
+DEPARTMENT: DPS
+============================================================
+
+Total Employees: 221
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $86673.48
+Overtime Pay: $87980.98
+Hired: 01/03/1988
+Employment Type: 'Central Services Unit'
+
+Employee: 'Adu
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $110886.71
+Overtime Pay: $121591.53
+Hired: 03/13/1989
+Employment Type: 'Team 1 Residential Plan Review'
+
+Employee: 'Afinnih
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $110886.71
+Overtime Pay: $118453.7
+Hired: 04/18/1988
+Employment Type: 'Team 1 Residential Plan Review'
+
+Employee: 'Allen
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $80561.66
+Overtime Pay: $76944.94
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Allen
+Position: Parttime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $14976.0
+Overtime Pay: $4579.2
+Hired: 08/22/2016
+Employment Type: 'Land Development Permit Processing'
+
+Employee: 'Amin
+Position:  Life Safety
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $95414.08
+Overtime Pay: $94030.34
+Hired: 'Senior Permitting Services Specialist'
+Employment Type: 'Team 3 Commercial Building
+
+Employee: 'Areizaga
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $92362.0
+Overtime Pay: $91113.63
+Hired: 11/04/2013
+Employment Type: 'Fire Code Compliance'
+
+Employee: 'Ashford
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $53085.58
+Overtime Pay: $52445.83
+Hired: 'Permit Technician II'
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Bahrami
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $81905.7
+Overtime Pay: $84569.37
+Hired: 02/20/2007
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Barnes
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $79913.17
+Overtime Pay: $81503.52
+Hired: 05/05/2014
+Employment Type: 'Fire Code Compliance'
+
+Employee: 'Beall
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $97912.0
+Overtime Pay: $110700.12
+Hired: 09/04/2001
+Employment Type: 'Land Development Well and Septic'
+
+Employee: 'Beall
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $119986.28
+Overtime Pay: $116993.64
+Hired: 09/10/2001
+Employment Type: Zoning
+
+Employee: 'Bellafiore
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $96197.88
+Overtime Pay: $103853.26
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $100849.36
+Overtime Pay: $109031.57
+Hired: 01/06/1982
+Employment Type: Zoning
+
+Employee: 'Benham
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $92490.98
+Overtime Pay: $90400.41
+Hired: 01/13/2014
+Employment Type: 'Land Development Well and Septic'
+
+Employee: 'Bernal
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $75000.0
+Overtime Pay: $33138.04
+Hired: 'Permitting and Code Enforcement Inspector II'
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Bigenho
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $47878.28
+Overtime Pay: $48915.42
+Hired: 'Permit Technician II'
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Borchardt
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $92363.46
+Overtime Pay: $90066.88
+Hired: 08/12/2013
+Employment Type: 'Fire Code Compliance'
+
+Employee: 'Bradshaw
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $89921.79
+Overtime Pay: $89496.48
+Hired: 02/06/2006
+Employment Type: Zoning
+
+Employee: 'Brush
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $161555.18
+Hired: 10/24/1988
+Employment Type: 'Land Development'
+
+Employee: 'Burch
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $77027.04
+Overtime Pay: $75744.78
+Hired: 03/09/2015
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Butler
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $79663.29
+Overtime Pay: $80210.41
+Hired: 09/28/1992
+Employment Type: 'Land Development Permit Processing'
+
+Employee: 'Calloway
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $88116.46
+Hired: 08/07/2006
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Campos
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $56300.0
+Overtime Pay: $20867.04
+Hired: 08/08/2016
+Employment Type: 'Land Development Sediment and Stormwater Inspection'
+
+Employee: 'Carlin
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $89891.03
+Overtime Pay: $88436.67
+Hired: 02/22/2000
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Carmody
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $71216.52
+Overtime Pay: $79082.75
+Hired: 10/18/2004
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Carretero
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $70422.0
+Overtime Pay: $73695.21
+Hired: 'Permit Technician II'
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Cary
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $90900.83
+Overtime Pay: $100375.05
+Hired: 10/11/1991
+Employment Type: 'Land Development Right-of-Way Inspection'
+
+Employee: 'Chaney
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $65069.63
+Overtime Pay: $64190.64
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Chang
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $107657.0
+Overtime Pay: $108426.09
+Hired: 07/10/2000
+Employment Type: 'Information Technology Services'
+
+Employee: 'Cherry
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $72534.66
+Overtime Pay: $73423.99
+Hired: 03/06/1989
+Employment Type: 'Building Construction Permit Processing'
+
+Employee: 'Clarkson
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $79747.75
+Overtime Pay: $77038.12
+Hired: 11/16/2003
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Cole
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $83313.58
+Overtime Pay: $84568.25
+Hired: 11/04/2013
+Employment Type: 'Fire Code Compliance'
+
+Employee: 'Cole
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $95425.38
+Overtime Pay: $110426.28
+Hired: 'Permitting Services Specialist II'
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Contreras
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $137220.16
+Hired: 05/06/1996
+Employment Type: 'Land Development'
+
+Employee: 'Cooper
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $63820.41
+Overtime Pay: $65478.82
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Cooper
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $77343.0
+Overtime Pay: $77207.35
+Hired: 01/09/1996
+Employment Type: 'Building Construction Permit Processing'
+
+Employee: 'Cortes Perez
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $70422.0
+Overtime Pay: $72559.4
+Hired: 10/12/1998
+Employment Type: 'Building Construction Permit Processing'
+
+Employee: 'Cox
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $94062.98
+Hired: 03/18/2002
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Crim
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $90074.45
+Hired: 10/14/1987
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Curtin
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $96197.88
+Overtime Pay: $123648.02
+Hired: 05/14/1990
+Employment Type: 'Land Development Right-of-Way Inspection'
+
+Employee: 'Dabrowski
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $97554.41
+Hired: 08/10/1998
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Dahlin
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $71927.98
+Overtime Pay: $84943.58
+Hired: 06/02/2003
+Employment Type: 'Land Development Sediment and Stormwater Inspection'
+
+Employee: 'Daniels
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $100849.36
+Overtime Pay: $101542.67
+Hired: 07/23/1990
+Employment Type: Zoning
+
+Employee: 'Danthi
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $74824.55
+Overtime Pay: $72867.07
+Hired: 08/27/2012
+Employment Type: 'Central Services Unit'
+
+Employee: 'de Armas
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $92801.33
+Overtime Pay: $92274.42
+Hired: 07/21/2008
+Employment Type: 'Fire Protection'
+
+Employee: 'Degrouchy
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $97912.0
+Overtime Pay: $108162.51
+Hired: 11/28/2005
+Employment Type: 'Team 1 Residential Plan Review'
+
+Employee: 'Delaney
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $62930.59
+Overtime Pay: $62806.94
+Hired: 09/08/2015
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'de la Puente
+Position:  Life Safety
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $100849.36
+Overtime Pay: $103326.68
+Hired: 'Senior Permitting Services Specialist'
+Employment Type: 'Team 3 Commercial Building
+
+Employee: 'Diaz
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $72534.66
+Overtime Pay: $81474.1
+Hired: 06/12/1989
+Employment Type: 'Building Construction Permit Processing'
+
+Employee: 'Donahue
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $84989.18
+Overtime Pay: $92247.36
+Hired: 10/21/2013
+Employment Type: 'Fire Code Compliance'
+
+Employee: 'Dye
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $104717.28
+Overtime Pay: $104853.06
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Dyer
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $76692.61
+Overtime Pay: $81164.94
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Dyer
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103737.61
+Hired: 02/16/1988
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Dyer
+Position:  Life Safety
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $85480.92
+Overtime Pay: $82910.77
+Hired: 'Senior Permitting Services Specialist'
+Employment Type: 'Team 3 Commercial Building
+
+Employee: 'Earp
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $64705.5
+Overtime Pay: $63024.8
+Hired: 12/21/2009
+Employment Type: 'Land Development Right-of-Way Inspection'
+
+Employee: 'Eberhart
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $69223.65
+Overtime Pay: $67473.05
+Hired: 08/24/2015
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Edwards
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $75145.12
+Overtime Pay: $70692.09
+Hired: 10/24/1988
+Employment Type: 'Central Services Unit'
+
+Employee: 'Eke
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $93287.69
+Overtime Pay: $111072.88
+Hired: 05/03/2004
+Employment Type: 'Land Development Sediment and Stormwater Inspection'
+
+Employee: 'Embrey
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $94077.3
+Overtime Pay: $94859.56
+Hired: 01/03/2012
+Employment Type: 'Fire Protection'
+
+Employee: 'Emery
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $107657.0
+Overtime Pay: $108425.94
+Hired: 04/26/1999
+Employment Type: 'Land Development Right-of-Way Plan Review'
+
+Employee: 'Etheridge
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $135392.0
+Overtime Pay: $135200.08
+Hired: 04/10/1995
+Employment Type: 'Land Development Sediment Stormwater Plan Review'
+
+Employee: 'Fairley
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $89247.9
+Overtime Pay: $86796.91
+Hired: 09/15/2008
+Employment Type: 'Land Development Sediment and Stormwater Inspection'
+
+Employee: 'Farhadi
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $107657.0
+Overtime Pay: $108425.87
+Hired: 08/22/2005
+Employment Type: 'Land Development Right-of-Way Plan Review'
+
+Employee: 'Felton
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $135392.0
+Overtime Pay: $139742.69
+Hired: 08/10/1992
+Employment Type: 'Fire Protection'
+
+Employee: 'Fertig
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $106866.11
+Hired: 11/16/2015
+Employment Type: 'Land Development Sediment Stormwater Plan Review'
+
+Employee: 'Firat
+Position:  Life Safety
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $92399.14
+Overtime Pay: $89981.44
+Hired: 'Senior Permitting Services Specialist'
+Employment Type: 'Team 3 Commercial Building
+
+Employee: 'Flemming
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $95475.0
+Overtime Pay: $65971.53
+Hired: 04/04/2016
+Employment Type: 'Land Development Well and Septic'
+
+Employee: 'Flieger
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $49017.51
+Overtime Pay: $48069.13
+Hired: 08/18/1997
+Employment Type: 'Building Construction Permit Processing'
+
+Employee: 'Flippo
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $91517.5
+Overtime Pay: $90730.68
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Fowler
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $59154.6
+Overtime Pay: $73339.84
+Hired: 11/24/2008
+Employment Type: 'Land Development Right-of-Way Inspection'
+
+Employee: 'Frank
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $85524.82
+Overtime Pay: $82617.17
+Hired: 01/03/2012
+Employment Type: 'Fire Protection'
+
+Employee: 'Fusillo
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $109943.21
+Overtime Pay: $107499.45
+Hired: 08/27/1990
+Employment Type: 'Customer Outreach and Education'
+
+Employee: 'Galanko
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $110886.71
+Overtime Pay: $118121.09
+Hired: 02/22/1988
+Employment Type: 'Land Development Sediment Stormwater Plan Review'
+
+Employee: 'Gant
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $72534.66
+Overtime Pay: $73032.81
+Hired: 03/07/1988
+Employment Type: 'Customer Service & Outreach'
+
+Employee: 'Geier
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $110886.71
+Overtime Pay: $111647.85
+Hired: 01/19/1988
+Employment Type: 'Land Development Sediment Stormwater Plan Review'
+
+Employee: 'Gironda
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $110886.71
+Overtime Pay: $111647.72
+Hired: 03/03/1969
+Employment Type: 'Team 5 Green Building'
+
+Employee: 'Gorden
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $100849.36
+Overtime Pay: $114754.72
+Hired: 09/19/1988
+Employment Type: 'Team 1 Residential Plan Review'
+
+Employee: 'Gottke
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $97912.0
+Overtime Pay: $96780.97
+Hired: 09/08/2003
+Employment Type: Zoning
+
+Employee: 'Goutos
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $72360.0
+Overtime Pay: $33272.03
+Hired: 04/18/2016
+Employment Type: Zoning
+
+Employee: 'Granger
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $79663.29
+Overtime Pay: $80296.12
+Hired: 11/28/1994
+Employment Type: 'Land Development Permit Processing'
+
+Employee: 'Griffiths
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $98572.38
+Hired: 11/05/2012
+Employment Type: 'Land Development Sediment and Stormwater Inspection'
+
+Employee: 'Hildebrand
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $91207.88
+Hired: 06/15/1987
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Hopkins
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $71712.94
+Overtime Pay: $70579.83
+Hired: 05/05/2014
+Employment Type: 'Land Development Sediment and Stormwater Inspection'
+
+Employee: 'Horak
+Position:  Mechanical and Fire Protection Systems'
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $79951.9
+Overtime Pay: $84045.29
+Hired: ?
+Employment Type: 'Team 4 Commercial Electrical
+
+Employee: 'Howard
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $68550.12
+Overtime Pay: $69026.92
+Hired: 09/02/1986
+Employment Type: 'Information Technology Services'
+
+Employee: 'Howard
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $87523.22
+Overtime Pay: $88152.39
+Hired: 06/27/1988
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Howes
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $90691.18
+Overtime Pay: $89209.25
+Hired: 06/29/1998
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Hudson
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $51289.57
+Overtime Pay: $50334.4
+Hired: 06/09/2008
+Employment Type: 'Building Construction Permit Processing'
+
+Employee: 'Hurtado
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $83214.0
+Overtime Pay: $82570.76
+Hired: 10/05/2015
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Hutcherson
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $101917.98
+Overtime Pay: $113549.17
+Hired: 07/08/2007
+Employment Type: 'Land Development Right-of-Way Inspection'
+
+Employee: 'Isensee
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.46
+Hired: 06/02/2003
+Employment Type: 'Land Development Sediment and Stormwater Inspection'
+
+Employee: 'Jakab
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $96197.88
+Overtime Pay: $106127.44
+Hired: 08/27/1989
+Employment Type: 'Site Plan Enforcement'
+
+Employee: 'Jeeves
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $79819.62
+Overtime Pay: $78112.82
+Hired: 01/13/2014
+Employment Type: 'Land Development Right-of-Way Plan Review'
+
+Employee: 'Jenkins
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $97314.36
+Hired: 10/26/1987
+Employment Type: 'Team 2 Residential Inspection'
+
+Employee: 'Jiang
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $111442.55
+Hired: 07/28/2003
+Employment Type: 'Team 1 Residential Plan Review'
+
+Employee: 'Joines
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $56300.0
+Overtime Pay: $10827.01
+Hired: 10/03/2016
+Employment Type: 'Land Development Right-of-Way Inspection'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $63107.38
+Overtime Pay: $64931.65
+Hired: 09/08/2014
+Employment Type: 'Fire Code Compliance'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $F
+Gross Pay (2016): $210143.0
+Overtime Pay: $221780.86
+Hired: 03/03/1986
+Employment Type: Director
+
+Employee: 'Kalarestaghi
+Position: Fulltime-Regular
+Division: 'Department of Permitting Services'
+Annual Salary: $M
+Gross Pay (2016): $175127.0
+Overtime Pay: $181630.86
+Hired: 04/10/1989
+Employment Type: 'Director\'s Office'
+

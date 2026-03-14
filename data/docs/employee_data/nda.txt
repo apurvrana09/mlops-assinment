@@ -1,0 +1,135 @@
+DEPARTMENT: NDA
+============================================================
+
+Total Employees: 14
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Arbaugh
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $M
+Gross Pay (2016): $93258.0
+Hired: 12/13/2016
+Employment Type: MCERP
+
+Employee: 'Boronat de Gomes
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $94062.89
+Hired: 06/16/2014
+Employment Type: MCERP
+
+Employee: 'Cherry
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $9196.0
+Overtime Pay: $11338.13
+Hired: 05/08/1998
+Employment Type: 'CCT State Positions Supplement'
+
+Employee: 'Esen
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $M
+Gross Pay (2016): $151588.87
+Overtime Pay: $148126.95
+Hired: 04/17/2006
+Employment Type: MCERP
+
+Employee: 'Feketekuty
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $M
+Gross Pay (2016): $115370.7
+Overtime Pay: $112676.52
+Hired: 05/09/2011
+Employment Type: MCERP
+
+Employee: 'Goff
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $M
+Gross Pay (2016): $118422.7
+Overtime Pay: $109146.89
+Hired: 05/30/2000
+Employment Type: MCERP
+
+Employee: 'Herman
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $175110.54
+Overtime Pay: $180738.97
+Hired: 10/03/1999
+Employment Type: MCERP
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $87435.0
+Overtime Pay: $46695.91
+Hired: 05/31/2016
+Employment Type: MCERP
+
+Employee: 'Killeavy
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $M
+Gross Pay (2016): $128149.56
+Overtime Pay: $113638.31
+Hired: 11/16/2015
+Employment Type: MCERP
+
+Employee: 'Li
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $117783.53
+Overtime Pay: $115478.22
+Hired: 09/26/2011
+Employment Type: MCERP
+
+Employee: 'Mehta
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $88824.68
+Hired: 06/16/2014
+Employment Type: MCERP
+
+Employee: 'Mireles
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $71085.56
+Overtime Pay: $71522.77
+Hired: 02/23/2015
+Employment Type: MCERP
+
+Employee: 'Paoli
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $M
+Gross Pay (2016): $108831.76
+Overtime Pay: $106447.01
+Hired: 06/17/2013
+Employment Type: MCERP
+
+Employee: 'Ritz
+Position: Fulltime-Regular
+Division: 'Non-Departmental Account'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $109172.71
+Hired: 05/13/2001
+Employment Type: MCERP
+

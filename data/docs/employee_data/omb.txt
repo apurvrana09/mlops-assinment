@@ -1,0 +1,289 @@
+DEPARTMENT: OMB
+============================================================
+
+Total Employees: 31
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Aryeetey
+Position:  Production and Technology'
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $112899.0
+Overtime Pay: $114261.75
+Hired: ?
+Employment Type: 'Process
+
+Employee: 'Beck
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $156461.43
+Overtime Pay: $152741.46
+Hired: 11/30/1998
+Employment Type: 'Capital Budget Management'
+
+Employee: 'Bryant
+Position:  Production and Technology'
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $130472.49
+Overtime Pay: $128761.05
+Hired: ?
+Employment Type: 'Process
+
+Employee: 'Coble
+Position:  Production and Technology'
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $83904.14
+Overtime Pay: $78561.58
+Hired: ?
+Employment Type: 'Process
+
+Employee: 'Coble
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $135392.0
+Overtime Pay: $140418.94
+Hired: 01/13/2014
+Employment Type: 'Tech Mod ERP Project Team'
+
+Employee: 'Finn
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $88463.01
+Overtime Pay: $82270.14
+Hired: 08/13/2012
+Employment Type: 'Operating Budget Management'
+
+Employee: 'Goldsmith
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $114353.0
+Hired: 10/07/2002
+Employment Type: 'Special Projects'
+
+Employee: 'Harris
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $81695.34
+Overtime Pay: $80298.99
+Hired: 05/18/2015
+Employment Type: 'Capital Budget Management'
+
+Employee: 'Hughes
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $216336.0
+Overtime Pay: $228191.07
+Hired: 04/01/1985
+Employment Type: Director
+
+Employee: 'Hunt
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $115156.98
+Overtime Pay: $115958.01
+Hired: 01/03/1989
+Employment Type: Administration
+
+Employee: 'Krishnamurthy
+Position:  Production and Technology'
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $100500.0
+Overtime Pay: $69442.96
+Hired: ?
+Employment Type: 'Process
+
+Employee: 'Lambert
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $100008.86
+Overtime Pay: $97781.75
+Hired: 07/16/2012
+Employment Type: 'Operating Budget Management'
+
+Employee: 'Lobaugh
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $59000.0
+Overtime Pay: $6807.9
+Hired: 10/31/2016
+Employment Type: 'Special Projects'
+
+Employee: 'Meier
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $115156.98
+Overtime Pay: $116453.61
+Hired: 06/20/1988
+Employment Type: 'Special Projects'
+
+Employee: 'Menon
+Position:  Production and Technology'
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $108844.93
+Overtime Pay: $111133.68
+Hired: ?
+Employment Type: 'Process
+
+Employee: 'Mia
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $98181.41
+Overtime Pay: $95027.12
+Hired: 11/21/2011
+Employment Type: 'Capital Budget Management'
+
+Employee: 'Millard
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $82356.81
+Overtime Pay: $80135.49
+Hired: 10/13/2008
+Employment Type: 'Special Projects'
+
+Employee: 'Mukira
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $90125.22
+Overtime Pay: $87649.03
+Hired: 09/08/2003
+Employment Type: 'Operating Budget Management'
+
+Employee: 'Mullin
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $102572.65
+Overtime Pay: $102870.64
+Hired: 01/23/2006
+Employment Type: 'Capital Budget Management'
+
+Employee: 'Nordin
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $81490.85
+Overtime Pay: $70139.81
+Hired: 08/25/2014
+Employment Type: 'Capital Budget Management'
+
+Employee: 'Orlosky
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $99958.87
+Overtime Pay: $99414.42
+Hired: 01/14/2013
+Employment Type: 'Operating Budget Management'
+
+Employee: 'Padison
+Position:  Production and Technology'
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $39003.45
+Overtime Pay: $37780.33
+Hired: 'Information Technology Technician I'
+Employment Type: 'Process
+
+Employee: 'Salem
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $103457.43
+Overtime Pay: $101229.11
+Hired: 11/21/2011
+Employment Type: 'Special Projects'
+
+Employee: 'Sallee
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $108976.88
+Overtime Pay: $108485.92
+Hired: 01/26/1998
+Employment Type: 'Operating Budget Management'
+
+Employee: 'Schaeffer
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $103114.91
+Overtime Pay: $101074.96
+Hired: 07/16/2012
+Employment Type: Administration
+
+Employee: 'Silberman
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $99958.87
+Overtime Pay: $97991.2
+Hired: 06/17/2013
+Employment Type: 'Capital Budget Management'
+
+Employee: 'Vallone
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $115156.98
+Overtime Pay: $115957.82
+Hired: 04/18/1988
+Employment Type: 'Operating Budget Management'
+
+Employee: 'Watters
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $102811.5
+Overtime Pay: $55289.5
+Hired: 05/16/2016
+Employment Type: Administration
+
+Employee: 'Weeda
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.75
+Hired: 08/03/1986
+Employment Type: Administration
+
+Employee: 'Wilson
+Position: Fulltime-Regular
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $137732.07
+Hired: 09/06/1988
+Employment Type: Administration
+
+Employee: 'Zhang
+Position:  Production and Technology'
+Division: 'Office of Management and Budget'
+Annual Salary: $F
+Gross Pay (2016): $64541.65
+Overtime Pay: $59914.05
+Hired: ?
+Employment Type: 'Process
+

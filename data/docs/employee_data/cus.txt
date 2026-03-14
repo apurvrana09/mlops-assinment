@@ -1,0 +1,251 @@
+DEPARTMENT: CUS
+============================================================
+
+Total Employees: 27
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Ashley
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $65128.02
+Overtime Pay: $62859.33
+Hired: 07/31/2000
+Employment Type: 'Finance and Administrative Support Team'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $53000.0
+Overtime Pay: $2038.5
+Hired: 11/28/2016
+Employment Type: 'Silver Spring Civic Building'
+
+Employee: 'Cheung
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $115324.45
+Overtime Pay: $112756.16
+Hired: 08/30/1999
+Employment Type: 'Finance and Administrative Support Team'
+
+Employee: 'Crabtree
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74280.29
+Hired: 02/04/2001
+Employment Type: 'Scheduling Team'
+
+Employee: 'Daniel
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $56552.8
+Overtime Pay: $54533.25
+Hired: 12/15/2014
+Employment Type: 'Finance and Administrative Support Team'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $58150.0
+Overtime Pay: $11965.81
+Hired: 09/19/2016
+Employment Type: 'Scheduling Team'
+
+Employee: 'Daymude
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $79767.29
+Hired: 10/22/2001
+Employment Type: 'Scheduling Team'
+
+Employee: 'Dowdy
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $65606.95
+Overtime Pay: $73672.72
+Hired: 03/30/1997
+Employment Type: 'Scheduling Team'
+
+Employee: 'Fu
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $69222.18
+Overtime Pay: $71462.65
+Hired: 08/31/1987
+Employment Type: 'Finance and Administrative Support Team'
+
+Employee: 'Galiano
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $72497.95
+Overtime Pay: $73346.9
+Hired: 07/04/1999
+Employment Type: 'Scheduling Team'
+
+Employee: 'Getaneh
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $66477.89
+Overtime Pay: $64564.21
+Hired: 09/23/2013
+Employment Type: 'Silver Spring Civic Building'
+
+Employee: 'Gong
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $175110.54
+Overtime Pay: $178112.32
+Hired: 06/08/1998
+Employment Type: Director
+
+Employee: 'Green
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $80086.11
+Hired: 01/23/2005
+Employment Type: 'Scheduling Team'
+
+Employee: 'Habermann
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $127566.5
+Overtime Pay: $123057.06
+Hired: 11/12/1985
+Employment Type: 'Finance and Administrative Support Team'
+
+Employee: 'Hibbard
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $104091.97
+Overtime Pay: $102496.32
+Hired: 11/01/1999
+Employment Type: 'Finance and Administrative Support Team'
+
+Employee: 'King
+Position: Parttime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $31500.0
+Overtime Pay: $14193.31
+Hired: 09/19/2016
+Employment Type: 'Scheduling Team'
+
+Employee: 'Lancaster
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $55090.38
+Overtime Pay: $51947.89
+Hired: 07/21/2002
+Employment Type: 'Scheduling Team'
+
+Employee: 'Martinez
+Position: Parttime-Regular
+Division: 'Community Use of Public Facilities'
+Gross Pay (2016): $23920.0
+Hired: 12/27/2016
+Employment Type: 'Community Use of Public Facilities'
+
+Employee: 'Maxson
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $110424.49
+Overtime Pay: $106520.59
+Hired: 12/05/1988
+Employment Type: 'Scheduling Team'
+
+Employee: 'Maxwell
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $58178.18
+Overtime Pay: $57036.08
+Hired: 05/26/2006
+Employment Type: 'Finance and Administrative Support Team'
+
+Employee: 'Moua
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $63315.0
+Overtime Pay: $57037.87
+Hired: 09/08/2015
+Employment Type: 'Scheduling Team'
+
+Employee: 'Petzold-Earp
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $75810.75
+Hired: 04/14/1997
+Employment Type: 'Scheduling Team'
+
+Employee: 'Polman
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $63315.0
+Overtime Pay: $60334.25
+Hired: 09/08/2015
+Employment Type: 'Scheduling Team'
+
+Employee: 'Rasch
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $M
+Gross Pay (2016): $101538.67
+Overtime Pay: $99006.93
+Hired: 05/06/2013
+Employment Type: 'Silver Spring Civic Building'
+
+Employee: 'Sherrod
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $63442.99
+Overtime Pay: $63759.93
+Hired: 09/23/2002
+Employment Type: 'Scheduling Team'
+
+Employee: 'Tenenbaum
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $66100.63
+Overtime Pay: $68294.84
+Hired: 05/19/2014
+Employment Type: 'Scheduling Team'
+
+Employee: 'Williams
+Position: Fulltime-Regular
+Division: 'Community Use of Public Facilities'
+Annual Salary: $F
+Gross Pay (2016): $68521.95
+Overtime Pay: $65193.87
+Hired: 08/31/1997
+Employment Type: 'Scheduling Team'
+

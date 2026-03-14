@@ -1,0 +1,908 @@
+DEPARTMENT: DGS
+============================================================
+
+Total Employees: 404
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Abduljabar
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $63492.87
+Overtime Pay: $81310.63
+Hired: 01/13/2014
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Abram
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $65699.03
+Overtime Pay: $72705.43
+Hired: 04/16/2007
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Adam
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $40000.0
+Overtime Pay: $11538.78
+Hired: 09/06/2016
+Employment Type: 'Central Duplicating'
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $58867.29
+Overtime Pay: $65622.23
+Hired: 12/16/1996
+Employment Type: Facilities
+
+Employee: 'Ahmed
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $88980.92
+Overtime Pay: $96073.14
+Hired: 12/11/2006
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Akhtar
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $167888.16
+Hired: 08/22/2005
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Akpeko
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $61035.5
+Overtime Pay: $67400.03
+Hired: 03/03/2008
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Alemi
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.75
+Hired: 04/17/2006
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Alpher
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $72497.95
+Overtime Pay: $69755.68
+Hired: 12/29/2003
+Employment Type: 'ADA Compliance'
+
+Employee: 'Alvarenga
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $61035.5
+Overtime Pay: $62447.58
+Hired: 02/19/2008
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $47863.07
+Overtime Pay: $48777.51
+Hired: 07/05/1988
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Antabeel
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $82997.23
+Hired: 12/29/2003
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Antosz
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $71835.82
+Overtime Pay: $83403.12
+Hired: 06/26/2000
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Atkinson
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $116491.69
+Overtime Pay: $113586.89
+Hired: 11/12/2002
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Ayala Collazo
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $130051.82
+Overtime Pay: $115213.56
+Hired: 01/11/2016
+Employment Type: Facilities
+
+Employee: 'Ayton
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $63171.74
+Overtime Pay: $63022.57
+Hired: 10/29/2007
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Babington
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $62307.71
+Overtime Pay: $74547.62
+Hired: 03/26/2012
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Bakhtiary
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $117294.82
+Hired: 04/15/2002
+Employment Type: 'Facilities Major Programs'
+
+Employee: 'Banks
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $99870.24
+Overtime Pay: $130152.39
+Hired: 06/01/1979
+Employment Type: 'Property Management'
+
+Employee: 'Batterden
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $104717.28
+Overtime Pay: $105446.41
+Hired: 06/16/1986
+Employment Type: 'Real Estate Office'
+
+Employee: 'Beckham
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $78871.29
+Hired: 09/09/2002
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Beharry
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $61035.5
+Overtime Pay: $77903.99
+Hired: 02/19/2008
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Bentham
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $104717.28
+Overtime Pay: $110144.63
+Hired: 09/06/1988
+Employment Type: 'Fleet Management Services'
+
+Employee: 'Bentley
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $56746.76
+Overtime Pay: $67583.34
+Hired: 01/13/2014
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Berney
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $102723.9
+Hired: 11/04/2013
+Employment Type: 'Fleet Management Administration'
+
+Employee: 'Beshir
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $45145.07
+Overtime Pay: $44241.74
+Hired: 10/08/2012
+Employment Type: 'Central Duplicating'
+
+Employee: 'Betaharon
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $118837.55
+Hired: 01/04/1999
+Employment Type: 'Facilities Major Programs'
+
+Employee: 'Blare
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $92476.5
+Hired: 06/28/2004
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Bokhari
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $81421.63
+Overtime Pay: $79185.83
+Hired: 01/22/2008
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Boru
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $77343.0
+Overtime Pay: $94666.13
+Hired: 01/09/2006
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Boyd
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $57476.06
+Overtime Pay: $88019.29
+Hired: 08/29/1994
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Boyer
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $63492.87
+Overtime Pay: $72982.78
+Hired: 01/13/2014
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Brenneman
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $139742.64
+Hired: 09/11/1989
+Employment Type: 'Real Estate Office'
+
+Employee: 'Briggs
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $91707.19
+Overtime Pay: $89253.73
+Hired: 11/15/2004
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Brodie
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $65423.82
+Overtime Pay: $82054.47
+Hired: 08/17/1972
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Brooks
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $45000.0
+Overtime Pay: $1730.8
+Hired: 11/28/2016
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $66065.23
+Overtime Pay: $75409.66
+Hired: 10/02/1995
+Employment Type: 'Fleet Management Services'
+
+Employee: 'Buchanan
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $81066.0
+Overtime Pay: $96556.44
+Hired: 09/12/1994
+Employment Type: 'Central Duplicating'
+
+Employee: 'Bucheimer
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $76373.11
+Hired: 07/14/1997
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Bustamante
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $75193.17
+Hired: 10/20/2003
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Butler
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $50863.92
+Overtime Pay: $52618.57
+Hired: 07/09/2007
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Caldo
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $58729.79
+Overtime Pay: $61199.4
+Hired: 01/13/2014
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Camaya
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $97825.97
+Hired: 04/05/2004
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Carter
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $58448.0
+Overtime Pay: $81687.48
+Hired: 09/20/2004
+Employment Type: 'Fleet Management Services'
+
+Employee: 'Carter
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $64141.0
+Overtime Pay: $79789.15
+Hired: 11/28/2005
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Carter
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $57476.06
+Overtime Pay: $68651.08
+Hired: 06/04/1990
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Chamorro
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $99502.39
+Hired: 05/07/2000
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Channer
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $50131.24
+Overtime Pay: $64761.66
+Hired: 03/09/2015
+Employment Type: 'Fleet Management Services'
+
+Employee: 'Channer
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $70422.0
+Overtime Pay: $71733.98
+Hired: 11/25/2002
+Employment Type: 'Fleet Management Administration'
+
+Employee: 'Chen
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $54208.95
+Overtime Pay: $61419.06
+Hired: 05/11/2009
+Employment Type: 'Central Duplicating'
+
+Employee: 'Chevez
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $66100.63
+Overtime Pay: $72553.51
+Hired: 01/27/2014
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Chevez-Fortin
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $45767.7
+Overtime Pay: $51490.69
+Hired: 09/21/2015
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Chomicz
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $60639.11
+Overtime Pay: $66923.82
+Hired: 04/21/2014
+Employment Type: 'Fleet Management Services'
+
+Employee: 'Churchill
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $120388.21
+Hired: 04/27/2009
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Cirner
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $63492.87
+Overtime Pay: $68812.86
+Hired: 01/13/2014
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Clark
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $88436.5
+Overtime Pay: $108446.9
+Hired: 01/27/2014
+Employment Type: 'Property Management'
+
+Employee: 'Clemmer
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $76015.03
+Overtime Pay: $108342.47
+Hired: 05/04/1978
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Coffman
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $100878.6
+Overtime Pay: $98363.03
+Hired: 03/20/2006
+Employment Type: 'Energy and Sustainability'
+
+Employee: 'Collins
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $116037.67
+Hired: 01/19/1988
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Collins
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $114987.23
+Hired: 03/26/2001
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Colton
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $113380.15
+Overtime Pay: $110413.02
+Hired: 08/25/2014
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Contreras
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $56966.87
+Overtime Pay: $63524.94
+Hired: 03/03/2008
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Cook
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $71602.58
+Overtime Pay: $72839.51
+Hired: 03/03/2003
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Coposky
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $64141.0
+Overtime Pay: $89467.97
+Hired: 11/01/2004
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Cosare
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $56695.35
+Overtime Pay: $73813.32
+Hired: 03/03/2008
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Costello
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $49732.31
+Overtime Pay: $49746.5
+Hired: 05/07/2012
+Employment Type: 'Central Duplicating'
+
+Employee: 'Cox
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $86299.34
+Hired: 03/05/2001
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Craine
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $96597.1
+Hired: 05/01/2006
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Crane
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $105446.56
+Hired: 10/13/1987
+Employment Type: 'Administration and Budget'
+
+Employee: 'Crotts
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $76015.03
+Overtime Pay: $91088.99
+Hired: 03/27/1989
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Crutcher
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $85278.66
+Hired: 05/02/2005
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Cruz
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $46469.0
+Overtime Pay: $46030.47
+Hired: 10/01/2000
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Cruz
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $47863.07
+Overtime Pay: $48330.16
+Hired: 02/08/1993
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Culley
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $90463.43
+Hired: 04/03/2000
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Culley
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $58674.17
+Overtime Pay: $61748.44
+Hired: 10/08/2012
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $73508.15
+Hired: 01/09/1996
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Davoodi
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $118400.0
+Overtime Pay: $118236.12
+Hired: 04/08/2013
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Davoodpour
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $139743.42
+Hired: 01/22/2007
+Employment Type: 'Building Design and Construction'
+
+Employee: 'Day
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $58440.3
+Overtime Pay: $87724.63
+Hired: 10/29/2007
+Employment Type: 'Fleet Management Services'
+
+Employee: 'Dean
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $86587.12
+Hired: 10/31/2005
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Dean
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $95205.3
+Hired: 01/25/1999
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Dela Cruz
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $70601.26
+Overtime Pay: $73460.28
+Hired: 04/05/2004
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Deleon
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $45775.85
+Overtime Pay: $44618.98
+Hired: 09/09/2003
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Delos Reyes
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Gross Pay (2016): $42000.0
+Hired: 12/27/2016
+Employment Type: 'Central Duplicating'
+
+Employee: 'Diaz
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $52528.84
+Overtime Pay: $57831.33
+Hired: 12/10/2001
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Diethrich
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $76015.03
+Overtime Pay: $80285.63
+Hired: 11/18/1996
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'DiGilio
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $32890.33
+Overtime Pay: $32329.52
+Hired: 05/18/2015
+Employment Type: 'Administration and Budget'
+
+Employee: 'Dimayuga
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $71176.03
+Overtime Pay: $69186.47
+Hired: 10/08/2012
+Employment Type: Facilities
+
+Employee: 'Dise
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $210143.0
+Overtime Pay: $217500.05
+Hired: 02/13/2007
+Employment Type: Director
+
+Employee: 'Dixon
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $58448.0
+Overtime Pay: $61152.33
+Hired: 10/18/2004
+Employment Type: 'Fleet Management Services'
+
+Employee: 'Dizelos
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $161555.14
+Hired: 01/24/1994
+Employment Type: 'Central Services'
+
+Employee: 'Dodson
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $81181.1
+Overtime Pay: $97378.95
+Hired: 02/07/2005
+Employment Type: 'Fleet Automotive Heavy Equipment'
+
+Employee: 'Donin
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $F
+Gross Pay (2016): $79381.84
+Overtime Pay: $76583.34
+Hired: 12/02/2013
+Employment Type: 'Planning and Development'
+
+Employee: 'Donohue
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $96929.82
+Overtime Pay: $95398.09
+Hired: 05/07/2012
+Employment Type: 'Real Estate Office'
+
+Employee: 'Dookharan
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $88486.07
+Hired: 10/20/2003
+Employment Type: 'Fleet Management Fleet Services'
+
+Employee: 'Doumbia
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $82851.53
+Overtime Pay: $83428.06
+Hired: 04/16/2001
+Employment Type: Facilities
+
+Employee: 'Downer
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $40200.0
+Overtime Pay: $21469.86
+Hired: 05/31/2016
+Employment Type: 'Central Duplicating'
+
+Employee: 'Driver
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $60201.44
+Overtime Pay: $64010.79
+Hired: 02/19/1980
+Employment Type: 'Facilities Major Programs'
+
+Employee: 'Drury
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $66065.23
+Overtime Pay: $75131.17
+Hired: 02/09/1987
+Employment Type: 'Facilities Maintenance'
+
+Employee: 'Easterday
+Position: Fulltime-Regular
+Division: 'Department of General Services'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $77093.97
+Hired: 06/28/2004
+Employment Type: 'Fleet Management Fleet Services'
+

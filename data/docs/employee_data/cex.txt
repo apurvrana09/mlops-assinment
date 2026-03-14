@@ -1,0 +1,334 @@
+DEPARTMENT: CEX
+============================================================
+
+Total Employees: 36
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Alperson
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.36
+Hired: 06/11/2007
+Employment Type: 'Planning Implementation'
+
+Employee: 'Austin
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74327.67
+Hired: 01/06/1997
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Bell-Pearson
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $170687.0
+Overtime Pay: $176661.67
+Hired: 06/25/1990
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Benjamin
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $165746.0
+Overtime Pay: $169202.41
+Hired: ?
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Bishop
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $81181.1
+Overtime Pay: $77180.1
+Hired: 10/18/2004
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Broglie
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $149658.29
+Overtime Pay: $148180.6
+Hired: 06/16/2014
+Employment Type: 'Internal Audit'
+
+Employee: 'Buckley
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $57921.39
+Overtime Pay: $52175.34
+Hired: 06/02/2014
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Canales
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $89079.0
+Overtime Pay: $91416.94
+Hired: 10/01/2007
+Employment Type: 'County Executive\'s Office'
+
+Employee: 'Darden
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $70124.48
+Overtime Pay: $68744.29
+Hired: 06/23/2008
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Domaruk
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $82687.32
+Overtime Pay: $83383.28
+Hired: 07/03/1989
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Firestine
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $303091.0
+Overtime Pay: $313700.42
+Hired: 11/26/1979
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Fosselman
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $124084.79
+Overtime Pay: $124253.31
+Hired: 11/16/2015
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Gochrach
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $78059.57
+Overtime Pay: $76523.73
+Hired: 11/14/2005
+Employment Type: 'County Executive\'s Office'
+
+Employee: 'Gottesman
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $149015.58
+Overtime Pay: $147544.24
+Hired: 12/03/2012
+Employment Type: CountyStat
+
+Employee: 'Gyapong
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $63315.0
+Overtime Pay: $31148.78
+Hired: 06/13/2016
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Hoffman
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $146732.73
+Overtime Pay: $146099.24
+Hired: 11/05/2012
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Holland
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $79786.84
+Overtime Pay: $73711.71
+Hired: 06/03/2013
+Employment Type: CountyStat
+
+Employee: 'Kassiri
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $210132.65
+Overtime Pay: $212515.8
+Hired: 11/29/2004
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Kirkland
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $170687.0
+Overtime Pay: $176661.47
+Hired: 12/02/2013
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Latham
+Position: Parttime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $122300.0
+Overtime Pay: $126581.41
+Hired: 04/18/2000
+Employment Type: 'County Executive\'s Office'
+
+Employee: 'Lee-Savage
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $69842.16
+Overtime Pay: $65506.58
+Hired: 01/27/2014
+Employment Type: 'County Executive\'s Office'
+
+Employee: 'Leggett
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $192769.12
+Overtime Pay: $190767.7
+Hired: 12/01/1986
+Employment Type: 'County Executive'
+
+Employee: 'Linders
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $78198.3
+Overtime Pay: $71783.43
+Hired: 08/11/2014
+Employment Type: CountyStat
+
+Employee: 'Metz
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $126542.64
+Overtime Pay: $126522.3
+Hired: 12/14/1998
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Neufville
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $125588.48
+Overtime Pay: $121148.98
+Hired: 10/27/1986
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Nurmi
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $182492.0
+Overtime Pay: $188880.99
+Hired: 01/03/1995
+Employment Type: 'County Executive\'s Office'
+
+Employee: 'Qi
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $170687.0
+Overtime Pay: $174154.44
+Hired: 01/07/2008
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Saah
+Position: Parttime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $34275.06
+Overtime Pay: $34513.53
+Hired: 04/23/1990
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Short
+Position: Parttime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $122300.0
+Overtime Pay: $126582.83
+Hired: 07/02/1973
+Employment Type: 'County Executive\'s Office'
+
+Employee: 'Smith
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $154500.0
+Overtime Pay: $158909.85
+Hired: 06/22/2015
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Stephenson
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $96929.82
+Overtime Pay: $95774.66
+Hired: 03/25/2013
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Subin
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $159432.0
+Overtime Pay: $165012.0
+Hired: 12/01/1986
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Tippett
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $M
+Gross Pay (2016): $53847.9
+Overtime Pay: $38803.93
+Hired: 02/22/2016
+Employment Type: CountyStat
+
+Employee: 'Tolbert
+Position: Parttime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $33603.0
+Overtime Pay: $34617.25
+Hired: 10/17/1994
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'White
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $75277.02
+Overtime Pay: $75800.88
+Hired: 10/06/1986
+Employment Type: 'Chief Administrative Officer\'s Office'
+
+Employee: 'Wiak
+Position: Fulltime-Regular
+Division: 'Offices of the County Executive'
+Annual Salary: $F
+Gross Pay (2016): $60000.0
+Overtime Pay: $4806.37
+Hired: 10/31/2016
+Employment Type: 'Chief Administrative Officer\'s Office'
+

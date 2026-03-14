@@ -1,0 +1,109 @@
+DEPARTMENT: OLO
+============================================================
+
+Total Employees: 11
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Bonner-Tompkins
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $F
+Gross Pay (2016): $146899.63
+Overtime Pay: $142463.01
+Hired: 09/18/2006
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Bryant
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $F
+Gross Pay (2016): $65337.71
+Overtime Pay: $63543.48
+Hired: 09/08/2014
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Carrizosa
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $F
+Gross Pay (2016): $77649.51
+Overtime Pay: $75920.64
+Hired: 07/16/2012
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Cihlar
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $M
+Gross Pay (2016): $171641.0
+Overtime Pay: $170663.6
+Hired: 01/07/2008
+Employment Type: Director
+
+Employee: 'DeFazio
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $M
+Gross Pay (2016): $126150.37
+Overtime Pay: $127086.0
+Hired: 08/20/2007
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Elkin
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $F
+Gross Pay (2016): $98420.98
+Overtime Pay: $87405.56
+Hired: 08/09/2004
+Employment Type: 'Office of Legislative Oversight'
+
+Employee: 'Richards
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $F
+Gross Pay (2016): $156478.83
+Overtime Pay: $157596.02
+Hired: 01/22/1985
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Robinson
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $73401.87
+Hired: 05/14/2007
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Rubin
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $F
+Gross Pay (2016): $93260.14
+Overtime Pay: $90845.86
+Hired: 01/23/2006
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Scruggs
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $M
+Gross Pay (2016): $53923.27
+Overtime Pay: $52021.57
+Hired: 12/03/2012
+Employment Type: 'Legislative Oversight Staff'
+
+Employee: 'Trombka
+Position: Fulltime-Regular
+Division: 'Office of Legislative Oversight'
+Annual Salary: $M
+Gross Pay (2016): $156519.88
+Overtime Pay: $162332.98
+Hired: 06/09/1986
+Employment Type: 'Legislative Oversight Staff'
+

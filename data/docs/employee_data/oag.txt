@@ -1,0 +1,109 @@
+DEPARTMENT: OAG
+============================================================
+
+Total Employees: 11
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Arnold
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $F
+Gross Pay (2016): $76566.35
+Overtime Pay: $76249.33
+Hired: 01/08/2007
+Employment Type: Administration
+
+Employee: 'Criss
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $160772.58
+Hired: 12/19/1988
+Employment Type: Administration
+
+Employee: 'Harne
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $M
+Gross Pay (2016): $78211.09
+Overtime Pay: $76875.02
+Hired: 10/02/2005
+Employment Type: 'Soil Conservation'
+
+Employee: 'Ingram
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $F
+Gross Pay (2016): $70483.67
+Overtime Pay: $64888.51
+Hired: 01/11/2016
+Employment Type: 'Soil Conservation'
+
+Employee: 'Meyer
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $M
+Gross Pay (2016): $11147.24
+Overtime Pay: $10997.0
+Hired: 07/01/2004
+Employment Type: 'Soil Conservation'
+
+Employee: 'Plummer
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $113704.85
+Hired: 11/04/2002
+Employment Type: 'Agricultural Services'
+
+Employee: 'Steed
+Position: Parttime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $F
+Gross Pay (2016): $30100.72
+Overtime Pay: $30307.49
+Hired: 01/29/1990
+Employment Type: 'Agricultural Services'
+
+Employee: 'Walker
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $F
+Gross Pay (2016): $58448.0
+Overtime Pay: $58866.16
+Hired: 01/07/2002
+Employment Type: 'Soil Conservation'
+
+Employee: 'Weyand
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $M
+Gross Pay (2016): $41110.0
+Overtime Pay: $40896.8
+Hired: 09/14/2014
+Employment Type: 'Soil Conservation'
+
+Employee: 'Yingling
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $F
+Gross Pay (2016): $58406.42
+Overtime Pay: $56574.25
+Hired: 10/27/2008
+Employment Type: 'Agricultural Services'
+
+Employee: 'Zawitoski
+Position: Fulltime-Regular
+Division: 'Office of Agriculture'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $114043.31
+Hired: 08/11/1997
+Employment Type: 'Agricultural Services'
+

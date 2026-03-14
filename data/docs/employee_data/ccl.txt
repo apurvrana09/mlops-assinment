@@ -1,0 +1,811 @@
+DEPARTMENT: CCL
+============================================================
+
+Total Employees: 89
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Acharya
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $87758.24
+Overtime Pay: $85119.22
+Hired: 12/26/2006
+Employment Type: 'Council Central Staff'
+
+Employee: 'Anleu
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $50396.48
+Overtime Pay: $50057.45
+Hired: 01/26/2015
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Arthur
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $108426.11
+Hired: 09/30/1985
+Employment Type: 'Council Central Staff'
+
+Employee: 'Asche
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $50396.48
+Overtime Pay: $50057.48
+Hired: 01/26/2015
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Berliner
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $141370.9
+Overtime Pay: $121023.66
+Hired: 12/04/2006
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Berry
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $127961.97
+Overtime Pay: $124433.62
+Hired: 03/27/1989
+Employment Type: 'Council Central Staff'
+
+Employee: 'Berry
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $73709.05
+Overtime Pay: $70478.37
+Hired: 03/11/2013
+Employment Type: 'Council Central Staff'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $93591.35
+Hired: 02/13/1989
+Employment Type: 'Council Central Staff'
+
+Employee: 'Cruz-Solis
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $55976.97
+Overtime Pay: $55310.81
+Hired: 03/26/2012
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Delgado
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $71830.44
+Overtime Pay: $70529.24
+Hired: 11/28/1994
+Employment Type: 'Council Central Staff'
+
+Employee: 'Drummer
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $172749.96
+Overtime Pay: $167533.34
+Hired: 10/15/2007
+Employment Type: 'Council Central Staff'
+
+Employee: 'Eiser
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $51134.44
+Overtime Pay: $49145.23
+Hired: 03/24/2014
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Elrich
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $128519.0
+Overtime Pay: $120825.94
+Hired: 12/04/2006
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Farag
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $112417.99
+Overtime Pay: $110350.38
+Hired: 06/11/2007
+Employment Type: 'Council Central Staff'
+
+Employee: 'Farber
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $233003.0
+Overtime Pay: $243489.38
+Hired: 11/03/1991
+Employment Type: 'Council Central Staff'
+
+Employee: 'Ferber
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.67
+Hired: 10/17/1967
+Employment Type: 'Council Central Staff'
+
+Employee: 'Floreen
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $128519.0
+Overtime Pay: $132710.69
+Hired: 12/02/2002
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Flores
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $63453.9
+Overtime Pay: $62492.64
+Hired: 09/24/2012
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Fogel
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $125089.44
+Overtime Pay: $121490.75
+Hired: 09/26/2011
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Friedman
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $58448.0
+Overtime Pay: $58866.34
+Hired: 10/23/1985
+Employment Type: 'Council Central Staff'
+
+Employee: 'Frizzell
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $33534.54
+Overtime Pay: $34670.33
+Hired: 09/10/1990
+Employment Type: 'Council Central Staff'
+
+Employee: 'Gaebl
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $62300.19
+Overtime Pay: $60589.86
+Hired: 09/15/2008
+Employment Type: 'Council Central Staff'
+
+Employee: 'Gibson
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $143590.61
+Overtime Pay: $142808.72
+Hired: 01/21/2007
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Gillis
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $69472.11
+Overtime Pay: $68735.77
+Hired: 03/19/2007
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Goldstein
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $144551.85
+Overtime Pay: $139639.59
+Hired: 11/22/2010
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Greenberger
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $148090.9
+Overtime Pay: $144397.48
+Hired: 02/20/2007
+Employment Type: 'Council Central Staff'
+
+Employee: 'Guthrie
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $71830.44
+Overtime Pay: $72330.88
+Hired: 08/01/1988
+Employment Type: 'Council Central Staff'
+
+Employee: 'Hamlin
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $125058.86
+Overtime Pay: $122273.14
+Hired: 07/15/2013
+Employment Type: 'Council Central Staff'
+
+Employee: 'Hansen
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $52154.87
+Overtime Pay: $51736.01
+Hired: 02/10/2014
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Harriston
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $92846.53
+Overtime Pay: $90055.61
+Hired: 08/24/1987
+Employment Type: 'Council Central Staff'
+
+Employee: 'Harris
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $74830.89
+Overtime Pay: $73455.61
+Hired: 06/01/2004
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Hawksford
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $71830.44
+Overtime Pay: $72331.0
+Hired: 09/25/1984
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Healy
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $158559.99
+Hired: 10/22/2001
+Employment Type: 'Council Central Staff'
+
+Employee: 'Heyboer
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $60727.82
+Overtime Pay: $58901.83
+Hired: 10/07/2013
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Hoffman
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $60464.28
+Overtime Pay: $59118.35
+Hired: 07/15/2013
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Howard
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $130195.12
+Overtime Pay: $121087.79
+Hired: 09/09/2002
+Employment Type: 'Council Central Staff'
+
+Employee: 'Hucker
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $128519.0
+Overtime Pay: $120825.94
+Hired: 12/01/2014
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Iseli
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $41598.04
+Overtime Pay: $40130.59
+Hired: 12/03/2001
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Jablow
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $132387.9
+Overtime Pay: $127379.2
+Hired: 01/05/2009
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Jean-Paul
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $71830.44
+Overtime Pay: $73079.34
+Hired: 12/19/1994
+Employment Type: 'Council Central Staff'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $68963.6
+Overtime Pay: $65936.0
+Hired: 02/07/2005
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Katz
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $128519.0
+Overtime Pay: $120825.94
+Hired: 12/01/2014
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Kraut
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $52000.0
+Overtime Pay: $8000.0
+Hired: 10/17/2016
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Kunes
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $98830.15
+Overtime Pay: $95344.2
+Hired: 12/01/2014
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Lauer
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $153353.13
+Hired: 05/18/1970
+Employment Type: 'Council Central Staff'
+
+Employee: 'Ledner
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $75076.73
+Overtime Pay: $72527.09
+Hired: 11/22/2010
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Levchenko
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $162337.77
+Hired: 09/25/1989
+Employment Type: 'Council Central Staff'
+
+Employee: 'Leventhal
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $128519.0
+Overtime Pay: $120825.94
+Hired: 12/02/2002
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Mabie
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $78293.44
+Overtime Pay: $78456.34
+Hired: 10/03/2005
+Employment Type: 'Council Central Staff'
+
+Employee: 'Mandel Trupp
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $153735.78
+Overtime Pay: $150510.95
+Hired: 12/07/1998
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Marin
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $59420.09
+Overtime Pay: $59020.53
+Hired: 02/02/2009
+Employment Type: 'Council Central Staff'
+
+Employee: 'Mass
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $82275.0
+Overtime Pay: $6012.55
+Hired: 11/14/2016
+Employment Type: 'Council Central Staff'
+
+Employee: 'Matarese
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $84019.97
+Overtime Pay: $82040.26
+Hired: 08/01/2010
+Employment Type: 'Council Central Staff'
+
+Employee: 'Mathur
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $44561.1
+Overtime Pay: $43856.99
+Hired: 05/04/2015
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Mcmillan
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $162337.92
+Hired: 01/18/1987
+Employment Type: 'Council Central Staff'
+
+Employee: 'Medrano-Rivera
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $47280.91
+Overtime Pay: $51183.11
+Hired: 10/01/2007
+Employment Type: 'Council Central Staff'
+
+Employee: 'Michaelson
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $156525.0
+Overtime Pay: $162338.11
+Hired: 08/22/1988
+Employment Type: 'Council Central Staff'
+
+Employee: 'Mihill
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $101828.77
+Overtime Pay: $101406.36
+Hired: 01/09/2005
+Employment Type: 'Council Central Staff'
+
+Employee: 'Mitchell
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $53048.93
+Overtime Pay: $52623.0
+Hired: 09/08/1986
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Moya-Geber
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $80203.42
+Overtime Pay: $78603.06
+Hired: 05/17/2004
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Navarro
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $128519.0
+Overtime Pay: $120825.94
+Hired: 06/03/2009
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Nunez
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $53048.93
+Overtime Pay: $52691.96
+Hired: 01/26/2015
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Olson
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $77749.83
+Overtime Pay: $75815.71
+Hired: 08/16/2010
+Employment Type: 'Council Central Staff'
+
+Employee: 'Orlin
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $175127.0
+Overtime Pay: $181630.94
+Hired: 01/14/1985
+Employment Type: 'Council Central Staff'
+
+Employee: 'Paradise
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $86704.93
+Overtime Pay: $85447.32
+Hired: 04/24/2000
+Employment Type: 'Council Central Staff'
+
+Employee: 'Parker
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $70641.24
+Overtime Pay: $69699.05
+Hired: 03/31/2008
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Parodi
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $45225.0
+Overtime Pay: $21765.3
+Hired: 06/27/2016
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Parsons
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $129292.88
+Overtime Pay: $125389.62
+Hired: 12/11/2006
+Employment Type: 'Council Central Staff'
+
+Employee: 'Pecoraro
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $62851.64
+Overtime Pay: $66576.6
+Hired: 08/21/1989
+Employment Type: 'Council Central Staff'
+
+Employee: 'Price
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $89825.07
+Overtime Pay: $77429.15
+Hired: 05/14/2007
+Employment Type: 'Council Central Staff'
+
+Employee: 'Rawat
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $109810.14
+Overtime Pay: $108260.9
+Hired: 01/03/1995
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Reed
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $61494.32
+Overtime Pay: $59405.71
+Hired: 07/05/2009
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Riccardi
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $33534.54
+Overtime Pay: $33577.34
+Hired: 03/27/1995
+Employment Type: 'Council Central Staff'
+
+Employee: 'Rice
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $128519.0
+Overtime Pay: $120825.94
+Hired: 12/06/2010
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Riemer
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $128519.0
+Overtime Pay: $120825.94
+Hired: 12/06/2010
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Ruiz
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $51021.06
+Overtime Pay: $49354.23
+Hired: 05/05/2014
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Silverman
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $107615.05
+Overtime Pay: $104658.1
+Hired: 09/10/2012
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Smith
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $99394.13
+Overtime Pay: $88683.12
+Hired: 10/07/2013
+Employment Type: 'Council Central Staff'
+
+Employee: 'Spielberg
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $53976.6
+Overtime Pay: $51490.64
+Hired: 04/27/2009
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Springirth
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $78238.91
+Overtime Pay: $76089.42
+Hired: 09/13/2010
+Employment Type: 'Council Central Staff'
+
+Employee: 'Taylor
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $60035.66
+Overtime Pay: $57996.11
+Hired: 11/22/2010
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Thomas
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $120768.0
+Overtime Pay: $121606.82
+Hired: 01/11/1988
+Employment Type: 'Council Central Staff'
+
+Employee: 'Tibbitts
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $115627.79
+Overtime Pay: $111549.01
+Hired: 12/04/2006
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Toregas
+Position: Parttime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $78262.5
+Overtime Pay: $94555.28
+Hired: 07/23/2007
+Employment Type: 'Council Central Staff'
+
+Employee: 'Trupp
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $50888.16
+Overtime Pay: $48447.44
+Hired: 03/26/2012
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Vitale
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $146664.49
+Overtime Pay: $144346.52
+Hired: 05/05/2003
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Ward
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $68274.95
+Overtime Pay: $67902.97
+Hired: 01/21/2007
+Employment Type: 'Council Members and Staff'
+
+Employee: 'Yao
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $F
+Gross Pay (2016): $110672.05
+Overtime Pay: $109353.86
+Hired: 03/20/2006
+Employment Type: 'Council Central Staff'
+
+Employee: 'Zyontz
+Position: Fulltime-Regular
+Division: 'County Council'
+Annual Salary: $M
+Gross Pay (2016): $153747.5
+Overtime Pay: $149105.25
+Hired: 09/05/2006
+Employment Type: 'Council Central Staff'
+

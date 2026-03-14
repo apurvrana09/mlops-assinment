@@ -1,0 +1,66 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: enterprise-knowledge-assistant
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 4G
+        reservations:
+          memory: 1G
+    environment:
+      # Application Settings
+      - APP_NAME=${APP_NAME:-Enterprise Knowledge Assistant}
+      - APP_ENV=${APP_ENV:-development}
+      - APP_HOST=${APP_HOST:-0.0.0.0}
+      - APP_PORT=${APP_PORT:-8000}
+      
+      # Logging
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      
+      # LLM Configuration
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_MODEL=${OPENAI_MODEL:-gpt-4o-mini}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-text-embedding-3-small}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      
+      # RAG Configuration
+      - VECTOR_DB_PATH=${VECTOR_DB_PATH:-./storage/vectorstore}
+      - DATA_DIR=${DATA_DIR:-./data/docs}
+      - CHUNK_SIZE=${CHUNK_SIZE:-1000}
+      - CHUNK_OVERLAP=${CHUNK_OVERLAP:-200}
+      - TOP_K_RESULTS=${TOP_K_RESULTS:-3}
+      
+      # Tool Configuration
+      - ENABLE_TOOL_CALCULATOR=${ENABLE_TOOL_CALCULATOR:-true}
+      - ENABLE_TOOL_SYSTEM_STATUS=${ENABLE_TOOL_SYSTEM_STATUS:-true}
+      
+      # API Configuration
+      - CORS_ORIGINS=${CORS_ORIGINS:-*}
+      - REQUEST_TIMEOUT=${REQUEST_TIMEOUT:-120}
+      
+      # LLM Parameters
+      - LLM_TEMPERATURE=${LLM_TEMPERATURE:-0.7}
+      - LLM_MAX_TOKENS=${LLM_MAX_TOKENS:-1000}
+    
+    volumes:
+      # Persist vector store
+      - ./storage/vectorstore:/app/storage/vectorstore
+      # Mount documents directory
+      - ./data/docs:/app/data/docs
+    
+    restart: unless-stopped
+    
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

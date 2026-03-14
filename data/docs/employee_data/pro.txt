@@ -1,0 +1,280 @@
+DEPARTMENT: PRO
+============================================================
+
+Total Employees: 30
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Baltimore
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $89721.05
+Overtime Pay: $86328.04
+Hired: 12/27/2004
+Employment Type: 'Procurement Division'
+
+Employee: 'Boss
+Position:  Female
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $88123.92
+Hired: 'Program Specialist II'
+Employment Type: 'MFD (Minority
+
+Employee: 'Branson
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $190550.0
+Overtime Pay: $196487.64
+Hired: 01/28/2014
+Employment Type: 'Procurement Director'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $83594.69
+Overtime Pay: $82489.62
+Hired: 04/04/2005
+Employment Type: 'LSBRP (Local Small Business Reserve Program)'
+
+Employee: 'Chen
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $60687.97
+Overtime Pay: $55994.68
+Hired: 06/15/2015
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Collins
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103544.76
+Hired: 06/07/1999
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Davis-Martin
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $128325.25
+Overtime Pay: $126434.59
+Hired: 03/26/1990
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'DeLuca
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $105290.38
+Hired: 12/18/1995
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Denno
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $113206.31
+Overtime Pay: $112238.84
+Hired: 05/19/2003
+Employment Type: 'Business Relations and Compliance Division'
+
+Employee: 'Ellis
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $102153.0
+Overtime Pay: $103088.48
+Hired: 09/27/1998
+Employment Type: 'Business Relations and Compliance Division'
+
+Employee: 'Erickson
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $58448.0
+Overtime Pay: $61261.67
+Hired: 06/26/2000
+Employment Type: 'Procurement Services Section'
+
+Employee: 'Flood
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $106245.99
+Hired: 11/29/1999
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Fornatora
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $50184.29
+Overtime Pay: $46561.61
+Hired: 06/29/2015
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Gibala
+Position:  Prevailing Wage and Equal Benefits'
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.68
+Hired: ?
+Employment Type: 'Living Wage
+
+Employee: 'Greve
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $74327.69
+Hired: 12/03/2001
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Harris
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $88869.93
+Overtime Pay: $85850.46
+Hired: 11/15/2004
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $139531.73
+Overtime Pay: $137636.08
+Hired: 01/23/1995
+Employment Type: 'Procurement Division'
+
+Employee: 'Kapust
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $54921.24
+Overtime Pay: $49659.83
+Hired: 09/21/2015
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Karakaya
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106520.24
+Hired: 09/07/1993
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Lanier
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $67206.0
+Overtime Pay: $67782.84
+Hired: 03/27/2000
+Employment Type: 'Procurement Services Section'
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $156525.0
+Overtime Pay: $156765.56
+Hired: 05/15/1989
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Mcrae
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $91257.12
+Overtime Pay: $90642.21
+Hired: 02/06/2006
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Mixon
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $52518.43
+Overtime Pay: $48661.88
+Hired: 06/15/2015
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Norris
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $101181.05
+Overtime Pay: $99975.18
+Hired: 07/29/2001
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Robinson
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $104042.63
+Overtime Pay: $103669.81
+Hired: 10/19/2015
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Schaefgen
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $60201.44
+Overtime Pay: $61545.66
+Hired: 11/13/1989
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Steed
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $97757.63
+Overtime Pay: $94944.6
+Hired: 09/20/2004
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Thomas
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $105446.55
+Hired: 06/26/1985
+Employment Type: 'Procurement Services Section'
+
+Employee: 'Vasileva
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $F
+Gross Pay (2016): $54875.99
+Overtime Pay: $55928.43
+Hired: 03/10/2014
+Employment Type: 'Procurement Operations Section'
+
+Employee: 'Walker
+Position: Fulltime-Regular
+Division: 'Office of Procurement'
+Annual Salary: $M
+Gross Pay (2016): $163657.22
+Overtime Pay: $162951.17
+Hired: 10/23/1972
+Employment Type: 'Office of Procurement'
+

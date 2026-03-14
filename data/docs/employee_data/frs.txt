@@ -1,0 +1,904 @@
+DEPARTMENT: FRS
+============================================================
+
+Total Employees: 1311
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Abdalla
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $60300.0
+Overtime Pay: $27820.02
+Hired: 06/27/2016
+Employment Type: 'EMS Billing'
+
+Employee: 'Abdool
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $45261.0
+Hired: 12/12/2016
+Employment Type: 'Recruit Training'
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $68015.0
+Overtime Pay: $100479.08
+Hired: 10/09/2006
+Employment Type: 'Station 16'
+
+Employee: 'Akman
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $63345.0
+Overtime Pay: $69030.4
+Hired: 05/08/2011
+Employment Type: 'Station 30'
+
+Employee: 'Alderton
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $114087.02
+Overtime Pay: $114417.25
+Hired: 02/26/1990
+Employment Type: 'Station 9'
+
+Employee: 'Aleksandrov
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $50910.0
+Overtime Pay: $59424.41
+Hired: 03/10/2014
+Employment Type: 'Station 35'
+
+Employee: 'Alfaro
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $63493.0
+Overtime Pay: $71485.08
+Hired: 03/17/2008
+Employment Type: 'Station 2'
+
+Employee: 'Alleman
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $76852.0
+Overtime Pay: $79146.74
+Hired: 01/30/2006
+Employment Type: 'Station 31'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $112266.0
+Overtime Pay: $106264.31
+Hired: 09/11/2000
+Employment Type: 'Station 12'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $63493.0
+Overtime Pay: $79649.64
+Hired: 03/17/2008
+Employment Type: 'Station 9'
+
+Employee: 'Allison
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $56990.0
+Overtime Pay: $65073.55
+Hired: 03/10/2014
+Employment Type: 'Station 15'
+
+Employee: 'Almanzar
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $50910.0
+Overtime Pay: $53075.71
+Hired: 03/10/2014
+Employment Type: 'Station 16'
+
+Employee: 'Anayannis
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $45261.0
+Hired: 12/12/2016
+Employment Type: 'Recruit Training'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $69790.0
+Overtime Pay: $96622.48
+Hired: 03/19/2007
+Employment Type: 'Station 25'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $101176.43
+Overtime Pay: $108057.69
+Hired: 06/15/1992
+Employment Type: 'Station 16'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $99597.0
+Overtime Pay: $106893.38
+Hired: 09/04/2001
+Employment Type: 'Station 29'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $88859.0
+Overtime Pay: $112936.43
+Hired: 02/08/1999
+Employment Type: 'Station 40'
+
+Employee: 'Andreallo
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $83611.44
+Overtime Pay: $104455.08
+Hired: 09/20/1993
+Employment Type: 'Station 18'
+
+Employee: 'Ankeny
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $56990.0
+Overtime Pay: $66264.72
+Hired: 03/10/2014
+Employment Type: 'Station 12'
+
+Employee: 'Anthony
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $122788.02
+Overtime Pay: $141486.49
+Hired: 02/26/1990
+Employment Type: 'Station 13'
+
+Employee: 'Appleby
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $88859.0
+Overtime Pay: $116329.27
+Hired: 01/12/1998
+Employment Type: 'Station 16'
+
+Employee: 'Aquino
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $101176.43
+Overtime Pay: $112464.17
+Hired: 09/20/1993
+Employment Type: 'Station 6'
+
+Employee: 'Aquino
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $103213.43
+Overtime Pay: $105972.28
+Hired: 01/23/1995
+Employment Type: 'Station 31'
+
+Employee: 'Arapian
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $97912.0
+Overtime Pay: $105559.04
+Hired: 01/08/2007
+Employment Type: Training
+
+Employee: 'Arnold
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $113316.0
+Overtime Pay: $161160.76
+Hired: 11/17/1997
+Employment Type: 'Station 19'
+
+Employee: 'Arnold
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $99792.0
+Overtime Pay: $109570.16
+Hired: 08/16/1999
+Employment Type: 'Third Battalion - Administration'
+
+Employee: 'Arrington
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $50910.0
+Overtime Pay: $58486.35
+Hired: 03/10/2014
+Employment Type: 'Station 12'
+
+Employee: 'Artingstall
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $55328.0
+Overtime Pay: $54342.83
+Hired: 07/29/2013
+Employment Type: 'Station 23'
+
+Employee: 'Asher
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $61408.0
+Overtime Pay: $73438.12
+Hired: 07/29/2013
+Employment Type: 'Station 1'
+
+Employee: 'Ashley
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $65530.0
+Overtime Pay: $92677.75
+Hired: 03/17/2008
+Employment Type: 'Station 28'
+
+Employee: 'Atwood
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $40200.0
+Overtime Pay: $23625.63
+Hired: 05/16/2016
+Employment Type: 'Fleet Operations'
+
+Employee: 'Au
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $91969.07
+Overtime Pay: $141021.91
+Hired: 02/22/1994
+Employment Type: 'Field Operations Administration'
+
+Employee: 'Au
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $57650.92
+Overtime Pay: $61606.51
+Hired: 06/29/2015
+Employment Type: 'Fleet Operations'
+
+Employee: 'Ayers
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $90883.0
+Overtime Pay: $105237.1
+Hired: 06/07/2004
+Employment Type: 'Station 30'
+
+Employee: 'Ayo-Durojaiye
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $92520.57
+Overtime Pay: $93367.11
+Hired: 01/22/2007
+Employment Type: 'EMS Billing'
+
+Employee: 'Ayres
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $45261.0
+Hired: 12/12/2016
+Employment Type: 'Recruit Training'
+
+Employee: 'Ayuk
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $90450.0
+Overtime Pay: $62726.85
+Hired: 04/04/2016
+Employment Type: 'Information Technology'
+
+Employee: 'Badalian
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $88859.0
+Overtime Pay: $91303.86
+Hired: 08/17/1998
+Employment Type: 'Station 2'
+
+Employee: 'Badstibner
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $57265.0
+Overtime Pay: $69131.16
+Hired: 02/27/2012
+Employment Type: 'Station 23'
+
+Employee: 'Baginski
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $85854.0
+Overtime Pay: $92698.3
+Hired: 09/03/2002
+Employment Type: 'Station 40'
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $144472.55
+Overtime Pay: $190733.86
+Hired: 08/05/1991
+Employment Type: 'Duty Operations Chief\'s Office'
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $60468.0
+Overtime Pay: $67904.17
+Hired: 03/17/2008
+Employment Type: 'Station 6'
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $52693.0
+Overtime Pay: $54899.79
+Hired: 07/29/2013
+Employment Type: 'Station 23'
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $106456.0
+Overtime Pay: $120002.03
+Hired: 08/16/1999
+Employment Type: 'Third Battalion - Administration'
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $99605.0
+Overtime Pay: $118413.15
+Hired: 09/03/2002
+Employment Type: 'Emergency Communications Center (ECC)'
+
+Employee: 'Ballantine
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $108493.0
+Overtime Pay: $132252.84
+Hired: 09/11/2000
+Employment Type: 'Station 31'
+
+Employee: 'Ballmann
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $90561.14
+Overtime Pay: $105858.7
+Hired: 12/16/2002
+Employment Type: 'Information Technology'
+
+Employee: 'Baltrotsky
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $106456.0
+Overtime Pay: $112720.81
+Hired: 09/11/2000
+Employment Type: 'Emergency Medical Services'
+
+Employee: 'Baltrotsky
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $126907.0
+Overtime Pay: $169041.17
+Hired: 01/12/1998
+Employment Type: 'Technical Operations'
+
+Employee: 'Barber
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $119211.02
+Overtime Pay: $147336.69
+Hired: 02/22/1994
+Employment Type: 'Station 20'
+
+Employee: 'Barber
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $88574.84
+Overtime Pay: $114282.98
+Hired: 02/02/1987
+Employment Type: Scheduling
+
+Employee: 'Barcenas
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $118080.06
+Overtime Pay: $188036.66
+Hired: 02/29/1988
+Employment Type: 'Station 16'
+
+Employee: 'Barclay
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $97560.0
+Overtime Pay: $133810.1
+Hired: 08/17/1998
+Employment Type: 'Station 13'
+
+Employee: 'Barclay
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $72921.0
+Overtime Pay: $94271.4
+Hired: 03/19/2007
+Employment Type: 'Station 29'
+
+Employee: 'Bardini
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $97418.08
+Hired: 06/02/1997
+Employment Type: 'Information Technology'
+
+Employee: 'Barkdoll
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $76716.0
+Overtime Pay: $83868.85
+Hired: 10/09/2006
+Employment Type: 'Station 33'
+
+Employee: 'Barnes
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $72861.0
+Overtime Pay: $74521.46
+Hired: 06/07/2004
+Employment Type: 'Station 16'
+
+Employee: 'Bartoletti
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $58422.0
+Overtime Pay: $62874.52
+Hired: 09/02/2008
+Employment Type: 'Station 33'
+
+Employee: 'Bass
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $83611.44
+Overtime Pay: $95721.26
+Hired: 07/18/1994
+Employment Type: 'Station 24'
+
+Employee: 'Bauer
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $91969.07
+Overtime Pay: $102430.65
+Hired: 04/20/1987
+Employment Type: 'Station 13'
+
+Employee: 'Bayles
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $106456.0
+Overtime Pay: $121755.93
+Hired: 02/08/1999
+Employment Type: 'Station 24'
+
+Employee: 'Beall
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $104388.98
+Overtime Pay: $173584.41
+Hired: 02/29/1988
+Employment Type: 'Station 14'
+
+Employee: 'Beasley
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $124175.0
+Overtime Pay: $125060.77
+Hired: 12/10/2001
+Employment Type: 'Behavioral Health'
+
+Employee: 'Beatty
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $99597.0
+Overtime Pay: $122838.41
+Hired: 09/04/2001
+Employment Type: 'Station 30'
+
+Employee: 'Becker
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $52693.0
+Overtime Pay: $57803.94
+Hired: 07/29/2013
+Employment Type: 'Station 34'
+
+Employee: 'Begosh
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $52693.0
+Overtime Pay: $64919.15
+Hired: 07/29/2013
+Employment Type: 'Station 24'
+
+Employee: 'Bellamy
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $74095.0
+Overtime Pay: $85120.06
+Hired: 03/27/2006
+Employment Type: 'Station 8'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $86537.84
+Overtime Pay: $94864.61
+Hired: 10/12/1986
+Employment Type: 'Station 30'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $124054.0
+Overtime Pay: $173709.52
+Hired: 02/08/1999
+Employment Type: 'Station 30'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $84974.0
+Overtime Pay: $85580.56
+Hired: 03/15/1999
+Employment Type: 'Volunteer and Community Services Division'
+
+Employee: 'Beltre
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $71796.0
+Overtime Pay: $76989.86
+Hired: 09/04/2007
+Employment Type: 'Station 5'
+
+Employee: 'Bencosme
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $119211.02
+Overtime Pay: $162216.01
+Hired: 11/16/1992
+Employment Type: 'Station 28'
+
+Employee: 'Benedict
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $59302.0
+Overtime Pay: $64151.98
+Hired: 06/04/2012
+Employment Type: 'Station 25'
+
+Employee: 'Benner
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $97224.98
+Overtime Pay: $123118.72
+Hired: 09/27/1987
+Employment Type: 'Station 33'
+
+Employee: 'Bereciartu
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $83611.44
+Overtime Pay: $151123.02
+Hired: 08/14/1989
+Employment Type: 'Station 19'
+
+Employee: 'Berk
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $106456.0
+Overtime Pay: $136644.48
+Hired: 09/11/2000
+Employment Type: 'Station 8'
+
+Employee: 'Bernardo
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $76132.0
+Overtime Pay: $108262.63
+Hired: 10/09/2006
+Employment Type: 'Station 30'
+
+Employee: 'Berry
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $102707.07
+Overtime Pay: $203862.28
+Hired: 11/16/1992
+Employment Type: Scheduling
+
+Employee: 'Bevard
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $57265.0
+Overtime Pay: $71189.59
+Hired: 06/04/2012
+Employment Type: 'Station 8'
+
+Employee: 'Biesecker
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $50910.0
+Overtime Pay: $52337.17
+Hired: 03/10/2014
+Employment Type: 'Station 35'
+
+Employee: 'Bigott
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $57265.0
+Overtime Pay: $78575.64
+Hired: 06/01/2010
+Employment Type: 'Station 17'
+
+Employee: 'Bigott
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $52032.19
+Overtime Pay: $61752.96
+Hired: 11/23/2009
+Employment Type: 'Emergency Communications Center (ECC)'
+
+Employee: 'Billings
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $91969.07
+Overtime Pay: $121685.2
+Hired: 02/22/1994
+Employment Type: 'Station 16'
+
+Employee: 'Billingslea
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $118080.06
+Overtime Pay: $122464.92
+Hired: 06/13/1988
+Employment Type: 'First Battalion - Administration'
+
+Employee: 'Bingaman
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $63345.0
+Overtime Pay: $73290.62
+Hired: 02/27/2012
+Employment Type: 'Station 24'
+
+Employee: 'Birney
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $77434.0
+Overtime Pay: $86792.24
+Hired: 12/13/2004
+Employment Type: 'Station 33'
+
+Employee: 'Bise
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $97596.0
+Overtime Pay: $128669.9
+Hired: 06/07/2004
+Employment Type: 'Fire and Explosive Investigations'
+
+Employee: 'Bishop
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $50910.0
+Overtime Pay: $64953.48
+Hired: 09/22/2014
+Employment Type: 'Station 11'
+
+Employee: 'Bizjak
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $108540.0
+Overtime Pay: $66691.21
+Hired: 05/02/2016
+Employment Type: 'Fleet Operations'
+
+Employee: 'Black
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $77434.0
+Overtime Pay: $118919.89
+Hired: 10/17/2005
+Employment Type: 'Station 13'
+
+Employee: 'Blain
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $108538.0
+Overtime Pay: $124328.64
+Hired: 09/03/2002
+Employment Type: 'Second Battalion - Administration'
+
+Employee: 'Blair
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $94006.07
+Overtime Pay: $128242.07
+Hired: 06/15/1992
+Employment Type: 'Station 31'
+
+Employee: 'Blake
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $120967.0
+Overtime Pay: $233223.11
+Hired: 08/16/1999
+Employment Type: 'Station 28'
+
+Employee: 'Blakeley-Ramirez
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $45261.0
+Hired: 12/12/2016
+Employment Type: 'Recruit Training'
+
+Employee: 'Blanton
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $87523.22
+Overtime Pay: $88249.64
+Hired: 03/07/1994
+Employment Type: 'Fleet Support'
+
+Employee: 'Blinkhorn
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $110229.0
+Overtime Pay: $139748.83
+Hired: 01/12/1998
+Employment Type: 'Station 1'
+
+Employee: 'Blizzard
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $45261.0
+Hired: 12/12/2016
+Employment Type: 'Recruit Training'
+
+Employee: 'Blocher
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $F
+Gross Pay (2016): $79383.0
+Overtime Pay: $79584.52
+Hired: 09/03/2002
+Employment Type: 'Emergency Communications Center (ECC)'
+
+Employee: 'Blough
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $54538.0
+Overtime Pay: $57671.66
+Hired: 02/27/2012
+Employment Type: 'Station 6'
+
+Employee: 'Bochey
+Position: Fulltime-Regular
+Division: 'Fire and Rescue Services'
+Annual Salary: $M
+Gross Pay (2016): $45261.0
+Hired: 12/12/2016
+Employment Type: 'Recruit Training'
+

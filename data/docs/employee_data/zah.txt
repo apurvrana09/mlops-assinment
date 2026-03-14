@@ -1,0 +1,46 @@
+DEPARTMENT: ZAH
+============================================================
+
+Total Employees: 4
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Behanna-Moseley
+Position: Fulltime-Regular
+Division: 'Office of Zoning and Administrative Hearings'
+Annual Salary: $F
+Gross Pay (2016): $84974.0
+Overtime Pay: $84853.94
+Hired: 10/16/2006
+Employment Type: 'Zoning and Administrative Hearings'
+
+Employee: 'Forbes
+Position: Fulltime-Regular
+Division: 'Office of Zoning and Administrative Hearings'
+Annual Salary: $F
+Gross Pay (2016): $62046.88
+Overtime Pay: $59950.77
+Hired: 01/03/2012
+Employment Type: 'Zoning and Administrative Hearings'
+
+Employee: 'Grossman
+Position: Fulltime-Regular
+Division: 'Office of Zoning and Administrative Hearings'
+Annual Salary: $M
+Gross Pay (2016): $176003.0
+Overtime Pay: $177211.26
+Hired: 08/25/2003
+Employment Type: Director
+
+Employee: 'Hannan
+Position: Fulltime-Regular
+Division: 'Office of Zoning and Administrative Hearings'
+Annual Salary: $F
+Gross Pay (2016): $157828.0
+Overtime Pay: $151084.94
+Hired: 10/25/2010
+Employment Type: 'Zoning and Administrative Hearings'
+

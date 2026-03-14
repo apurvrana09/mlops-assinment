@@ -1,0 +1,906 @@
+DEPARTMENT: REC
+============================================================
+
+Total Employees: 124
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Abraham
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Gross Pay (2016): $58000.0
+Hired: 12/27/2016
+Employment Type: 'Neighborhood Senior Centers - Northern'
+
+Employee: 'Ajavon
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $44753.0
+Overtime Pay: $4929.96
+Hired: 06/07/2012
+Employment Type: 'Facilities Division'
+
+Employee: 'Albornoz
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $184314.0
+Overtime Pay: $190765.0
+Hired: 01/30/2007
+Employment Type: 'Office of the Director'
+
+Employee: 'Ambrose
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $95263.92
+Overtime Pay: $97893.4
+Hired: 09/18/1986
+Employment Type: 'Kennedy Shriver Aquatic Center'
+
+Employee: 'Apple
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $95482.07
+Hired: 04/03/1994
+Employment Type: 'MLK Indoor Pool'
+
+Employee: 'Ashe
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $56231.86
+Overtime Pay: $55820.32
+Hired: 02/09/2015
+Employment Type: 'East County Community Recreation Center'
+
+Employee: 'Bean
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $79522.62
+Overtime Pay: $79045.78
+Hired: 06/08/1997
+Employment Type: 'Northern Region Area I'
+
+Employee: 'Bean
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $94427.09
+Overtime Pay: $91833.33
+Hired: 11/13/1984
+Employment Type: Automation
+
+Employee: 'Berrios Martinez
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $74872.5
+Overtime Pay: $72062.58
+Hired: 02/20/2007
+Employment Type: 'Special Programs'
+
+Employee: 'Blackwell
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $66894.28
+Overtime Pay: $65684.23
+Hired: 01/30/2000
+Employment Type: 'Coffield Community Recreation Center'
+
+Employee: 'Blount-Williams
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $117271.79
+Overtime Pay: $114346.64
+Hired: 02/26/1990
+Employment Type: 'Southern Region'
+
+Employee: 'Bourne
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $156099.95
+Overtime Pay: $161116.42
+Hired: 10/21/2001
+Employment Type: 'Programs and Administration Division'
+
+Employee: 'Branick
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $79425.81
+Overtime Pay: $78024.72
+Hired: 06/26/2006
+Employment Type: 'Northern Region Area II'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $87523.22
+Overtime Pay: $88154.73
+Hired: 08/02/1982
+Employment Type: 'Praisner Community Recreation Center'
+
+Employee: 'Bryant
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $67461.19
+Overtime Pay: $67122.72
+Hired: 04/10/1989
+Employment Type: 'Wheaton Neighborhood Recreation Center'
+
+Employee: 'Buster
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $89819.45
+Hired: 09/23/1980
+Employment Type: 'Long Branch Community Recreation Center'
+
+Employee: 'Butler
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $88123.99
+Hired: 01/09/1995
+Employment Type: 'Countywide Programs Therapeutics'
+
+Employee: 'Castro
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $62417.64
+Overtime Pay: $61174.96
+Hired: 05/08/2011
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'Chambers
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $59325.62
+Overtime Pay: $58025.64
+Hired: 09/07/2003
+Employment Type: 'Management Services'
+
+Employee: 'Clutter
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $116139.35
+Overtime Pay: $112032.45
+Hired: 12/16/2013
+Employment Type: 'Youth Development Youth Services'
+
+Employee: 'Cohen
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $71176.06
+Overtime Pay: $68333.98
+Hired: 07/05/1998
+Employment Type: 'Management Services'
+
+Employee: 'Cooper
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $56850.0
+Hired: 12/12/2016
+Employment Type: 'Youth Development Youth Services'
+
+Employee: 'Cox
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $72603.3
+Overtime Pay: $70514.6
+Hired: 06/28/1988
+Employment Type: 'Office of the Director'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $57134.25
+Overtime Pay: $28545.72
+Hired: 07/18/2005
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'DeFilippo
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $61536.75
+Overtime Pay: $60395.98
+Hired: 05/04/2015
+Employment Type: 'Schweinhaut Senior Center'
+
+Employee: 'Dent-Lewis
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $67678.71
+Overtime Pay: $67930.19
+Hired: 09/24/1995
+Employment Type: 'MLK Indoor Pool'
+
+Employee: 'D\'Ottavi
+Position: Parttime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $25750.0
+Overtime Pay: $30986.41
+Hired: 10/26/2007
+Employment Type: 'Department of Recreation'
+
+Employee: 'Dove
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $53797.86
+Overtime Pay: $52180.74
+Hired: 10/08/1988
+Employment Type: 'Management Services'
+
+Employee: 'Dover
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $80380.79
+Overtime Pay: $77340.75
+Hired: 06/16/1985
+Employment Type: 'Countywide Programs Camps'
+
+Employee: 'Easterling
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $44753.0
+Overtime Pay: $10283.1
+Hired: 05/05/2005
+Employment Type: 'Facilities Division'
+
+Employee: 'Edghill
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $81618.54
+Overtime Pay: $81174.17
+Hired: 01/11/1999
+Employment Type: 'Damascus Senior Center'
+
+Employee: 'Ekuban
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $69364.59
+Hired: 09/21/1987
+Employment Type: 'Southern Region'
+
+Employee: 'Eyler
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $69842.16
+Overtime Pay: $69010.14
+Hired: 03/24/2014
+Employment Type: 'Countywide Programs Classes'
+
+Employee: 'Falcon
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $90580.62
+Hired: 06/27/1993
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'Felton
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $68047.16
+Overtime Pay: $67236.31
+Hired: 03/21/2005
+Employment Type: 'Youth Development Youth Services'
+
+Employee: 'Fish
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $82783.83
+Hired: 05/29/1994
+Employment Type: 'Countywide Programs Sports'
+
+Employee: 'Gajdosik
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $56850.0
+Overtime Pay: $2186.6
+Hired: 11/28/2016
+Employment Type: 'Youth Development Youth Services'
+
+Employee: 'Gallagher
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $64189.2
+Overtime Pay: $64792.42
+Hired: 07/01/2005
+Employment Type: 'Kennedy Shriver Aquatic Center'
+
+Employee: 'Garner
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $59120.89
+Overtime Pay: $59561.46
+Hired: 12/12/2005
+Employment Type: 'Olney Indoor Pool'
+
+Employee: 'Gill
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $83198.5
+Overtime Pay: $95345.18
+Hired: 12/31/1984
+Employment Type: 'Special Events'
+
+Employee: 'Greenfield
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $69222.18
+Overtime Pay: $69697.8
+Hired: 09/10/1984
+Employment Type: 'Aquatic Team Management'
+
+Employee: 'Hanlen
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $60945.26
+Overtime Pay: $65632.98
+Hired: 12/01/2014
+Employment Type: 'Northern Region Area I'
+
+Employee: 'Hawkins
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $65000.0
+Overtime Pay: $2500.0
+Hired: 11/28/2016
+Employment Type: Automation
+
+Employee: 'Headen
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $85272.55
+Overtime Pay: $84689.9
+Hired: 11/20/1994
+Employment Type: 'Aquatic Team Management'
+
+Employee: 'Henson
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $66205.5
+Overtime Pay: $65693.06
+Hired: 06/01/2003
+Employment Type: 'Lawton Community Recreation Center'
+
+Employee: 'Hernandez
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $55589.87
+Overtime Pay: $55578.88
+Hired: 11/13/2007
+Employment Type: Finance/Payroll/Budget
+
+Employee: 'Hirrel
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $86770.29
+Hired: 02/14/2000
+Employment Type: 'Olney Indoor Pool'
+
+Employee: 'Hoffmann
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $110957.02
+Overtime Pay: $111680.89
+Hired: 12/17/1986
+Employment Type: 'Office of the Director'
+
+Employee: 'Holt
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $65209.54
+Overtime Pay: $63756.89
+Hired: 11/05/2012
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'Horvath
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $103630.35
+Overtime Pay: $101046.34
+Hired: 09/21/1984
+Employment Type: 'Management Services'
+
+Employee: 'Jackson
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $65209.54
+Overtime Pay: $63370.16
+Hired: 11/19/2012
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $79747.8
+Overtime Pay: $78694.81
+Hired: 10/07/2002
+Employment Type: 'Countywide Programs Sports'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $44753.0
+Overtime Pay: $17231.47
+Hired: 01/24/2016
+Employment Type: 'Facilities Division'
+
+Employee: 'Jones II
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $55500.0
+Hired: 12/12/2016
+Employment Type: 'Mid County Community Recreation Center'
+
+Employee: 'Jordan
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $95263.92
+Overtime Pay: $96254.83
+Hired: 10/17/1993
+Employment Type: 'Southern Region Area III'
+
+Employee: 'Kaarid
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $100047.96
+Overtime Pay: $98688.77
+Hired: 08/20/2007
+Employment Type: 'Office of the Director'
+
+Employee: 'Kane
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $116042.92
+Overtime Pay: $113148.34
+Hired: 05/31/1981
+Employment Type: 'Countywide Programs'
+
+Employee: 'Keys
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $84813.6
+Overtime Pay: $82483.5
+Hired: 04/08/2013
+Employment Type: Finance/Payroll/Budget
+
+Employee: 'Krukiel
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $69459.44
+Overtime Pay: $71079.89
+Hired: 04/14/1997
+Employment Type: 'Kennedy Shriver Aquatic Center'
+
+Employee: 'Lacovaro
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $65715.12
+Overtime Pay: $60222.05
+Hired: 11/04/2013
+Employment Type: 'Countywide Programs Therapeutics'
+
+Employee: 'Lakatos
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $61795.19
+Overtime Pay: $60579.84
+Hired: 10/28/2002
+Employment Type: 'Countywide Programs'
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $53192.47
+Overtime Pay: $54069.31
+Hired: 07/01/2005
+Employment Type: 'Kennedy Shriver Aquatic Center'
+
+Employee: 'Lee
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $71451.79
+Overtime Pay: $70096.93
+Hired: 01/14/2001
+Employment Type: 'Wisconsin Place Community Recreation Center'
+
+Employee: 'LeGrande
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $90871.7
+Overtime Pay: $89788.57
+Hired: 03/26/2012
+Employment Type: 'Management Services'
+
+Employee: 'Luskey
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $87523.22
+Overtime Pay: $88563.73
+Hired: 02/28/1986
+Employment Type: 'Countywide Programs Therapeutics'
+
+Employee: 'Lyles-Nolan
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $82159.0
+Overtime Pay: $79583.83
+Hired: 07/14/1983
+Employment Type: 'Upper County Community Recreation Center'
+
+Employee: 'Lyons
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $83088.57
+Overtime Pay: $81558.01
+Hired: 07/11/2005
+Employment Type: 'Countywide Programs Sports'
+
+Employee: 'Madill
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $88123.92
+Hired: 08/05/1987
+Employment Type: 'MLK Indoor Pool'
+
+Employee: 'Magbie
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $58956.61
+Overtime Pay: $58932.18
+Hired: 03/15/2013
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'Magnanelli
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $44753.0
+Overtime Pay: $27874.05
+Hired: 12/12/2005
+Employment Type: 'Aquatic Team Management'
+
+Employee: 'Mantua
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $68769.14
+Overtime Pay: $71865.79
+Hired: 05/30/2004
+Employment Type: 'Management Services'
+
+Employee: 'Martin
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $85730.25
+Hired: 06/05/2000
+Employment Type: 'Good Hope Neighborhood Recreation Center'
+
+Employee: 'Maxin
+Position: Parttime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $33564.74
+Overtime Pay: $16830.66
+Hired: 09/29/2006
+Employment Type: 'Facilities Division'
+
+Employee: 'McCary
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $63450.68
+Overtime Pay: $62727.58
+Hired: 08/10/2015
+Employment Type: 'Management Services'
+
+Employee: 'Mcdonald
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $44753.0
+Overtime Pay: $26838.73
+Hired: 11/27/2001
+Employment Type: 'Aquatic Team Management'
+
+Employee: 'Mcdonell
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $95263.92
+Overtime Pay: $96579.46
+Hired: 08/17/1987
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'Mogus
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $85428.25
+Overtime Pay: $85084.44
+Hired: 03/29/1998
+Employment Type: 'Germantown Indoor Pool'
+
+Employee: 'Nazarian
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $66543.19
+Overtime Pay: $65406.92
+Hired: 05/18/1998
+Employment Type: 'Management Services'
+
+Employee: 'Nelson
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $65209.54
+Overtime Pay: $64180.8
+Hired: 06/15/2003
+Employment Type: 'Youth Development Your Sports/Activities'
+
+Employee: 'Nestorovic
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $44753.0
+Overtime Pay: $14560.28
+Hired: 07/01/2001
+Employment Type: 'Aquatic Team Management'
+
+Employee: 'Noel
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $90513.82
+Hired: 06/21/1983
+Employment Type: 'Olney Indoor Pool'
+
+Employee: 'Norcio
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $95263.92
+Overtime Pay: $96338.96
+Hired: 06/14/1983
+Employment Type: 'Countywide Programs'
+
+Employee: 'Nyein
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $67345.09
+Overtime Pay: $68260.94
+Hired: 09/21/2015
+Employment Type: Automation
+
+Employee: 'Ortega-Lohmeyer
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $84974.0
+Overtime Pay: $87873.4
+Hired: 10/31/2005
+Employment Type: 'Special Programs'
+
+Employee: 'Panagoulis
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $87523.22
+Overtime Pay: $89888.99
+Hired: 11/21/1988
+Employment Type: 'Damascus Community Recreation Center'
+
+Employee: 'Pelz
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $69161.89
+Overtime Pay: $68517.5
+Hired: 03/05/2007
+Employment Type: 'Long Branch Senior Center'
+
+Employee: 'Perry
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $56280.0
+Overtime Pay: $37260.59
+Hired: 06/25/2009
+Employment Type: 'Scotland Neighborhood Recreation Center'
+
+Employee: 'Poe
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $93396.0
+Overtime Pay: $95963.3
+Hired: 05/22/1985
+Employment Type: 'Olney Indoor Pool'
+
+Employee: 'Pritchard
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $56850.0
+Overtime Pay: $21305.93
+Hired: 03/14/2014
+Employment Type: 'Youth Development Youth Services'
+
+Employee: 'Riley
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $156510.65
+Overtime Pay: $162322.74
+Hired: 04/08/1984
+Employment Type: 'Programs and Administration Division'
+
+Employee: 'Rivera
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $44753.0
+Overtime Pay: $11023.01
+Hired: 04/09/2015
+Employment Type: 'Facilities Division'
+
+Employee: 'Rivero
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $48500.0
+Overtime Pay: $41849.97
+Hired: 07/15/2001
+Employment Type: 'Department of Recreation'
+
+Employee: 'Roberts
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $100047.95
+Overtime Pay: $99791.43
+Hired: 09/24/2001
+Employment Type: 'Office of the Director'
+
+Employee: 'Robinson
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $84974.0
+Overtime Pay: $83892.35
+Hired: 09/13/1998
+Employment Type: 'Youth Development Youth Services'
+
+Employee: 'Rodgers
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $82537.73
+Overtime Pay: $80399.47
+Hired: 10/14/2002
+Employment Type: 'Countywide Programs Trips and Tours'
+
+Employee: 'Rowe
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $87523.22
+Overtime Pay: $88124.02
+Hired: 04/20/1993
+Employment Type: 'Countywide Programs Therapeutics'
+
+Employee: 'Samuels
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $60433.32
+Overtime Pay: $59735.77
+Hired: 05/20/2013
+Employment Type: 'Plum GAR Neighborhood Recreation Center'
+
+Employee: 'Sani
+Position: Parttime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $M
+Gross Pay (2016): $33564.74
+Overtime Pay: $16507.54
+Hired: 02/14/2015
+Employment Type: 'Facilities Division'
+
+Employee: 'Sasse
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $129625.05
+Overtime Pay: $126391.61
+Hired: 02/20/1990
+Employment Type: 'Aquatic Team Management'
+
+Employee: 'Scott
+Position: Fulltime-Regular
+Division: 'Department of Recreation'
+Annual Salary: $F
+Gross Pay (2016): $63177.64
+Overtime Pay: $62920.72
+Hired: 06/27/2004
+Employment Type: 'White Oak Community Center'
+

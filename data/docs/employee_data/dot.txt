@@ -1,0 +1,910 @@
+DEPARTMENT: DOT
+============================================================
+
+Total Employees: 1226
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Abdur-Raheem
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $58671.02
+Overtime Pay: $72901.28
+Hired: 04/28/2002
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Abebe
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46626.87
+Overtime Pay: $51947.72
+Hired: 03/02/2008
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Abedin
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $47902.78
+Hired: 12/14/2015
+Employment Type: 'Transportation Management'
+
+Employee: 'Abitu
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $42053.83
+Overtime Pay: $48548.29
+Hired: 06/30/2014
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Acea-Green
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $62836.91
+Overtime Pay: $80204.28
+Hired: 03/05/2000
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $45048.5
+Overtime Pay: $65089.41
+Hired: 07/16/2012
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $64141.0
+Overtime Pay: $74377.42
+Hired: 02/07/1999
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Adams
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $40631.32
+Overtime Pay: $47903.02
+Hired: 09/28/2015
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Addison
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46626.08
+Overtime Pay: $76876.57
+Hired: 03/02/2008
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Addison
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $42053.83
+Overtime Pay: $61014.55
+Hired: 05/27/2014
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Adegun
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $78402.89
+Overtime Pay: $99498.48
+Hired: 04/14/1996
+Employment Type: 'Highway Administration'
+
+Employee: 'Adkins
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $63067.93
+Overtime Pay: $64188.55
+Hired: 11/26/1979
+Employment Type: 'Transportation Technical Center'
+
+Employee: 'Adkinson
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46325.18
+Overtime Pay: $62496.72
+Hired: 10/30/2006
+Employment Type: 'Highway Services'
+
+Employee: 'Agyekum
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46626.87
+Overtime Pay: $79259.59
+Hired: 02/11/2008
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Ahmed
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $48258.81
+Overtime Pay: $61772.96
+Hired: 03/12/2007
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Ahmed
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46626.87
+Overtime Pay: $59010.36
+Hired: 03/02/2008
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Aka
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $48258.81
+Overtime Pay: $65252.29
+Hired: 03/26/2007
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Akosah-Yiadom
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $42053.42
+Overtime Pay: $49670.62
+Hired: 05/20/2013
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Akpe
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $67206.0
+Overtime Pay: $67686.08
+Hired: 11/05/2001
+Employment Type: 'Parking Management Financial Management'
+
+Employee: 'Alabi
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $56947.99
+Overtime Pay: $79965.56
+Hired: 10/29/2000
+Employment Type: 'Highway Services'
+
+Employee: 'Alaguitouni
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $39257.31
+Overtime Pay: $30846.0
+Hired: 04/04/2016
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Aldana
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $42053.42
+Overtime Pay: $61012.87
+Hired: 09/29/2014
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Alemu
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46626.87
+Overtime Pay: $75040.43
+Hired: 11/26/2007
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Alicea
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $45049.12
+Overtime Pay: $53248.9
+Hired: 06/23/2003
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Ali
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $53109.7
+Hired: 03/02/2015
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $46593.6
+Hired: 01/04/2016
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Alvarez
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $63067.93
+Overtime Pay: $91447.76
+Hired: 10/31/1988
+Employment Type: 'Highway Services'
+
+Employee: 'Amankwah
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $53034.52
+Overtime Pay: $74250.02
+Hired: 10/15/2000
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Amedjoe
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $64141.0
+Overtime Pay: $95702.19
+Hired: 04/19/1998
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Amir
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $105743.92
+Overtime Pay: $106622.31
+Hired: 03/19/1979
+Employment Type: 'Transportation Property Acquisition Section'
+
+Employee: 'Ampaah
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $66065.23
+Overtime Pay: $109341.85
+Hired: 11/27/1995
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $42053.42
+Overtime Pay: $43844.43
+Hired: 12/22/2014
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $53932.54
+Overtime Pay: $80590.25
+Hired: 11/06/2001
+Employment Type: 'Highway Services'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $50699.16
+Overtime Pay: $54810.18
+Hired: 07/10/2006
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $49782.84
+Hired: 06/22/2015
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Andrews
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $53992.11
+Hired: 04/27/2015
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Angulo
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $33395.15
+Overtime Pay: $25637.02
+Hired: 04/18/2016
+Employment Type: 'Highway Services'
+
+Employee: 'Antenor
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $54742.92
+Overtime Pay: $75740.03
+Hired: 04/28/2002
+Employment Type: 'Highway Services'
+
+Employee: 'Archey
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $112930.4
+Overtime Pay: $105405.04
+Hired: 01/24/2005
+Employment Type: 'Transit Operations and Planning'
+
+Employee: 'Argueta
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $58657.24
+Overtime Pay: $86941.26
+Hired: 10/14/2001
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Argueta-Martinez
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $43525.12
+Overtime Pay: $54867.45
+Hired: 04/16/2012
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Argyle
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46626.87
+Overtime Pay: $57690.9
+Hired: 03/03/2008
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Arias
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $71796.52
+Overtime Pay: $74607.93
+Hired: 06/16/2008
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Arias
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $58944.22
+Overtime Pay: $74662.42
+Hired: 05/30/1999
+Employment Type: 'Highway Services'
+
+Employee: 'Aristide
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $43525.13
+Overtime Pay: $51114.05
+Hired: 07/01/2013
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Armwood
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $43525.72
+Overtime Pay: $52026.5
+Hired: 07/01/2013
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Arora
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $105446.45
+Hired: 03/05/1984
+Employment Type: 'Transportation Engineering Administration'
+
+Employee: 'Arthur
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $57773.8
+Overtime Pay: $78113.78
+Hired: 01/13/2002
+Employment Type: 'Highway Services'
+
+Employee: 'Aryee
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $42053.83
+Overtime Pay: $47579.14
+Hired: 06/30/2014
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Ashby
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $48503.02
+Hired: 08/17/2015
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Ashmon
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $49949.26
+Overtime Pay: $56719.79
+Hired: 07/10/2006
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Atchison
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $45048.5
+Overtime Pay: $64917.55
+Hired: 08/27/2012
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Atonfack
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $51958.37
+Overtime Pay: $52941.23
+Hired: 10/24/2011
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Ault
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $86673.48
+Overtime Pay: $132032.71
+Hired: 09/25/1989
+Employment Type: 'Highway Services'
+
+Employee: 'Austin
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $55122.12
+Overtime Pay: $77045.71
+Hired: 04/04/2004
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Avery
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $42053.42
+Overtime Pay: $59666.04
+Hired: 09/29/2014
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Awoke
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $119637.66
+Overtime Pay: $116658.07
+Hired: 05/14/2008
+Employment Type: 'Transportation Construction Section'
+
+Employee: 'Aziz
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $53084.69
+Overtime Pay: $65368.31
+Hired: 04/30/2007
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Badwal
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $45048.5
+Overtime Pay: $51390.89
+Hired: 09/12/2010
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Baker
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $61887.61
+Overtime Pay: $79145.05
+Hired: 07/01/2001
+Employment Type: 'Highway Services'
+
+Employee: 'Baldwin
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $43525.72
+Overtime Pay: $56435.27
+Hired: 04/16/2012
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Ballou
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $64141.0
+Overtime Pay: $83234.16
+Hired: 06/14/1992
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Banegas
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $47736.63
+Overtime Pay: $60156.64
+Hired: 08/06/2007
+Employment Type: 'Sign and Marking Shop'
+
+Employee: 'Banks
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $58671.02
+Overtime Pay: $75181.76
+Hired: 02/17/2002
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Banks
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $46626.87
+Overtime Pay: $61486.21
+Hired: 05/12/2008
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Banson
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $39257.31
+Overtime Pay: $20363.43
+Hired: 06/27/2016
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Banthas Bata Ndanga
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $49485.71
+Hired: 03/02/2015
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Banuelos
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $44757.56
+Overtime Pay: $58530.22
+Hired: 11/24/2008
+Employment Type: 'Highway Services'
+
+Employee: 'Baptiste
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $43334.91
+Overtime Pay: $42931.87
+Hired: 03/03/2008
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Barbosa
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $60260.05
+Overtime Pay: $81126.43
+Hired: 03/28/1995
+Employment Type: 'Highway Services'
+
+Employee: 'Barcklow
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $55378.71
+Overtime Pay: $75790.86
+Hired: 10/30/2006
+Employment Type: 'Highway Services'
+
+Employee: 'Barnes
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $40631.32
+Overtime Pay: $45762.22
+Hired: 11/09/2015
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Barnes
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $74890.64
+Overtime Pay: $115209.9
+Hired: 06/23/1997
+Employment Type: 'Highway Services'
+
+Employee: 'Barnes
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $42053.42
+Overtime Pay: $47116.37
+Hired: 09/29/2014
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Barnes
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $52701.95
+Overtime Pay: $66471.1
+Hired: 03/02/2008
+Employment Type: 'Transit Nicholson Ride On'
+
+Employee: 'Barrett
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $66065.23
+Overtime Pay: $81481.21
+Hired: 07/05/1983
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Barrow
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $66782.46
+Overtime Pay: $100894.38
+Hired: 01/21/2001
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Bates
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $55769.06
+Overtime Pay: $98666.74
+Hired: 03/13/2006
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Baxter
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $48503.36
+Overtime Pay: $49765.13
+Hired: 02/25/2013
+Employment Type: 'Transit Safety and Instruction'
+
+Employee: 'Baxter
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $63067.93
+Overtime Pay: $86798.75
+Hired: 10/28/1990
+Employment Type: 'Highway Services'
+
+Employee: 'Beachy
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $75277.02
+Overtime Pay: $96145.83
+Hired: 06/25/1979
+Employment Type: 'Highway Services'
+
+Employee: 'Beane
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $83214.0
+Overtime Pay: $90092.47
+Hired: 09/08/2015
+Employment Type: 'Highway Administration'
+
+Employee: 'Beard
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $42053.42
+Overtime Pay: $47394.52
+Hired: 12/22/2014
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Beck
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $93396.0
+Overtime Pay: $95451.39
+Hired: 08/27/2012
+Employment Type: 'Traffic Engineering and Operations Management Services'
+
+Employee: 'Beckwith
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $33395.15
+Overtime Pay: $23360.76
+Hired: 05/02/2016
+Employment Type: 'Highway Services'
+
+Employee: 'Becton
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $39257.31
+Overtime Pay: $32508.25
+Hired: 02/22/2016
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Belete
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $45049.12
+Overtime Pay: $55212.96
+Hired: 11/26/2012
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $56180.97
+Overtime Pay: $60971.61
+Hired: 10/20/2003
+Employment Type: 'Parking Management Engineering and Capital Project Management'
+
+Employee: 'Bello
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $58323.66
+Overtime Pay: $65048.76
+Hired: 12/15/2003
+Employment Type: 'Parking Management Engineering and Capital Project Management'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $45048.5
+Overtime Pay: $62663.26
+Hired: 08/27/2012
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Bempah
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $45048.5
+Overtime Pay: $46326.97
+Hired: 08/27/2012
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Benjamin
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $43525.72
+Overtime Pay: $38577.97
+Hired: 04/08/2013
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Benjamin
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $43525.72
+Overtime Pay: $46804.08
+Hired: 04/08/2013
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Benlizar
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $66065.23
+Overtime Pay: $90471.95
+Hired: 01/02/1989
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Bennett
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $49092.24
+Hired: 11/09/2015
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Bennett
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $F
+Gross Pay (2016): $39257.31
+Overtime Pay: $31041.18
+Hired: 04/04/2016
+Employment Type: 'Transit Silver Spring Ride On'
+
+Employee: 'Berbere
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $43525.12
+Overtime Pay: $55754.98
+Hired: 01/09/2012
+Employment Type: 'Transit Gaithersburg Ride On'
+
+Employee: 'Bergmann
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $74891.6
+Overtime Pay: $51856.4
+Hired: 04/04/2016
+Employment Type: 'Highway Services'
+
+Employee: 'Bermudez
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $43440.79
+Overtime Pay: $47225.53
+Hired: 10/02/2005
+Employment Type: 'Sign and Marking Shop'
+
+Employee: 'Bernard
+Position: Fulltime-Regular
+Division: 'Department of Transportation'
+Annual Salary: $M
+Gross Pay (2016): $55122.12
+Overtime Pay: $61740.97
+Hired: 08/04/2003
+Employment Type: 'Transit Silver Spring Ride On'
+

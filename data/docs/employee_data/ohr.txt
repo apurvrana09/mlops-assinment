@@ -1,0 +1,594 @@
+DEPARTMENT: OHR
+============================================================
+
+Total Employees: 65
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Anderson
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $71429.48
+Overtime Pay: $70485.88
+Hired: 04/07/2014
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Austin
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $56690.07
+Overtime Pay: $55941.39
+Hired: 04/07/2014
+Employment Type: 'Health and Employee Welfare Division'
+
+Employee: 'Baird
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $96299.77
+Overtime Pay: $96154.36
+Hired: 05/27/2008
+Employment Type: 'Classification and Compensation Team'
+
+Employee: 'Bass
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $120166.52
+Overtime Pay: $117489.69
+Hired: 04/21/2014
+Employment Type: 'Health Insurance Team'
+
+Employee: 'Batterden
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $63492.87
+Overtime Pay: $62075.68
+Hired: 05/12/2006
+Employment Type: 'Labor and Employee Relations Team'
+
+Employee: 'Benitez
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $59295.6
+Overtime Pay: $61203.46
+Hired: 03/15/2005
+Employment Type: 'Health and Employee Welfare Division'
+
+Employee: 'Boone-Miller
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $108425.77
+Hired: 03/30/2009
+Employment Type: 'Classification and Compensation Team'
+
+Employee: 'Brady
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $113997.23
+Overtime Pay: $111765.48
+Hired: 12/11/2006
+Employment Type: 'Training and Organizational Development Team'
+
+Employee: 'Brown
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $60581.15
+Overtime Pay: $72686.05
+Hired: 08/12/2013
+Employment Type: 'Health and Employee Welfare Division'
+
+Employee: 'Byers
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $72269.66
+Overtime Pay: $71783.39
+Hired: 02/05/2007
+Employment Type: 'Occupational Medical Services Team'
+
+Employee: 'Chen
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $113000.0
+Overtime Pay: $13038.6
+Hired: 10/31/2016
+Employment Type: 'Information Technology Team'
+
+Employee: 'Chohda
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $73829.24
+Hired: 06/26/2006
+Employment Type: 'Administrative Services Team'
+
+Employee: 'Dahanaike
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103396.38
+Hired: 11/13/2000
+Employment Type: 'Labor and Employee Relations Team'
+
+Employee: 'Daniels
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $106946.63
+Overtime Pay: $104703.37
+Hired: 08/01/1980
+Employment Type: 'Classification and Compensation Team'
+
+Employee: 'Davis
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $135392.0
+Overtime Pay: $134582.43
+Hired: 11/16/1987
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Deerin
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $98950.16
+Hired: 05/12/2008
+Employment Type: 'Administrative Services Team'
+
+Employee: 'Dennis
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.51
+Hired: 07/24/2006
+Employment Type: 'Health Insurance Team'
+
+Employee: 'DeVaul
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $86528.04
+Overtime Pay: $76214.13
+Hired: 09/10/2012
+Employment Type: 'Occupational Medical Services Team'
+
+Employee: 'Edmond
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $73801.0
+Overtime Pay: $74327.59
+Hired: 10/16/2000
+Employment Type: 'Records Management Team'
+
+Employee: 'Elliott
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $84278.28
+Overtime Pay: $64925.49
+Hired: 03/24/2014
+Employment Type: 'Records Management Team'
+
+Employee: 'Esipila
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $53048.93
+Overtime Pay: $52802.36
+Hired: 01/26/2015
+Employment Type: 'Health Insurance Team'
+
+Employee: 'Fulco
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $152652.89
+Overtime Pay: $155268.97
+Hired: 06/19/2000
+Employment Type: 'Health and Employee Welfare Division'
+
+Employee: 'Gorman
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $168936.48
+Overtime Pay: $165628.62
+Hired: 05/18/2015
+Employment Type: 'Labor and Employee Relations Division'
+
+Employee: 'Gudeta
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $77210.64
+Overtime Pay: $75891.45
+Hired: 05/27/2008
+Employment Type: 'Administrative Services Team'
+
+Employee: 'Hays
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $139345.26
+Overtime Pay: $140313.86
+Hired: 05/08/1989
+Employment Type: 'Stress Management Team'
+
+Employee: 'Heiney-Gonzalez
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $118324.32
+Overtime Pay: $121799.16
+Hired: 07/19/1999
+Employment Type: 'Communications and Strategic Planning Team'
+
+Employee: 'Henderson
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $84878.28
+Overtime Pay: $84197.04
+Hired: 02/09/2015
+Employment Type: 'Health and Employee Welfare Division'
+
+Employee: 'Herndon
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74327.68
+Hired: 08/14/2000
+Employment Type: 'Director\'s Office'
+
+Employee: 'Hochberg
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103547.44
+Hired: 02/07/2000
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'James Couto
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $104434.06
+Overtime Pay: $105334.22
+Hired: 07/24/2006
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Johnson
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $97374.14
+Overtime Pay: $93854.99
+Hired: 10/30/2006
+Employment Type: 'Training and Organizational Development Team'
+
+Employee: 'Jones
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $64740.06
+Overtime Pay: $64053.87
+Hired: 03/10/2014
+Employment Type: 'Labor and Employee Relations Team'
+
+Employee: 'Lacy
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $130066.89
+Overtime Pay: $127520.71
+Hired: 10/17/2005
+Employment Type: 'Police Labor Relations Team'
+
+Employee: 'Larocca
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.38
+Hired: 11/27/2006
+Employment Type: 'Police Labor Relations Team'
+
+Employee: 'Lewis
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $85425.0
+Overtime Pay: $55757.38
+Hired: 04/18/2016
+Employment Type: 'Classification and Compensation Team'
+
+Employee: 'Marketon
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $99355.12
+Overtime Pay: $93278.7
+Hired: 07/14/1997
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Marshall
+Position: Parttime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $86058.93
+Overtime Pay: $82025.06
+Hired: 07/02/2001
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Martin
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $104717.28
+Overtime Pay: $111697.01
+Hired: 05/11/1992
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Mason
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $94052.2
+Overtime Pay: $92323.06
+Hired: 03/16/2009
+Employment Type: 'Communications and Strategic Planning Team'
+
+Employee: 'McCray
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $125424.0
+Overtime Pay: $122295.03
+Hired: 09/21/2015
+Employment Type: 'Communications and Strategic Planning Team'
+
+Employee: 'McDonnell
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $51364.31
+Overtime Pay: $49047.26
+Hired: 01/26/2004
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Miller
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $91034.07
+Overtime Pay: $89242.57
+Hired: 06/13/2005
+Employment Type: 'EEO Compliance and Diversity Management Division'
+
+Employee: 'Nibber
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74328.25
+Hired: 02/28/2000
+Employment Type: 'Records Management Team'
+
+Employee: 'Nkangnia
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $145759.76
+Overtime Pay: $142125.21
+Hired: 08/16/1999
+Employment Type: 'Information Technology Team'
+
+Employee: 'O\'Brien
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $129987.08
+Overtime Pay: $132215.49
+Hired: 07/23/2007
+Employment Type: 'Classification and Compensation Team'
+
+Employee: 'O\'Donnell
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $41737.38
+Overtime Pay: $42029.22
+Hired: 09/30/1985
+Employment Type: 'Communications and Strategic Planning Team'
+
+Employee: 'Palomino
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $112899.0
+Overtime Pay: $110857.31
+Hired: 11/26/2000
+Employment Type: 'Information Technology Team'
+
+Employee: 'Payne
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $68274.95
+Overtime Pay: $66488.82
+Hired: 08/26/2013
+Employment Type: 'Classification and Compensation Team'
+
+Employee: 'Peck
+Position: Parttime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $43759.74
+Overtime Pay: $76821.6
+Hired: 11/18/2004
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Persaud
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $102664.0
+Overtime Pay: $103397.51
+Hired: 01/02/2001
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Prendergast
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $62701.49
+Overtime Pay: $61435.97
+Hired: 11/05/2012
+Employment Type: 'Health Insurance Team'
+
+Employee: 'Ramet
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74327.71
+Hired: 02/12/2001
+Employment Type: 'Records Management Team'
+
+Employee: 'Ramet
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $94265.22
+Overtime Pay: $92409.55
+Hired: 11/06/2000
+Employment Type: 'Training and Organizational Development Team'
+
+Employee: 'Rhodes
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $69739.09
+Overtime Pay: $68275.86
+Hired: 05/31/2005
+Employment Type: 'Training and Organizational Development Team'
+
+Employee: 'Rojas
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $72000.0
+Hired: 12/12/2016
+Employment Type: 'Health and Employee Welfare Division'
+
+Employee: 'Scaria
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $118400.0
+Overtime Pay: $119244.96
+Hired: 10/03/2005
+Employment Type: 'Information Technology Team'
+
+Employee: 'Shovlin
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $123017.31
+Overtime Pay: $115570.24
+Hired: 07/02/2001
+Employment Type: 'Administrative Services Team'
+
+Employee: 'Sirbaugh
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $91403.72
+Overtime Pay: $90078.59
+Hired: 05/07/2001
+Employment Type: 'Recruitment and Selection Division'
+
+Employee: 'Smiley
+Position: Parttime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $76998.0
+Overtime Pay: $77819.64
+Hired: 05/04/2006
+Employment Type: 'Classification and Compensation Team'
+
+Employee: 'Stock
+Position: Parttime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $34142.21
+Overtime Pay: $34919.42
+Hired: 11/08/1998
+Employment Type: 'Records Management Team'
+
+Employee: 'Stokes
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $210120.0
+Overtime Pay: $217475.62
+Hired: 03/09/2015
+Employment Type: Director
+
+Employee: 'Stone
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $107535.0
+Overtime Pay: $70188.4
+Hired: 04/18/2016
+Employment Type: 'Stress Management Team'
+
+Employee: 'Turner
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $68028.09
+Overtime Pay: $66954.05
+Hired: 05/05/2014
+Employment Type: 'Communications and Strategic Planning Team'
+
+Employee: 'Washington
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $F
+Gross Pay (2016): $155343.73
+Overtime Pay: $151882.84
+Hired: 05/12/2003
+Employment Type: 'EEO Compliance and Diversity Management Division'
+
+Employee: 'Weisberg
+Position: Fulltime-Regular
+Division: 'Office of Human Resources'
+Annual Salary: $M
+Gross Pay (2016): $112899.0
+Overtime Pay: $113704.92
+Hired: 10/28/2001
+Employment Type: 'Labor and Employee Relations Team'
+

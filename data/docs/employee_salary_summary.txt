@@ -1,0 +1,157 @@
+MONTGOMERY COUNTY EMPLOYEE SALARY DATA - 2016
+============================================================
+
+This document contains salary information for all active, permanent employees
+of Montgomery County, MD paid in calendar year 2016.
+
+DEPARTMENT OVERVIEW:
+------------------------------------------------------------
+
+BOA:
+  - Total Employees: 3
+  - Average Salary: Data not available
+
+BOE:
+  - Total Employees: 26
+  - Average Salary: Data not available
+
+CAT:
+  - Total Employees: 72
+  - Average Salary: Data not available
+
+CCL:
+  - Total Employees: 89
+  - Average Salary: Data not available
+
+CEC:
+  - Total Employees: 74
+  - Average Salary: Data not available
+
+CEX:
+  - Total Employees: 36
+  - Average Salary: Data not available
+
+COR:
+  - Total Employees: 482
+  - Average Salary: Data not available
+
+CUS:
+  - Total Employees: 27
+  - Average Salary: Data not available
+
+DEP:
+  - Total Employees: 160
+  - Average Salary: Data not available
+
+DGS:
+  - Total Employees: 404
+  - Average Salary: Data not available
+
+DHS:
+  - Total Employees: 12
+  - Average Salary: Data not available
+
+DLC:
+  - Total Employees: 408
+  - Average Salary: Data not available
+
+DOT:
+  - Total Employees: 1226
+  - Average Salary: Data not available
+
+DPS:
+  - Total Employees: 221
+  - Average Salary: Data not available
+
+DTS:
+  - Total Employees: 145
+  - Average Salary: Data not available
+
+ECM:
+  - Total Employees: 3
+  - Average Salary: Data not available
+
+FIN:
+  - Total Employees: 115
+  - Average Salary: Data not available
+
+FRS:
+  - Total Employees: 1311
+  - Average Salary: Data not available
+
+HCA:
+  - Total Employees: 74
+  - Average Salary: Data not available
+
+HHS:
+  - Total Employees: 1556
+  - Average Salary: Data not available
+
+HRC:
+  - Total Employees: 8
+  - Average Salary: Data not available
+
+IGR:
+  - Total Employees: 5
+  - Average Salary: Data not available
+
+LIB:
+  - Total Employees: 375
+  - Average Salary: Data not available
+
+MPB:
+  - Total Employees: 2
+  - Average Salary: Data not available
+
+NDA:
+  - Total Employees: 14
+  - Average Salary: Data not available
+
+OAG:
+  - Total Employees: 11
+  - Average Salary: Data not available
+
+OCP:
+  - Total Employees: 16
+  - Average Salary: Data not available
+
+OHR:
+  - Total Employees: 65
+  - Average Salary: Data not available
+
+OIG:
+  - Total Employees: 6
+  - Average Salary: Data not available
+
+OLO:
+  - Total Employees: 11
+  - Average Salary: Data not available
+
+OMB:
+  - Total Employees: 31
+  - Average Salary: Data not available
+
+PIO:
+  - Total Employees: 58
+  - Average Salary: Data not available
+
+POL:
+  - Total Employees: 1844
+  - Average Salary: Data not available
+
+PRO:
+  - Total Employees: 30
+  - Average Salary: Data not available
+
+REC:
+  - Total Employees: 124
+  - Average Salary: Data not available
+
+SHF:
+  - Total Employees: 180
+  - Average Salary: Data not available
+
+ZAH:
+  - Total Employees: 4
+  - Average Salary: Data not available
+

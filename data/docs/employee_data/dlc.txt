@@ -1,0 +1,910 @@
+DEPARTMENT: DLC
+============================================================
+
+Total Employees: 408
+
+Average Annual Salary: Data not available
+
+EMPLOYEE DETAILS:
+------------------------------------------------------------
+
+Employee: 'Accardi
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $27805.44
+Overtime Pay: $24713.92
+Hired: 03/28/2016
+Employment Type: Kingsview
+
+Employee: 'Acheampong
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $38953.38
+Overtime Pay: $42154.35
+Hired: 10/10/2007
+Employment Type: 'Beer Warehouse Operations'
+
+Employee: 'Acosta
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $28772.07
+Overtime Pay: $34724.74
+Hired: 06/15/2015
+Employment Type: Kensington
+
+Employee: 'Adams
+Position:  Regulation and Education'
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $80980.21
+Overtime Pay: $78334.59
+Hired: ?
+Employment Type: 'Licensure
+
+Employee: 'Addison
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.06
+Overtime Pay: $36544.86
+Hired: 11/09/2012
+Employment Type: 'Clarksburg Village'
+
+Employee: 'Addo
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29779.09
+Overtime Pay: $39080.01
+Hired: 12/01/2014
+Employment Type: 'Flower Avenue'
+
+Employee: 'Adebayo
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.06
+Overtime Pay: $39085.85
+Hired: 07/28/2013
+Employment Type: 'Goshen Crossing'
+
+Employee: 'Adetona
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $107657.0
+Overtime Pay: $113129.88
+Hired: 07/18/1999
+Employment Type: 'IT Administration'
+
+Employee: 'Aiken
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $28772.17
+Overtime Pay: $38251.35
+Hired: 11/16/2015
+Employment Type: Potomac
+
+Employee: 'Ajibola
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.07
+Overtime Pay: $31556.53
+Hired: 04/23/2012
+Employment Type: 'Muddy Branch'
+
+Employee: 'Akagla
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.07
+Overtime Pay: $42615.7
+Hired: 05/20/2012
+Employment Type: 'Walnut Hill'
+
+Employee: 'Akyea
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $59315.72
+Overtime Pay: $75548.53
+Hired: 10/08/2002
+Employment Type: Milestone
+
+Employee: 'Alcantara
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.06
+Overtime Pay: $43523.59
+Hired: 08/25/2013
+Employment Type: 'Seneca Meadows'
+
+Employee: 'Alexander
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $52416.7
+Overtime Pay: $57275.98
+Hired: 08/15/1988
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Allen
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $70595.53
+Overtime Pay: $84399.47
+Hired: 06/22/1993
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Amalage Don
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29779.07
+Overtime Pay: $38872.04
+Hired: 05/20/2012
+Employment Type: 'Silver Spring'
+
+Employee: 'Amihere
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $39262.4
+Overtime Pay: $44832.67
+Hired: 09/25/2005
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Amoroso
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $62279.48
+Overtime Pay: $65640.69
+Hired: 09/24/2002
+Employment Type: 'Goshen Crossing'
+
+Employee: 'Andrade
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $39257.31
+Overtime Pay: $40077.13
+Hired: 01/11/2016
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Andrews
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $36707.05
+Overtime Pay: $36433.1
+Hired: 08/11/2014
+Employment Type: 'Beer Warehouse Operations'
+
+Employee: 'Andzie
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $30542.07
+Overtime Pay: $40916.92
+Hired: 12/08/2010
+Employment Type: Milestone
+
+Employee: 'Appiah
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $54720.83
+Overtime Pay: $61692.89
+Hired: 07/19/1998
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Appleby
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $40946.22
+Overtime Pay: $45229.41
+Hired: 11/19/2012
+Employment Type: 'Muddy Branch'
+
+Employee: 'Argueta
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $41123.09
+Overtime Pay: $50200.48
+Hired: 09/01/2011
+Employment Type: 'Special Order Liquor and Wine Warehouse Operations'
+
+Employee: 'Arroyo-Velasquez
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $40946.23
+Overtime Pay: $53191.83
+Hired: 01/04/2010
+Employment Type: Potomac
+
+Employee: 'Arumugam
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29779.06
+Overtime Pay: $48246.23
+Hired: 08/25/2013
+Employment Type: Wheaton
+
+Employee: 'Asress
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $89222.7
+Overtime Pay: $98180.83
+Hired: 10/06/1989
+Employment Type: Milestone
+
+Employee: 'Atterbury
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.06
+Overtime Pay: $34670.45
+Hired: 11/09/2012
+Employment Type: Olney
+
+Employee: 'Augustine
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $45613.37
+Hired: 05/11/2015
+Employment Type: 'Liquor and Wine Delivery Operations'
+
+Employee: 'Autry
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $65766.88
+Overtime Pay: $66007.08
+Hired: 10/05/1995
+Employment Type: 'Customer Service'
+
+Employee: 'Babcock
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $73801.0
+Overtime Pay: $74327.62
+Hired: 01/21/1997
+Employment Type: 'Wholesale Administration'
+
+Employee: 'Bailey
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $34384.11
+Overtime Pay: $36733.55
+Hired: 11/19/2012
+Employment Type: 'Liquor and Wine Delivery Operations'
+
+Employee: 'Bair
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $39831.43
+Overtime Pay: $43914.06
+Hired: 04/16/2007
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Ballou
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $61894.52
+Overtime Pay: $67356.69
+Hired: 08/08/1999
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Balthrop
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $61400.19
+Overtime Pay: $72629.06
+Hired: 12/21/1998
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Banjo
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.07
+Overtime Pay: $38844.88
+Hired: 10/11/2009
+Employment Type: 'Cabin John'
+
+Employee: 'Baptiste
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $40946.22
+Overtime Pay: $44888.74
+Hired: 10/24/2010
+Employment Type: 'Silver Spring'
+
+Employee: 'Barlock
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $36707.04
+Overtime Pay: $32550.59
+Hired: 05/12/2006
+Employment Type: 'Liquor and Wine Delivery Operations'
+
+Employee: 'Barrientos
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29779.07
+Overtime Pay: $37226.89
+Hired: 10/10/2010
+Employment Type: 'Goshen Crossing'
+
+Employee: 'Barron
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $59315.59
+Overtime Pay: $63678.42
+Hired: 10/20/2002
+Employment Type: Kingsview
+
+Employee: 'Bathersfield
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $33370.04
+Overtime Pay: $37810.45
+Hired: 07/31/2011
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Bautista
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.07
+Overtime Pay: $38221.0
+Hired: 10/26/2010
+Employment Type: Kensington
+
+Employee: 'Belay
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $28772.04
+Overtime Pay: $36719.78
+Hired: 06/30/2013
+Employment Type: Kensington
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $42053.83
+Overtime Pay: $42319.76
+Hired: 04/21/2014
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Bell
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $81066.0
+Overtime Pay: $82317.98
+Hired: 04/17/1978
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Besiryan
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $40943.14
+Overtime Pay: $42019.39
+Hired: 12/15/2014
+Employment Type: 'Downtown Rockville'
+
+Employee: 'Betancur
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $51669.4
+Overtime Pay: $55753.63
+Hired: 01/18/2010
+Employment Type: Administration
+
+Employee: 'Bezantakos
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $50339.1
+Overtime Pay: $60588.89
+Hired: 09/06/2001
+Employment Type: 'Muddy Branch'
+
+Employee: 'Bisrat
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $53230.68
+Overtime Pay: $10352.17
+Hired: 05/03/2004
+Employment Type: Purchasing
+
+Employee: 'Blackman
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $27805.44
+Overtime Pay: $14064.07
+Hired: 08/08/2016
+Employment Type: 'Flower Avenue'
+
+Employee: 'Bond
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $45397.14
+Overtime Pay: $56692.59
+Hired: 10/28/2008
+Employment Type: Darnestown
+
+Employee: 'Bonilla
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $28772.17
+Overtime Pay: $39535.52
+Hired: 10/14/2015
+Employment Type: Montrose
+
+Employee: 'Bower-Norris
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $34710.46
+Overtime Pay: $36495.56
+Hired: 11/05/2012
+Employment Type: 'Liquor and Wine Delivery Operations'
+
+Employee: 'Bowley
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $27805.44
+Overtime Pay: $14608.16
+Hired: 02/22/2016
+Employment Type: Darnestown
+
+Employee: 'Boyce
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $60201.44
+Overtime Pay: $72803.09
+Hired: 05/03/1987
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Boyd
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $27799.2
+Overtime Pay: $26417.56
+Hired: 02/22/2016
+Employment Type: Wheaton
+
+Employee: 'Brake
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $42268.33
+Overtime Pay: $49128.74
+Hired: 11/15/2004
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Braun
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $51703.33
+Overtime Pay: $52633.81
+Hired: 09/03/2007
+Employment Type: Fallsgrove
+
+Employee: 'Brewbaker
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $76015.03
+Overtime Pay: $76700.45
+Hired: 09/10/1990
+Employment Type: Purchasing
+
+Employee: 'Brew
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $39834.51
+Overtime Pay: $41875.27
+Hired: 09/08/2006
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Bridges
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $39832.99
+Overtime Pay: $44637.74
+Hired: 12/11/2006
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Brown
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $24510.63
+Overtime Pay: $39320.01
+Hired: 11/19/2002
+Employment Type: Pike
+
+Employee: 'Burroughs
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $28772.07
+Overtime Pay: $34814.77
+Hired: 04/08/2015
+Employment Type: Cloverly
+
+Employee: 'Bush
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29779.09
+Overtime Pay: $47182.51
+Hired: 07/28/2014
+Employment Type: 'Flower Avenue'
+
+Employee: 'Butler
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29779.06
+Overtime Pay: $37664.87
+Hired: 11/07/2012
+Employment Type: 'White Oak'
+
+Employee: 'Byrd
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $76015.03
+Overtime Pay: $77819.04
+Hired: 08/22/1988
+Employment Type: Purchasing
+
+Employee: 'Cabello
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $54022.26
+Overtime Pay: $61972.37
+Hired: 09/03/1991
+Employment Type: 'Clarksburg Village'
+
+Employee: 'Caldas
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $105338.48
+Overtime Pay: $113111.6
+Hired: 07/05/2006
+Employment Type: 'IT Administration'
+
+Employee: 'Caldas
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29779.06
+Overtime Pay: $44693.8
+Hired: 09/16/2013
+Employment Type: Darnestown
+
+Employee: 'Calixte
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $40946.23
+Overtime Pay: $47656.92
+Hired: 11/21/2010
+Employment Type: 'Hampden Lane'
+
+Employee: 'Campbell
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $40631.32
+Overtime Pay: $44870.29
+Hired: 12/14/2015
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Carrillo
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.07
+Overtime Pay: $39262.51
+Hired: 11/21/2010
+Employment Type: Potomac
+
+Employee: 'Castellanos
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $71469.87
+Overtime Pay: $71683.68
+Hired: 12/18/2000
+Employment Type: Administration
+
+Employee: 'Castillo
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $44475.41
+Overtime Pay: $46415.85
+Hired: 11/26/2007
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Chambers
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $39218.77
+Overtime Pay: $46229.2
+Hired: 01/23/2001
+Employment Type: Wheaton
+
+Employee: 'Chapman
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $49949.25
+Overtime Pay: $57074.27
+Hired: 11/13/2006
+Employment Type: 'Liquor and Wine Delivery Operations'
+
+Employee: 'Childs
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $27799.2
+Overtime Pay: $26390.47
+Hired: 03/07/2016
+Employment Type: Milestone
+
+Employee: 'Claggett
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $56922.23
+Overtime Pay: $56342.34
+Hired: 12/28/2003
+Employment Type: 'Beer Warehouse Operations'
+
+Employee: 'Clark
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $35368.71
+Overtime Pay: $41051.46
+Hired: 10/02/2005
+Employment Type: Olney
+
+Employee: 'Clark
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $30860.0
+Overtime Pay: $33254.11
+Hired: 01/12/2015
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Corbin
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $75277.02
+Overtime Pay: $106372.61
+Hired: 03/11/1992
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Correa Villacis
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $57315.42
+Overtime Pay: $64576.54
+Hired: 11/18/2002
+Employment Type: 'Beer Delivery Operations'
+
+Employee: 'Crawford
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $43525.72
+Overtime Pay: $43902.52
+Hired: 06/03/2013
+Employment Type: 'Liquor and Wine Delivery Operations'
+
+Employee: 'Crutchfield
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $44475.41
+Overtime Pay: $45477.14
+Hired: 12/10/2007
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'Cruz
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $29779.07
+Overtime Pay: $37399.02
+Hired: 04/16/2008
+Employment Type: 'Hampden Lane'
+
+Employee: 'Curtis
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $60201.44
+Overtime Pay: $60679.59
+Hired: 04/26/1987
+Employment Type: 'Beer Warehouse Operations'
+
+Employee: 'Dandridge
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $27799.2
+Overtime Pay: $29743.75
+Hired: 02/08/2016
+Employment Type: 'Cabin John'
+
+Employee: 'Daniels
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $40946.22
+Overtime Pay: $45452.13
+Hired: 07/28/2013
+Employment Type: Darnestown
+
+Employee: 'Dawson
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $28772.07
+Overtime Pay: $37106.15
+Hired: 06/29/2015
+Employment Type: 'Goshen Crossing'
+
+Employee: 'Dean
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $36607.48
+Overtime Pay: $41749.68
+Hired: 05/16/2005
+Employment Type: 'White Oak'
+
+Employee: 'Dejarnette
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $58856.27
+Overtime Pay: $65310.66
+Hired: 10/06/2003
+Employment Type: 'Special Order Liquor and Wine Warehouse Operations'
+
+Employee: 'DeJernett
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $36363.34
+Overtime Pay: $37258.49
+Hired: 11/04/2013
+Employment Type: 'Stock Liquor and Wine Warehouse Operations'
+
+Employee: 'De La Vega
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $65010.94
+Overtime Pay: $63339.14
+Hired: 09/21/2015
+Employment Type: 'Customer Service'
+
+Employee: 'Delozier
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $27799.2
+Overtime Pay: $23396.0
+Hired: 04/18/2016
+Employment Type: 'Seneca Meadows'
+
+Employee: 'Desilva
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $57764.37
+Overtime Pay: $59717.75
+Hired: 01/26/2000
+Employment Type: Milestone
+
+Employee: 'Desir
+Position: Parttime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $29948.98
+Overtime Pay: $41862.93
+Hired: 12/05/2010
+Employment Type: Pike
+
+Employee: 'Detitta
+Position:  Regulation and Education'
+Division: 'Department of Liquor Control'
+Annual Salary: $F
+Gross Pay (2016): $98436.3
+Overtime Pay: $94835.05
+Hired: ?
+Employment Type: 'Licensure
+
+Employee: 'Devore
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $60201.44
+Overtime Pay: $63458.02
+Hired: 08/17/1986
+Employment Type: 'Beer Warehouse Operations'
+
+Employee: 'Devriendt
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $82975.12
+Overtime Pay: $82607.11
+Hired: 10/08/1997
+Employment Type: 'King Farm'
+
+Employee: 'Diggs
+Position: Fulltime-Regular
+Division: 'Department of Liquor Control'
+Annual Salary: $M
+Gross Pay (2016): $65254.36
+Overtime Pay: $85606.27
+Hired: 06/12/2000
+Employment Type: 'Beer Delivery Operations'
+
